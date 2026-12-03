@@ -7,11 +7,11 @@ control: SfCircularChart
 documentation: ug
 ---
 
-# Accessibility in .NET MAUI Circular Charts
+# Accessibility in .NET MAUI circular charts
 
 Enhance .NET MAUI Circular Charts' accessibility with user-friendly design, ensuring inclusive features for seamless navigation and usability for all users. Circular chart segments (Pie and Doughnut charts) are fully accessible with individual focus and screen reader announcements.
 
-## Circular Chart Elements and Announcements
+## Circular chart elements and announcements
 
 <table>
 <th>Element</th>
@@ -38,7 +38,7 @@ Enhance .NET MAUI Circular Charts' accessibility with user-friendly design, ensu
 
 N> Accessibility support for chart segment navigation and screen reader announcements is not available for RadialBarSeries. For this series, individual data points cannot receive accessibility focus and their values are not announced by the screen reader.
 
-## Enable Accessibility
+## Enable accessibility
 To enable accessibility support on your device:
 | Platform | Steps |
 |----------|-------|
@@ -47,7 +47,7 @@ To enable accessibility support on your device:
 | **iOS** | Settings → Accessibility → VoiceOver → Toggle "On" |
 | **macOS** | System Preferences → Accessibility → VoiceOver → Check "Enable VoiceOver" |
 
-## Keyboard Navigation
+## Keyboard navigation
 
 ### Windows (Narrator)
 
@@ -74,7 +74,7 @@ To enable accessibility support on your device:
 </tr>
 </table>
 
-### macOS (VoiceOver)
+### MacOS (VoiceOver)
 
 <table>
 <tr>
@@ -95,7 +95,7 @@ To enable accessibility support on your device:
 </tr>
 </table>
 
-## Gesture Navigation
+## Gesture navigation
 
 ### Android (TalkBack)
 
@@ -122,7 +122,7 @@ To enable accessibility support on your device:
 </tr>
 </table>
 
-### iOS (VoiceOver)
+### IOS (VoiceOver)
 
 <table>
 <tr>

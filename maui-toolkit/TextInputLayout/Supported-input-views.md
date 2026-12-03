@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui text input layout, syncfusion text input layout, text input layout maui.
 ---
 
-# Supported Input Views in .NET MAUI Text Input Layout
+# Supported input views in .NET MAUI text input layout
 
 Input views can be added to the text input layout control by setting the [Content](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SfContentView.html#Syncfusion_Maui_Toolkit_SfContentView_Content) property.
 

@@ -7,7 +7,7 @@ control: SfGridSplitter
 documentation: UG
 ---
 
-# About Syncfusion® .NET MAUI Grid Splitter Control
+# About Syncfusion® .NET MAUI grid splitter control
 
 The Syncfusion® [.NET MAUI Grid Splitter](https://www.syncfusion.com/maui-controls/maui-gridsplitter) is a layout control that enables users lapse, and expand content panes at runtime. It provides an intuitive way to create flexible and responsive user interfaces by separating content into multiple resizable panes with interactive splitter separators.
 
@@ -85,7 +85,7 @@ full-support
 - [Navigation Drawer](https://help.syncfusion.com/maui-toolkit/navigationdrawer/overview) for side navigation layouts.
 - [Tab View](https://help.syncfusion.com/maui-toolkit/tabview/overview) for tab-based content organization.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/gridsplitter/getting-started) provides a step-by-step guide to begin using the Grid Splitter control.
 

@@ -7,9 +7,9 @@ control: SfExpander
 documentation: ug
 ---
 
-# Appearance in .NET MAUI Expander (SfExpander)
+# Appearance in .NET MAUI expander
 
-The .NET MAUI SfExpander comes with built-in support for customizing the appearance of the header.
+The .NET MAUI expander comes with built-in support for customizing the appearance of the header.
 
 ## Header icon position 
 
@@ -1038,7 +1038,7 @@ public partial class MainPage : ContentPage
 
 ![Syncfusion .NET MAUI Expander Header Icon Color customization](Images/appearance/maui-expander-header-iconcolor.png) 
 
-## Visual State Manager
+## Visual state manager
 
 The appearance of the `SfExpander` can be customized using the following `VisualStates`:
 

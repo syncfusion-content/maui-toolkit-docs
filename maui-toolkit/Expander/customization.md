@@ -6,7 +6,7 @@ platform: maui-toolkit
 control: SfExpander
 documentation: ug
 ---
-# Customization in .NET MAUI Expander
+# Customization in .NET MAUI expander
 
 ## Animation duration
 
@@ -52,7 +52,7 @@ expander.IsExpanded = true;
 
 ## Events 
 
-There are four built-in events in the SfExpander control namely:
+There are four built-in events in the expander control namely:
 
 * `Expanding`
 * `Expanded`
@@ -75,7 +75,7 @@ The events are fired in sequence when the expander state changes:
 
 These events can be used together to validate user actions, prevent state changes, log activity, update UI elements, or execute custom business logic during the expand and collapse life cycle.
 
-### Expanding Event
+### Expanding event
 
 The `Expanding` event will be triggered when the expander control is being expanded.Expansion can be canceled using the `ExpandingAndCollapsingEventArgs`, which includes the following property:
 
@@ -94,7 +94,7 @@ private void SfExpander_Expanding(object sender, ExpandingAndCollapsingEventArgs
 {% endhighlight %}
 {% endtabs %}
 
-### Expanded Event
+### Expanded event
 
 The `Expanded` event is triggered when the expander is fully expanded. You can execute your own code when this event occurs.
 
@@ -111,7 +111,7 @@ private void SfExpander_Expanded(object sender, ExpandedAndCollapsedEventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-### Collapsing Event
+### Collapsing event
 
 The `Collapsing` event will be triggered when the expander control is being collapsed.Collapsing can be canceled using the `ExpandingAndCollapsingEventArgs`, which includes the following property:
 
@@ -130,7 +130,7 @@ private void SfExpander_Collapsing(object sender, ExpandingAndCollapsingEventArg
 {% endhighlight %}
 {% endtabs %}
 
-### Collapsed Event 
+### Collapsed event 
 
 The `Collapsed` event is triggered when the expander is collapsed. You can execute your own code when this event occurs.
 

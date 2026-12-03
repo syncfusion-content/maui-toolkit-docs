@@ -7,7 +7,7 @@ control: SfExpander
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Expander (SfExpander)
+# Getting started with .NET MAUI expander
 
 This section guides you through setting up and configuring a `Expander` in your .NET MAUI application. Follow the steps below to add a basic Expander to your project.
 
@@ -102,7 +102,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Import Expander namespace
+## Step 4: Import expander namespace
 
 Add the following namespace in your XAML or C#.
 {% tabs %}
@@ -118,7 +118,7 @@ using Syncfusion.Maui.Toolkit.Expander;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Add the Expander component
+## Step 5: Add the expander component
 
 The `SfExpander` is a layout control that includes a `Header` and a `Content` section, where any view can be loaded. The visibility of the content can be controlled using the `IsExpanded` property. Users can expand or collapse the content view by tapping the header.
 

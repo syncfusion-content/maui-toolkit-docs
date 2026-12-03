@@ -7,7 +7,7 @@ control: SfEffectsView
 documentation: UG
 ---
 
-# Highlight Effect in .NET MAUI Effects View
+# Highlight effect in .NET MAUI effects view
 
 [SfEffects.Highlight](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.EffectsView.SfEffects.html#Syncfusion_Maui_Toolkit_EffectsView_SfEffects_Highlight) provides a smooth transition on the background color of the [Effects View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.EffectsView.SfEffectsView.html)
 

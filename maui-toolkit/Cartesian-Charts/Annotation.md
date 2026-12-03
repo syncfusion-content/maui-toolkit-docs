@@ -8,21 +8,21 @@ documentation: ug
 keywords: .net maui cartesian chart annotations, .net maui annotations customization, syncfusion maui cartesian chart annotations, .net maui cartesian chart text annotation, .net maui cartesian chart shape annotation, .net maui cartesian chart view annotation.
 ---
 
-# Annotations in .NET MAUI Cartesian Chart
+# Annotations in .NET MAUI Cartesian chart
 
-[SfCartesianChart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfCartesianChart.html) provides annotation support that allows you to mark specific areas of interest in the chart area. This feature enables you to add text, images, and custom views using the following annotations.
+[Cartesian chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfCartesianChart.html) provides annotation support that allows you to mark specific areas of interest in the chart area. This feature enables you to add text, images, and custom views using the following annotations.
 
 * Text annotation
 * Shape annotation
 * View annotation
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCartesianChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Cartesian chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started)** guide.
 
 To learn how to add and customize annotations in .NET MAUI Cartesian Charts quickly, you can check the below video.
 
 {% youtube "https://www.youtube.com/watch?v=v1u774lp9pQ&feature=youtu.be" %}
 
-## Adding Annotations
+## Adding annotations
 
 To add annotations, create an instance of any type of annotation and add it to the [Annotations](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfCartesianChart.html#Syncfusion_Maui_Toolkit_Charts_SfCartesianChart_Annotations) collection. For example, the [EllipseAnnotation](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.EllipseAnnotation.html) can be added.
 
@@ -193,7 +193,7 @@ this.Content = chart;
 
 ![Text annotation in .NET MAUI Cartesian Chart](Annotation_image/Text_annotation.png)
 
-## Text Customization
+## Text customization
 
 The [TextAnnotation](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.TextAnnotation.html) can be customized using the [LabelStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.TextAnnotation.html#Syncfusion_Maui_Toolkit_Charts_TextAnnotation_LabelStyle) property. The [LabelStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.TextAnnotation.html#Syncfusion_Maui_Toolkit_Charts_TextAnnotation_LabelStyle) property provides options to customize the font-family, font-size, font-attributes, and text color of axis labels. The following properties are used to customize the text:
 
@@ -346,7 +346,7 @@ this.Content = chart;
    
 ![Line Annotation in .NET MAUI Cartesian Chart](Annotation_image/Line_annotation.png)
 
-## Vertical and Horizontal line annotations
+## Vertical and horizontal line annotations
 
 The [VerticalLineAnnotation](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.VerticalLineAnnotation.html) and [HorizontalLineAnnotation](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.HorizontalLineAnnotation.html) are used to draw vertical and horizontal lines at specific points in the chart area.
 
@@ -581,7 +581,7 @@ this.Content = chart;
 
 ![View Annotation in .NET MAUI Cartesian Chart](Annotation_image/View_annotation.png)
 
-## Annotation Visibility
+## Annotation visibility
 
 The [IsVisible](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartAnnotation.html#Syncfusion_Maui_Toolkit_Charts_ChartAnnotation_IsVisible) property of [ChartAnnotation](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartAnnotation.html) is used to toggle the visibility of the annotation.
 

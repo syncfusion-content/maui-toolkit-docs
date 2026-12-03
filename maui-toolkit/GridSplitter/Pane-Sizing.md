@@ -7,7 +7,7 @@ control: SfGridSplitter
 documentation: UG
 ---
 
-# Pane Sizing in .NET MAUI Grid Splitter
+# Pane sizing in .NET MAUI grid splitter
 
 The [.NET MAUI Grid Splitter](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SfGridSplitter.html) control provides flexible sizing options through the [Size](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SplitterPane.html#Syncfusion_Maui_Toolkit_GridSplitter_SplitterPane_Size), [MinimumSize](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SplitterPane.html#Syncfusion_Maui_Toolkit_GridSplitter_SplitterPane_MinimumSize), and [MaximumSize](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SplitterPane.html#Syncfusion_Maui_Toolkit_GridSplitter_SplitterPane_MaximumSize) properties of the [SplitterPane](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SplitterPane.html) class. These properties help define the initial pane size and control how far a pane can be resized at runtime.
 

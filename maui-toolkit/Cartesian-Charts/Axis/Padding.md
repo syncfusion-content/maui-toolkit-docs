@@ -8,13 +8,13 @@ documentation: ug
 keywords: .net maui cartesian chart axis padding, .net maui cartesian chart axis spacing, .net maui cartesian chart axis padding guide, syncfusion maui cartesian chart axis padding, cartesian chart axis padding maui, .net maui cartesian chart axis margin, customize axis padding .net maui cartesian chart.
 ---
 
-# Axis Padding in .NET MAUI Cartesian Chart
+# Axis padding in .NET MAUI Cartesian chart
 
 ## PlotOffsetStart
 
 The [PlotOffsetStart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartAxis.html#Syncfusion_Maui_Toolkit_Charts_ChartAxis_PlotOffsetStart) property, of type `double` and measured in pixels (px), is used to provide padding to the axis at the start position. The default value is `0`. The following code sample demonstrates the padding applied to the start position for both the X and Y axes.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCartesianChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Cartesian chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started)** guide.
 
 {% tabs %}
 

@@ -7,7 +7,7 @@ control: SfBottomSheet
 documentation: UG
 ---
 
-# Set Main Content and Bottom Sheet Content in .NET MAUI Bottom Sheet
+# Set main content and bottom sheet content in .NET MAUI bottom sheet
 
 * The main content of the [Bottom Sheet](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html) is always visible and can be set using the [Content](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_Toolkit_BottomSheet_SfBottomSheet_Content) property.
 

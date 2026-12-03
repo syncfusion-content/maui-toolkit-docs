@@ -7,13 +7,13 @@ control: SfPicker
 documentation: ug
 ---
 
-# Header, Footer, and Selection in .NET MAUI Picker control
+# Header, footer, and selection in .NET MAUI picker control
 
 This section explains the header, footer and selection view customization of picker control.
 
 ## Enable or disable header
 
-SfPicker enables or disables the header section by setting the `SfPicker.HeaderView.Height` property to a value greater than 0. The default value of the [Height](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html#Syncfusion_Maui_Toolkit_Picker_PickerHeaderView_Height) property is 0.
+Picker enables or disables the header section by setting the `SfPicker.HeaderView.Height` property to a value greater than 0. The default value of the [Height](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html#Syncfusion_Maui_Toolkit_Picker_PickerHeaderView_Height) property is 0.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}
@@ -36,7 +36,7 @@ SfPicker enables or disables the header section by setting the `SfPicker.HeaderV
 
 ## Header customization
 
-SfPicker allows customizing background, text style.
+Picker allows customizing background, text style.
 
 ### Background
 
@@ -120,7 +120,7 @@ The Header’s [DividerColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfu
 
 ## Enable or disable footer
 
-SfPicker enables or disables the footer section by setting the `SfPicker.FooterView.Height` property to a value greater than 0. The default value of the [Height](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_Height) property is 0.
+Picker enables or disables the footer section by setting the `SfPicker.FooterView.Height` property to a value greater than 0. The default value of the [Height](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_Height) property is 0.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}
@@ -143,7 +143,7 @@ SfPicker enables or disables the footer section by setting the `SfPicker.FooterV
 
 ## Footer view customization
 
-SfPicker allows customizing the background, text, and text style of the `ok` and `cancel` buttons and the visibility of the ok button.
+Picker allows customizing the background, text, and text style of the `ok` and `cancel` buttons and the visibility of the ok button.
 
 ### Background
 
@@ -170,7 +170,7 @@ The Header’s [Background](https://help.syncfusion.com/cr/maui-toolkit/Syncfusi
 
 ### Buttons customization
 
-SfPicker enables or disables the `ok` button by setting the `SfPicker.FooterView.ShowOkButton` property to true or false. The default value of the [ShowOkButton](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_ShowOkButton) property is true. Customize the text of the `ok` and `cancel` buttons using the [OkButtonText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_OkButtonText) and [CancelButtonText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_CancelButtonText) property.
+Picker enables or disables the `ok` button by setting the `SfPicker.FooterView.ShowOkButton` property to true or false. The default value of the [ShowOkButton](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_ShowOkButton) property is true. Customize the text of the `ok` and `cancel` buttons using the [OkButtonText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_OkButtonText) and [CancelButtonText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_CancelButtonText) property.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}
@@ -283,11 +283,11 @@ Picker allows validation based on the OK or Cancel button by hooking into the `S
 
 ## Selection view customization
 
-Customize the picker selection view by using the SelectionView property of the SfPicker.
+Customize the picker selection view by using the SelectionView property of the picker.
 
 ### Background and selection shape customization
 
-In the SfPicker control, the corner radius, stroke, background and padding can be customized by setting the [CornerRadius](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionView.html#Syncfusion_Maui_Toolkit_Picker_PickerSelectionView_CornerRadius), [Stroke](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionView.html#Syncfusion_Maui_Toolkit_Picker_PickerSelectionView_Stroke), [Background](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionView.html#Syncfusion_Maui_Toolkit_Picker_PickerSelectionView_Background) and [Padding](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionView.html#Syncfusion_Maui_Toolkit_Picker_PickerSelectionView_Padding) properties in the [PickerSelectionView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionView.html).
+In the picker control, the corner radius, stroke, background and padding can be customized by setting the [CornerRadius](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionView.html#Syncfusion_Maui_Toolkit_Picker_PickerSelectionView_CornerRadius), [Stroke](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionView.html#Syncfusion_Maui_Toolkit_Picker_PickerSelectionView_Stroke), [Background](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionView.html#Syncfusion_Maui_Toolkit_Picker_PickerSelectionView_Background) and [Padding](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionView.html#Syncfusion_Maui_Toolkit_Picker_PickerSelectionView_Padding) properties in the [PickerSelectionView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionView.html).
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}

@@ -7,7 +7,7 @@ control: SfGridSplitter
 documentation: UG
 ---
 
-# Splitter Panes in .NET MAUI Grid Splitter
+# Splitter panes in .NET MAUI grid splitter
 
 The [.NET MAUI Grid Splitter](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SfGridSplitter.html) control organizes content into multiple resizable regions known as panes. These panes are represented by the [SplitterPane](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SplitterPane.html) class and are maintained through the [SplitterPanes](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SfGridSplitter.html#Syncfusion_Maui_Toolkit_GridSplitter_SfGridSplitter_SplitterPanes) collection.
 
@@ -302,7 +302,7 @@ The following illustration shows a typical nested layout:
 
 ## Content property support
 
-The [SfGridSplitter](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SfGridSplitter.html) and [SplitterPane](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SplitterPane.html) classes support content properties, allowing panes to be declared directly without explicitly specifying the collection elements.
+The [grid splitter](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SfGridSplitter.html) and [SplitterPane](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SplitterPane.html) classes support content properties, allowing panes to be declared directly without explicitly specifying the collection elements.
 
 The following simplified syntax produces the same result as the previous examples.
 

@@ -7,7 +7,7 @@ control: Cards
 documentation: ug
 ---
 
-# BindableLayout in .NET MAUI Cards
+# BindableLayout in .NET MAUI cards
 
 Layout&lt;T&gt; introduces a feature called `BindableLayout`, which works with all layouts derived from Layout&lt;T&gt;. By simply setting the ItemTemplate and ItemsSource, BindableLayout automatically generates a group of UI elements (based on the provided ItemTemplate) for each data item in the ItemsSource and adds them as children.
 
@@ -95,7 +95,7 @@ BindableLayout.SetItemsSource(cardLayout, viewModel.Model.Colors);
 
 {% endtabs %}
 
-## Define the appearance of SfCardView
+## Define the appearance of card view
 
 [`SfCardLayout`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Cards.SfCardLayout.html) accepts only [`SfCardView`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Cards.SfCardView.html) as its child. The appearance of each [`SfCardView`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Cards.SfCardView.html) can be defined by setting the `BindableLayout.ItemTemplate` property.
 

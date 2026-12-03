@@ -7,9 +7,9 @@ control: Segmented Control
 documentation: ug
 ---
  
-# About Syncfusion® .NET MAUI Segmented Control
+# About Syncfusion® .NET MAUI segmented control
 
-The Syncfusion<sup>&reg;</sup> [.NET MAUI Segmented Control (SfSegmentedControl)](https://www.syncfusion.com/maui-controls/maui-segmented-control) provides options from a linear set of segments containing text, an icon, or both. Each segment is a discrete button, allowing you to select choices in a user-friendly manner.
+The Syncfusion<sup>&reg;</sup> [.NET MAUI Segmented Control](https://www.syncfusion.com/maui-controls/maui-segmented-control) provides options from a linear set of segments containing text, an icon, or both. Each segment is a discrete button, allowing you to select choices in a user-friendly manner.
 
 ![.NET MAUI Segmented Control overview ](images/overview/segment_overview.png)
 
@@ -80,7 +80,7 @@ The following table summarizes the globalization support available in this contr
 - [Chips](https://help.syncfusion.com/maui-toolkit/chips/overview) for compact interactive elements.
 - [Text Input Layout](https://help.syncfusion.com/maui-toolkit/textinputlayout/overview) for structured form inputs.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/segmented-control/getting-started) shows a step‑by‑step guide to begin using the Segmented Control.  
 - [Customization](https://help.syncfusion.com/maui-toolkit/segmented-control/customization) explains how to customize appearance and behavior.  

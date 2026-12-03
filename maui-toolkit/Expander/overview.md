@@ -7,9 +7,9 @@ control: SfExpander
 documentation: ug
 ---
 
-# Overview of .NET MAUI Expander
+# Overview of .NET MAUI expander
 
-The Syncfusion<sup>&reg;</sup> [.NET MAUI Expander](https://www.syncfusion.com/maui-controls/maui-expander) (SfExpander) is a layout control capable of loading any UI view in both header and content sections. By simply tapping the header, users can effortlessly expand or collapse the control.
+The Syncfusion<sup>&reg;</sup> [.NET MAUI Expander](https://www.syncfusion.com/maui-controls/maui-expander) is a layout control capable of loading any UI view in both header and content sections. By simply tapping the header, users can effortlessly expand or collapse the control.
 
 ![.NET MAUI expander overview ](Images/overview.png)
 
@@ -79,7 +79,7 @@ The following table summarizes the globalization support available in this contr
 - [Navigation Drawer](https://help.syncfusion.com/maui-toolkit/navigationdrawer/overview) for slide‑in panels.
 - [Tab View](https://help.syncfusion.com/maui-toolkit/tabview/overview) for organizing content into tabs.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/expander/getting-started) shows a step‑by‑step guide to begin using the Expander control.  
 - [Appearance](https://help.syncfusion.com/maui-toolkit/expander/appearance) explains how to customize header and content appearance.  

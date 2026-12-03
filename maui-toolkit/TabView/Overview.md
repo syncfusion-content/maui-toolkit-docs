@@ -7,9 +7,9 @@ control: SfTabView
 documentation: UG
 ---
 
-# About Syncfusion® .NET MAUI Tab View Control
+# About Syncfusion® .NET MAUI tab view control
 
-The advanced Syncfusion® .NET MAUI Tab View [SfTabView](https://www.syncfusion.com/maui-controls/maui-tab-view) provides a simple and intuitive interface for tab navigation in both mobile and desktop applications. This allows users to explore and switch between different tabs efficiently.
+The advanced Syncfusion® .NET MAUI Tab View [tab view](https://www.syncfusion.com/maui-controls/maui-tab-view) provides a simple and intuitive interface for tab navigation in both mobile and desktop applications. This allows users to explore and switch between different tabs efficiently.
 
    ![.NET MAUI Tab View](images/TabView.png)
 
@@ -81,7 +81,7 @@ The following table summarizes the globalization support available in this contr
 - [Expander](https://help.syncfusion.com/maui-toolkit/expander/overview) for expanding and collapsing single content areas.
 - [Navigation Drawer](https://help.syncfusion.com/maui-toolkit/navigationdrawer/overview) for slide‑in grouped content panels.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/tabview/getting-started) shows a step‑by‑step guide to begin using the Tab View control.  
 - [Headers](https://help.syncfusion.com/maui-toolkit/tabview/header-display-mode) explains how to configure header placement and styles.  

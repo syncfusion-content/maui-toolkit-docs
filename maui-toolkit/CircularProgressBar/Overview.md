@@ -7,7 +7,7 @@ control: SfCircularProgressBar
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Circular Progress Bar Control
+# About Syncfusion® .NET MAUI circular progress bar control
 
 The [.NET MAUI Circular Progress Bar](https://www.syncfusion.com/maui-controls/maui-progressbar) shows the progress of a task with customizable visuals. It displaying the progress of a process in circular shapes, determinate and indeterminate states, segments, smooth animation, and with customizable content. You can also define ranges with different colors.
 
@@ -36,7 +36,7 @@ The [.NET MAUI Circular Progress Bar](https://www.syncfusion.com/maui-controls/m
 - [Shimmer](https://help.syncfusion.com/maui-toolkit/shimmer/overview) for loading state placeholders.
 - [Accordion](https://help.syncfusion.com/maui-toolkit/accordion/overview) for collapsible content sections.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/circularprogressbar/getting-started) shows a step‑by‑step guide to begin using the Circular Progress Bar control.  
 - [States](https://help.syncfusion.com/maui-toolkit/circularprogressbar/states) explains determinate, indeterminate, and buffer modes to show progress clearly.  

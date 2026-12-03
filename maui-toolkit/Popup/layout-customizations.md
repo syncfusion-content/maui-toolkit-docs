@@ -7,13 +7,13 @@ control: SfPopup
 documentation: ug
 ---
 
-# Layout Customizations in MAUI Popup (SfPopup)
+# Layout customizations in MAUI popup
 
 ## Popup appearance mode for footer
 
 The `SfPopup` supports two types of `AppearanceMode`. By default, the `OneButton` is set. Change the appearance by using the `AppearanceMode` property.
 
-The two different appearance modes in the SfPopup are as follows:
+The two different appearance modes in the popup are as follows:
 <table>
 <tr>
 <th>Modes</th>
@@ -660,7 +660,7 @@ public partial class MainPage : ContentPage
 
 ## How to
 
-### Disable the overlay background in .NET MAUI Popup?
+### Disable the overlay background in .NET MAUI popup?
 
 Disable the overlay background by using the `SfPopup.ShowOverlayAlways` property as `False`. The default value of the `SfPopup.ShowOverlayAlways` is `True`.
 

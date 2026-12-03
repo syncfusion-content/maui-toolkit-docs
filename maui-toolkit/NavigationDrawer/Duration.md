@@ -7,7 +7,7 @@ control: SfNavigationDrawer
 documentation: UG
 ---
 
-# Animation in .NET MAUI Navigation Drawer
+# Animation in .NET MAUI navigation drawer
 
 ## Customizing animation duration
 

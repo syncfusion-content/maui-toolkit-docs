@@ -7,7 +7,7 @@ control: SfInteractiveViewer
 documentation: ug
 ---
 
-# Events in .NET MAUI Interactive Viewer
+# Events in .NET MAUI interactive viewer
 
 The [`SfInteractiveViewer`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.InteractiveViewer.SfInteractiveViewer.html) supports the [`ZoomFactorChanged`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.InteractiveViewer.SfInteractiveViewer.html#Syncfusion_Maui_Toolkit_InteractiveViewer_SfInteractiveViewer_ZoomFactorChanged) and [`ScrollChanged`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.InteractiveViewer.SfInteractiveViewer.html#Syncfusion_Maui_Toolkit_InteractiveViewer_SfInteractiveViewer_ScrollChanged) events to interact with the .NET MAUI Interactive Viewer.
 

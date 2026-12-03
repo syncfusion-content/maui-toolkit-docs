@@ -7,9 +7,9 @@ control: SfShimmer
 documentation: ug
 ---
 
-# Customization in .NET MAUI Shimmer
+# Customization in .NET MAUI shimmer
 
-The [SfShimmer](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html) control provides the following properties to customize the Shimmer,
+The [shimmer](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html) control provides the following properties to customize the Shimmer,
 
 * `Fill` - To customize the background color of Shimmer view. 
 * `WaveColor` - To customize the Shimmer wave color.
@@ -135,7 +135,7 @@ this.Content = Shimmer;
 
 ## WaveDirection
 
-The direction of the wave in the `SfShimmer` view can be customized by using the [WaveDirection](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html#Syncfusion_Maui_Toolkit_Shimmer_SfShimmer_WaveDirection) property. By default, wave direction is rendered by the [Default](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.ShimmerWaveDirection.html#Syncfusion_Maui_Toolkit_Shimmer_ShimmerWaveDirection_Default) wave. The following wave directions are available in SfShimmer:
+The direction of the wave in the `SfShimmer` view can be customized by using the [WaveDirection](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html#Syncfusion_Maui_Toolkit_Shimmer_SfShimmer_WaveDirection) property. By default, wave direction is rendered by the [Default](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.ShimmerWaveDirection.html#Syncfusion_Maui_Toolkit_Shimmer_ShimmerWaveDirection_Default) wave. The following wave directions are available in shimmer:
 
 * `Default` - Default enum of the animation direction allows the animation from left top to right bottom.
 * `LeftToRight` - LeftToRight enum of the animation direction allows the animation from left to right.

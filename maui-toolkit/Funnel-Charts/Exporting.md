@@ -8,13 +8,13 @@ documentation: ug
 keywords: .net maui funnel chart, export chart, save image, export stream, png, jpeg, image export.
 ---
 
-# Exporting in .NET MAUI Funnel Chart
+# Exporting in .NET MAUI funnel chart
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Funnel Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/funnel-charts/getting-started)** guide.
 
 ## Export as an image
 
-You can export the chart view as an image in the desired file format using the [SaveAsImage](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartBase.html#Syncfusion_Maui_Toolkit_Charts_ChartBase_SaveAsImage_System_String_) method of [SfFunnelChart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfFunnelChart.html). The supported image formats are **JPEG (.jpeg, .jpg) and PNG (.png)**. By default, if no format is specified with the filename, the chart view will be exported as a PNG image.
+You can export the chart view as an image in the desired file format using the [SaveAsImage](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartBase.html#Syncfusion_Maui_Toolkit_Charts_ChartBase_SaveAsImage_System_String_) method of [funnel chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfFunnelChart.html). The supported image formats are **JPEG (.jpeg, .jpg) and PNG (.png)**. By default, if no format is specified with the filename, the chart view will be exported as a PNG image.
 
 N> The chart view can be exported as an image only when the chart view is added to the visual tree.
 
@@ -74,7 +74,7 @@ If permission is denied by the user, the `SaveAsImage` method will fail silently
 
 ## Get the chart as a stream
 
-The [GetStreamAsync](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartBase.html#Syncfusion_Maui_Toolkit_Charts_ChartBase_GetStreamAsync_Syncfusion_Maui_Core_ImageFileFormat_) method of [SfFunnelChart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfFunnelChart.html) asynchronously returns the chart view as a `Stream` in the desired [ImageFileFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.ImageFileFormat.html). The output stream can be passed to other components that accept streams, such as PDF, Excel, and Word. The supported image file formats are **JPEG (.jpeg, .jpg) and PNG (.png)**.
+The [GetStreamAsync](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartBase.html#Syncfusion_Maui_Toolkit_Charts_ChartBase_GetStreamAsync_Syncfusion_Maui_Core_ImageFileFormat_) method of [funnel chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfFunnelChart.html) asynchronously returns the chart view as a `Stream` in the desired [ImageFileFormat](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.ImageFileFormat.html). The output stream can be passed to other components that accept streams, such as PDF, Excel, and Word. The supported image file formats are **JPEG (.jpeg, .jpg) and PNG (.png)**.
 
 N> The chart stream can only be rendered when the chart view is added to the visual tree.
 

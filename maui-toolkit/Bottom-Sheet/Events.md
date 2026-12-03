@@ -7,7 +7,7 @@ control: SfBottomSheet
 documentation: UG
 ---
 
-# Events in .NET MAUI Bottom Sheet
+# Events in .NET MAUI bottom sheet
 
 ## StateChanged event
 

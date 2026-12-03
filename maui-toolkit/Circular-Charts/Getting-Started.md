@@ -7,7 +7,7 @@ control: SfCircularChart
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Circular Chart
+# Getting started with .NET MAUI circular chart
 
 This section explains how to populate the circular chart with data, a title, data labels, a legend, and tooltips, as well as the essential aspects for getting started with the circular chart.
 
@@ -180,7 +180,7 @@ public class SalesViewModel
 {% endhighlight %} 
 {% endtabs %} 
 
-## Step 5: Import the Circular Chart namespace
+## Step 5: Import the circular chart namespace
 
 Add the following namespace in your XAML or C#.
 
@@ -197,7 +197,7 @@ using Syncfusion.Maui.Toolkit.Charts;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 6: Add the Circular Chart component
+## Step 6: Add the circular chart component
 
 Create an instance of the Circular Chart control. Then create a `SalesViewModel` instance and set it as the chart's `BindingContext`. This enables property binding from the `SalesViewModel` class.
 

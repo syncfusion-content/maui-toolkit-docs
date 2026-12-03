@@ -7,9 +7,9 @@ control: SfTimePicker
 documentation: ug
 ---  
 
-# Time restriction in .NET MAUI Time Picker
+# Time restriction in .NET MAUI time picker
 
-## Minimum Time
+## Minimum time
 
 The time picker provides an option to restrict the selection of time items using the [MinimumTime](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_MinimumTime) property. This ensures that times beyond the specified minimum time range cannot be selected. The `MinimumTime` value must be less than the `MaximumTime` value. When setting the minimum time, only the hour and minute components are considered.
 
@@ -32,7 +32,7 @@ this.Content = picker;
 
 ![Minimum time in .NET MAUI Time picker.](images/time-restriction/maui-timepicker-timerestriction-minimumtime.png)
 
-## Maximum Time
+## Maximum time
 
 The time picker provides an option to restrict the selection of time items using the [MaximumTime](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_MaximumTime) property. This ensures that times beyond the specified minimum time range cannot be selected. The `MaximumTime` value must be higher than the `MinimumTime` value. When setting the minimum time, only the hour and minute components are considered.
 
@@ -55,9 +55,9 @@ this.Content = picker;
 
 ![Maximum time in .NET MAUI Time picker.](images/time-restriction/maui-timepicker-timerestriction-maximumtime.png)
 
-## Blackout Times
+## Blackout times
 
-The [BlackoutTimes](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_BlackoutTimes) property in the [SfTimePicker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html) component enables you to limit the selection of certain times. You can specify a set of times to disable, preventing users from choosing those times. This feature is helpful for managing availability, such as excluding specific hours of the day.
+The [BlackoutTimes](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_BlackoutTimes) property in the [time picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html) component enables you to limit the selection of certain times. You can specify a set of times to disable, preventing users from choosing those times. This feature is helpful for managing availability, such as excluding specific hours of the day.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}

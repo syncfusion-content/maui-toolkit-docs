@@ -8,9 +8,9 @@ documentation: ug
 keywords: .net maui text input layout, syncfusion text input layout, text input layout maui.
 ---
 
-# Events in .NET MAUI Text Input Layout 
+# Events in .NET MAUI text input layout 
 
-## PasswordVisibilityToggled Event
+## PasswordVisibilityToggled event
 
 The [PasswordVisibilityToggled](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_PasswordVisibilityToggled) event will be triggered whenever you toggle the password toggle icon in the `Text Input Layout`. The event arguments are of type [PasswordVisibilityToggledEventArgs](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.PasswordVisibilityToggledEventArgs.html) and expose the following property:
 

@@ -7,7 +7,7 @@ control: SfCircularProgressBar
 documentation: ug
 ---
 
-# Custom Content in .NET MAUI Circular Progress Bar
+# Custom content in .NET MAUI circular progress bar
 
 In the circular progress bar, add any view to the center using the [`Content`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_Toolkit_ProgressBar_SfCircularProgressBar_Content) property. 
 

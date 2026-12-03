@@ -7,7 +7,7 @@ control: SfDateTimePicker
 documentation: ug
 ---
 
-# About Syncfusion .NET MAUI Date Time Picker Control
+# About Syncfusion .NET MAUI date time picker control
 
 The Syncfusion<sup>&reg;</sup> [.NET MAUI Date Time Picker](https://www.syncfusion.com/maui-controls/maui-datetimepicker) provides a way to pick a date, time, or date and time. The Date Time Picker also enables you to set date ranges and date and time formats and to customize its dialog appearance by configuring its header, footer, and more.
 
@@ -93,7 +93,7 @@ The following table summarizes the globalization support available in this contr
 - [Calendar](https://help.syncfusion.com/maui-toolkit/calendar/overview) for navigating and selecting dates using full calendar views.
 - [Time Picker](https://help.syncfusion.com/maui-toolkit/timepicker/overview) for picking time values with an intuitive clock‑style interface.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/datetimepicker/getting-started) shows a step‑by‑step guide to begin using the Date Time Picker control.  
 - [Formatting](https://help.syncfusion.com/maui-toolkit/datetimepicker/formatting) explains how to configure date and time formats.  

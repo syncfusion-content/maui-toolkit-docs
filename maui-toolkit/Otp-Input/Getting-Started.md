@@ -7,7 +7,7 @@ control: SfOtpInput
 documentation: UG
 ---
 
-# Getting Started with .NET MAUI OTP Input
+# Getting started with .NET MAUI OTP input
 
 This section provides a detailed guide on how to get started with the [OTP Input](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.OtpInput.SfOtpInput.html) for .NET MAUI and includes a walkthrough to configure the .NET MAUI OTP Input in a real-time scenario. Follow the steps below to add the .NET MAUI OTP Input to your project.
 
@@ -105,7 +105,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Import OTP Input namespace
+## Step 4: Import OTP input namespace
 
 Add the following namespace in your XAML or C#.
 {% tabs %}
@@ -121,7 +121,7 @@ using Syncfusion.Maui.Toolkit.OtpInput;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Add the OTP Input component
+## Step 5: Add the OTP input component
 
 You can specify the value of OTP Input by using the [Value](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.OtpInput.SfOtpInput.html#Syncfusion_Maui_Toolkit_OtpInput_SfOtpInput_Value) property.
 

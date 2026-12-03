@@ -7,7 +7,7 @@ control: Calendar
 documentation: ug
 ---
 
-# Views in .NET MAUI Calendar control
+# Views in .NET MAUI calendar control
 The .NET MAUI Calendar control has four Calendar views to display. It can be assigned to the control by using the [View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_View) property. By default, the `Month` view is initially rendered. The current date will be displayed initially for all the Calendar views.
 
 ## Month view

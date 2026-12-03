@@ -7,7 +7,7 @@ control: SfTabView
 documentation: UG
 ---
 
-# How to Select a Tab Item Programmatically in .NET MAUI Tab View?
+# How to select a tab item programmatically in .NET MAUI tab view?
 
 ## Programmatically select the tab item
 

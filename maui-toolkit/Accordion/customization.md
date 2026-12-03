@@ -7,7 +7,7 @@ control: SfAccordion
 documentation: ug
 --- 
 
-# Customization in .NET MAUI Accordion (SfAccordion)
+# Customization in .NET MAUI accordion
 
 ## Animation duration
 

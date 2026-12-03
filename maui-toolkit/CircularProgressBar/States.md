@@ -7,7 +7,7 @@ control: SfCircularProgressBar
 documentation: ug
 ---
 
-# States in .NET MAUI Circular Progress Bar
+# States in .NET MAUI circular progress bar
 
 Configure the states of the circular progress bar control depending on the usage.
 

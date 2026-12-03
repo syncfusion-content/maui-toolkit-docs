@@ -7,7 +7,7 @@ control: SfEffectsView
 documentation: UG
 ---
 
-# Getting Started with .NET MAUI Effects View
+# Getting started with .NET MAUI effects view
 
 This section guides you through setting up and configuring the [Effects View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.EffectsView.SfEffectsView.html) in your .NET MAUI application. Follow the steps below to add `Effects View` to your project.
 

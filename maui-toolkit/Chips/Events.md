@@ -7,9 +7,9 @@ control: Chips
 documentation: ug
 ---
 
-# Events in .NET MAUI Chips
+# Events in .NET MAUI chips
 
-## SelectionChanging Event
+## SelectionChanging event
 
 The [SelectionChanging](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_SelectionChanging) event is triggered before the Chip is selected. You can restrict a chip from being selected, by canceling this event, by setting `Cancel` property in the event argument to true. The argument contains the following information,
 
@@ -17,7 +17,7 @@ The [SelectionChanging](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.M
  * [RemovedItem] - Used to get the previous selected or deselected chip from `Chip Group`.
  * [Cancel] - Used to set the value indicating whether the selection should be canceled. 
 
-## SelectionChanged Event
+## SelectionChanged event
 The [SelectionChanged](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_SelectionChanged) event triggered after a chip is selected. The argument contains the following information,
 
  * [AddedItem] - Get the selected chip from `Chip Group`.
@@ -29,7 +29,7 @@ N>  Currently, [Choice](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.M
 
 The [ChipClicked](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_ChipClicked) event is triggered when a chip clicked in the [Chip Group]. The event argument is type of `EventArgs`.
 
-## ItemRemoved Event
+## ItemRemoved event
 
 The [ItemRemoved](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_ItemRemoved) event is triggered after the chip is removed from `Chip Group`. The argument contains the following information,
 

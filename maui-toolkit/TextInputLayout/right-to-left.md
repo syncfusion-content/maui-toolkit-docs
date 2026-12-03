@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui text input layout, syncfusion text input layout, text input layout maui.
 ---
 
-# Right-to-Left in .NET MAUI Text Input Layout
+# Right-to-Left in .NET MAUI text input layout
 
 The `Text Input Layout` supports to changing the flow of text to the right-to-left direction by setting the [FlowDirection](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.device.flowdirection?view=net-maui-8.0) to `RightToLeft.`
 

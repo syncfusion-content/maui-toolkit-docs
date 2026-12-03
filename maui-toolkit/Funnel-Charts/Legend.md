@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui funnel chart, chart legend, legend wrap, legend view, legend layout, chart legend items, legend alignment.
 ---
 
-# Legend in .NET MAUI Funnel Chart
+# Legend in .NET MAUI funnel chart
 
 The [Legend](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartBase.html#Syncfusion_Maui_Toolkit_Charts_ChartBase_Legend) provides a list of data points, helping to identify the corresponding funnel segments in the chart. Here's a detailed guide on how to define and customize the legend in the funnel chart.
 
@@ -215,7 +215,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-## Legend Title
+## Legend title
 
 The legend title can be displayed above the legend items using the `Title` property in the `ChartLegend` class. The `Title` property accepts either a `string` or a custom `View`.
 
@@ -251,7 +251,7 @@ this.Content = chart;
 
 ![Legend Title Support as string in .NET MAUI Funnel Chart](Legend-images/legend_title_as_string.png)
 
-### Legend title as Custom view
+### Legend title as custom view
 
 A custom `View` can be assigned to the `Title` property to display customized content, such as a layout containing a CheckBox and label, as the legend header.
 

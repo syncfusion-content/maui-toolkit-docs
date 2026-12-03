@@ -7,9 +7,9 @@ control: SfSunburstChart
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Sunburst Chart Control
+# About Syncfusion® .NET MAUI sunburst chart control
 
-The Syncfusion<sup>®</sup> .NET MAUI Sunburst Chart ([SfSunburstChart](https://www.syncfusion.com/maui-controls/maui-sunburst-charts)) is used to visualize hierarchical data structures. The chart organizes data in multiple levels, where each level represents a different category or subcategory. This visualization helps users understand relationships and dependencies within the data in an intuitive and user-friendly way.
+The Syncfusion<sup>®</sup> .NET MAUI Sunburst Chart ([SunburstChart](https://www.syncfusion.com/maui-controls/maui-sunburst-charts)) is used to visualize hierarchical data structures. The chart organizes data in multiple levels, where each level represents a different category or subcategory. This visualization helps users understand relationships and dependencies within the data in an intuitive and user-friendly way.
 
 ![Overview of MAUI Sunburst Chart.](Overview_image\maui_sunburst_overview.png)
 
@@ -89,7 +89,7 @@ The following table summarizes the globalization support available in this contr
 - [Circular Charts](https://help.syncfusion.com/maui-toolkit/circular-charts/overview) for representing proportional data using pie and doughnut charts.
 - [Cartesian Charts](https://help.syncfusion.com/maui-toolkit/cartesian-charts/overview) for visualizing tabular data trends and comparisons.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/sunburstchart/getting-started) shows a step‑by‑step guide to begin using the Sunburst Chart control.  
 - [Appearance](https://help.syncfusion.com/maui-toolkit/sunburstchart/appearance) explains how to customize chart appearance and styling.  

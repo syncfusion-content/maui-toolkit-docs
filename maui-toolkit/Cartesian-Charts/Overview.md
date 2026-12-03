@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui sfCartesianChart overview,  introduction to sfCartesianChart in .net maui, exploring sfCartesianChart in .net maui.
 ---
 
-# About Syncfusion® .NET MAUI Cartesian Chart Control
+# About Syncfusion® .NET MAUI Cartesian chart control
 
 The Syncfusion® [.NET MAUI Cartesian chart](https://www.syncfusion.com/maui-controls/maui-cartesian-charts) provides a perfect way to visualize data with a high level of user involvement that focuses on development, productivity, and simplicity of use. Chart also provides a wide variety of charting features that can be used to visualize large quantities of data, as well as flexibility in data binding and user customization.
 
@@ -92,7 +92,7 @@ The following table summarizes the globalization support available in this contr
 - [Funnel Charts](https://help.syncfusion.com/maui-toolkit/funnel-charts/overview) for visualizing stages in a process or pipeline.
 - [Pyramid Charts](https://help.syncfusion.com/maui-toolkit/pyramid-charts/overview) for hierarchical or comparative data representation.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started) shows how to begin using the Cartesian chart control step by step.  
 - [Customization and Styling](https://help.syncfusion.com/maui-toolkit/cartesian-charts/appearance) shows how to configure chart appearance, axes, gridlines, labels, legends, and themes.  

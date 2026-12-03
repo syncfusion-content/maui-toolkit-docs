@@ -8,11 +8,11 @@ documentation: ug
 keywords: .net maui cartesian chart trackball, maui chart trackball, .net maui trackball customization, syncfusion maui trackball chart, cartesian trackball maui, .net maui trackball visualization.
 ---
 
-# Trackball in .NET MAUI Cartesian Chart
+# Trackball in .NET MAUI Cartesian chart
 
 The trackball allows you to show a tooltip for the nearest data points when you interact with the chart area. On mobile, long-press the chart to show the trackball, and drag the chart to change the trackball's location constantly. To display the trackball on the desktop, move the cursor over the chart area.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCartesianChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Cartesian chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started)** guide.
 
 ## Enable trackball
 

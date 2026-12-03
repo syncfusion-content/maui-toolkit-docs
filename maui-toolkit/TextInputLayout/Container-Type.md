@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui text input layout, syncfusion text input layout, text input layout maui.
 ---
 
-# Container Type in .NET MAUI Text Input Layout 
+# Container type in .NET MAUI text input layout 
 
 Containers improve the discoverability of input view by creating a contrast between the input view and assistive elements.
 
@@ -101,7 +101,7 @@ inputLayout.Content = new Entry();
 >**NOTE**
 It is applicable for the outline border when setting the container type to `Outlined`.
 
-### Custom Padding
+### Custom padding
 
 Spaces around the input view can be customized by setting the [InputViewPadding](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_InputViewPadding) property to [Thickness](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.thickness?view=net-maui-8.0) value.
 

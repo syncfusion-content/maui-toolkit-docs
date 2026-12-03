@@ -7,7 +7,7 @@ control: SfOtpInput
 documentation: UG
 ---
 
-# Customization in .NET MAUI OTP Input
+# Customization in .NET MAUI OTP input
 
 An [OTP Input](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.OtpInput.SfOtpInput.html) consists of multiple customizable elements to enhance its appearance and functionality.
 
@@ -326,7 +326,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ## Auto focus
 
-The [AutoFocus](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.OtpInput.SfOtpInput.html#Syncfusion_Maui_Toolkit_OtpInput_SfOtpInput_AutoFocus) property in SfOtpInput is used to automatically set focus to the first input field when the control is loaded. This improves usability by allowing users to start entering the OTP immediately without manually selecting a field.
+The [AutoFocus](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.OtpInput.SfOtpInput.html#Syncfusion_Maui_Toolkit_OtpInput_SfOtpInput_AutoFocus) property in OTP input is used to automatically set focus to the first input field when the control is loaded. This improves usability by allowing users to start entering the OTP immediately without manually selecting a field.
 
 {% tabs %}
 {% highlight xaml %}

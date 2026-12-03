@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui chart axis range style, axis range styles maui chart, customize axis elements maui chart, chart axis label style maui, syncfusion maui axis range style.
 ---
 
-# Axis Range Styles in .NET MAUI Cartesian Chart
+# Axis range styles in .NET MAUI Cartesian chart
 
 The [RangeStyles]() property allows you to customize the appearance of individual axis elements within a specified range.
 

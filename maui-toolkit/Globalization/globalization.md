@@ -11,7 +11,7 @@ documentation: UG
 
 Syncfusion<sup>®</sup> .NET MAUI Toolkit controls are lightweight, open-source UI components designed to deliver consistent and adaptable user experiences across global audiences. These controls support essential globalization and accessibility features to help developers build culturally-aware and inclusive applications.
 
-## Key Globalization Features
+## Key globalization features
 
 - **Localization**
   Enable multilingual applications by adapting UI text and content to different languages and cultures.
@@ -27,7 +27,7 @@ Syncfusion<sup>®</sup> .NET MAUI Toolkit controls are lightweight, open-source 
   - **Screen Reader** support  
   - **Keyboard Navigation** for non-touch interactions
 
-## Globalization Support Across Toolkit Controls
+## Globalization support across Toolkit controls
 
 Below is the summary of globalization capabilities supported by Syncfusion<sup>®</sup> .NET MAUI Toolkit controls.
 
@@ -391,7 +391,7 @@ Below is the summary of globalization capabilities supported by Syncfusion<sup>�
 </table>
 
 
-## See Also  
+## See also  
 
 - [Syncfusion® .NET MAUI Toolkit Overview](https://help.syncfusion.com/maui-toolkit/introduction/overview)  
 

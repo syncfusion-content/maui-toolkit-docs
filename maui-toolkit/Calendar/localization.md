@@ -7,7 +7,7 @@ control: SfCalendar
 documentation: ug
 ---
 
-# Localization in .NET MAUI Calendar control
+# Localization in .NET MAUI calendar control
 
 By default, the calendar control supports US English localizations. You can change to other languages by adding the `Globalization` namespace to your application.
 

@@ -7,7 +7,7 @@ control: SfPopup
 documentation: ug
 --- 
 
-# Overview of .NET MAUI Popup
+# Overview of .NET MAUI popup
 
 Syncfusion® [.NET MAUI Popup](https://www.syncfusion.com/maui-controls/maui-popup) layout allows you to display an alert message with customizable buttons or load any desired view inside a popup. It provides options to fully customize the popup with custom header, body, and footer capabilities, allowing you to display important information precisely how users want to.
 
@@ -87,7 +87,7 @@ The following table summarizes the globalization support available in this contr
 - [Navigation Drawer](https://help.syncfusion.com/maui-toolkit/navigationdrawer/overview) for slide‑in panels.
 - [OTP Input](https://help.syncfusion.com/maui-toolkit/otp-input/overview) for digit‑based input scenarios.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/popup/getting-started) shows a step‑by‑step guide to begin using the Popup control.  
 - [Customization](https://help.syncfusion.com/maui-toolkit/popup/layout-customizations) explains how to customize layout and appearance.  

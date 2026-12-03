@@ -7,7 +7,7 @@ control: SfPolarChart
 documentation: ug
 ---
 
-# Axis in .NET MAUI Polar Chart
+# Axis in .NET MAUI polar chart
 
 The [ChartAxis](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartAxis.html) is used to locate a data point within the chart area. Charts usually consist of two axes, which are used to measure and categorize data: a primary axis and a secondary axis.
 

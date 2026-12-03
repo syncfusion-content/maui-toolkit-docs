@@ -7,7 +7,7 @@ control: SfEffectsView
 documentation: UG
 ---
 
-# About Syncfusion® .NET MAUI Effects View Control
+# About Syncfusion® .NET MAUI effects view control
 
 The Syncfusion<sup>&reg;</sup> [.NET MAUI EffectsView](https://www.syncfusion.com/maui-controls/maui-effects-view) is a container control that provides modern effects such as ripple, selection, scaling, and rotation. Users can render these effects through touch interactions like touch down, touch up, long press, and by utilizing the available APIs.
 
@@ -32,7 +32,7 @@ The Syncfusion<sup>&reg;</sup> [.NET MAUI EffectsView](https://www.syncfusion.co
 - [Cards](https://help.syncfusion.com/maui-toolkit/cards/overview) for stylized content containers.
 - [Popup](https://help.syncfusion.com/maui-toolkit/popup/overview) for overlay effects and transitions.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/effects-view/getting-started) shows a step‑by‑step guide to begin using the Effects View control.  
 - [Effects](https://help.syncfusion.com/maui-toolkit/effects-view/effects/highlight) lets you apply visual effects like highlight, ripple, or selection to make interactions stand out.  

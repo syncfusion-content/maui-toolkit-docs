@@ -7,7 +7,7 @@ control: Overview
 documentation: UG
 ---
 
-# Build Modern .NET MAUI Apps with Syncfusion® Toolkit
+# Build modern .NET MAUI apps with Syncfusion® Toolkit
 
 The Syncfusion<sup>®</sup> Toolkit for .NET MAUI provides a powerful collection of UI components designed to help you create rich, high-performance mobile and desktop applications with ease.
 
@@ -16,7 +16,7 @@ Whether you're building data-driven dashboards, enterprise apps, or feature-rich
 
 <img src="../Images/maui-toolkit-banner.webp" alt=".NET MAUI Toolkit banner" />
 
-## Supported Platforms
+## Supported platforms
 
 <table class="platform-table">
   <thead>
@@ -50,7 +50,7 @@ Whether you're building data-driven dashboards, enterprise apps, or feature-rich
 * .NET 10.0
 * .NET 11.0
 
-## Controls List
+## Controls list
 
 <style>
 #table

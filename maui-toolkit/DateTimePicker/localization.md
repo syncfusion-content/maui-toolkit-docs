@@ -7,7 +7,7 @@ control: SfDateTimePicker
 documentation: ug
 ---
 
-# Localization in .NET MAUI Date Time Picker control
+# Localization in .NET MAUI date time picker control
 
 Localization is the process of translating the application resources into different language for the specific cultures. The `SfDateTimePicker` can be localized by adding `resource` file. In `SfDateTimePicker`, provides the support to localize the below strings
 

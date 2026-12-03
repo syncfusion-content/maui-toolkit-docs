@@ -7,7 +7,7 @@ control: SfNavigationDrawer
 documentation: UG
 ---
 
-# Setting Toggle Animations in .NET MAUI Navigation Drawer
+# Setting toggle animations in .NET MAUI navigation drawer
 
 The drawer toggling animation can be changed using the [Transition](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NavigationDrawer.DrawerSettings.html#Syncfusion_Maui_Toolkit_NavigationDrawer_DrawerSettings_Transition) property. It can be set to three different values.
 

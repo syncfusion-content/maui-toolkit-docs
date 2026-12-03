@@ -7,7 +7,7 @@ control: SfOtpInput
 documentation: UG
 ---
 
-# About Syncfusion® .NET MAUI OTP Input Control
+# About Syncfusion® .NET MAUI OTP input control
 
 The Syncfusion<sup>&reg;</sup> [.NET MAUI OTP Input](https://www.syncfusion.com/maui-controls/maui-otpinput) (`SfOtpInput`) control is used to capture one-time passwords (OTP) in a structured and user-friendly format. It simplifies the process of entering verification codes received through SMS, email, or authentication apps, improving usability and security in .NET MAUI applications.
 
@@ -81,7 +81,7 @@ The following table summarizes the globalization support available in this contr
 - [Numeric Entry](https://help.syncfusion.com/maui-toolkit/numericentry/overview) for precise numeric input and validation scenarios, complementing OTP’s digit‑based entry.
 - [Numeric UpDown](https://help.syncfusion.com/maui-toolkit/numericupdown/overview) for controlled numeric adjustments with increment/decrement buttons, offering another structured input option.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/otp-input/getting-started) shows a step‑by‑step guide to begin using the OTP Input control.  
 - [Input Types](https://help.syncfusion.com/maui-toolkit/otp-input/input-types) explains the different input modes supported.  

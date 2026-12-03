@@ -7,7 +7,7 @@ control : Interactive Viewer
 documentation : ug
 ---
 
-# About Syncfusion® .NET MAUI Interactive Viewer Control 
+# About Syncfusion® .NET MAUI interactive viewer control 
 
 The  [`.NET MAUI Interactive Viewer`](https://www.syncfusion.com/maui-controls/maui-interactive-viewer) provides intuitive navigation of visual content through zooming, panning, and rotating. It delivers a smooth viewing experience across desktop and mobile platforms, making it ideal for displaying large images, diagrams, and other graphical content.
 
@@ -33,7 +33,7 @@ The  [`.NET MAUI Interactive Viewer`](https://www.syncfusion.com/maui-controls/m
 - [Carousel](https://help.syncfusion.com/maui-toolkit/carousel-view/overview) for displaying and navigating collections of images and visual content.
 - [Cards](https://help.syncfusion.com/maui-toolkit/cards/overview) for presenting visual content in structured and interactive layouts.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/Interactive-Viewer/getting-started) shows how to begin using the Interactive Viewer control step by step.
 - [Zooming and Panning](https://help.syncfusion.com/maui-toolkit/Interactive-Viewer/zooming) shows how to navigate visual content using zoom and pan interactions.

@@ -7,7 +7,7 @@ control: SfButton
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Button
+# Getting started with .NET MAUI button
 
 This section guides you through setting up and configuring a [Button](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html) in your .NET MAUI application. Follow the steps below to add a basic Button to your project.
 
@@ -102,7 +102,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Import Buttons namespace
+## Step 4: Import buttons namespace
 
 Add the following namespace in your XAML or C#.
 {% tabs %}
@@ -118,7 +118,7 @@ using Syncfusion.Maui.Toolkit.Buttons;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Add the Button component
+## Step 5: Add the button component
 
 Create an instance for the Button control, and add it as content.
 

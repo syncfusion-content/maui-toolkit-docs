@@ -7,7 +7,7 @@ control: SfCircularProgressBar
 documentation: ug
 ---
 
-# Appearance in .NET MAUI Circular Progress Bar
+# Appearance in .NET MAUI circular progress bar
 
 ## Angle
 

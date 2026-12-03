@@ -7,7 +7,7 @@ control : Carousel
 documentation : ug
 ---
 
-# How to Perform an Action When an Item Changes in .NET MAUI Carousel
+# How to perform an action when an item changes in .NET MAUI carousel
 
 We can perform the operation while changing the CarouselItem using the [SelectionChanged](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_SelectionChanged) event. The SelectionChanged event returns the OldItem and selected NewItem.
 

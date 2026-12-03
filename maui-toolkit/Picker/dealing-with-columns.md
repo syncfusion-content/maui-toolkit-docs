@@ -7,7 +7,7 @@ control: SfPicker
 documentation: ug
 ---
 
-# Columns in .NET MAUI Picker control
+# Columns in .NET MAUI picker control
 
 This section explains the customization of picker columns.
 
@@ -169,7 +169,7 @@ Customize the ItemSource of every column by setting the `ItemSource` property in
 
 ### Column divider color
 
-Customize the column divider color when the picker consists of more than one column using the [ColumnDividerColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_ColumnDividerColor) property in [SfPicker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html).
+Customize the column divider color when the picker consists of more than one column using the [ColumnDividerColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_ColumnDividerColor) property in [picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html).
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}

@@ -7,7 +7,7 @@ control: SfTabView
 documentation: UG
 ---
 
-# Center Button Customization in .NET MAUI Tab View
+# Center button customization in .NET MAUI tab view
 
 This section explains how to enable and customize the center button in .NET MAUI [Tab View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html).
 

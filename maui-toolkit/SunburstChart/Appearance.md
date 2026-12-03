@@ -7,13 +7,13 @@ control: SfSunburstChart
 documentation: ug
 ---
 
-# Appearance in .NET MAUI Sunburst Chart
+# Appearance in .NET MAUI sunburst chart
 
-The appearance of the [SfSunburstChart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SfSunburstChart.html) can be customized using properties such as Title, Angle, Radius, Inner radius, and Stroke, which allow you to enhance the visual presentation of your application.
+The appearance of the [sunburst chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SfSunburstChart.html) can be customized using properties such as Title, Angle, Radius, Inner radius, and Stroke, which allow you to enhance the visual presentation of your application.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Sunburst Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/sunburstchart/getting-started)** guide.
 
-## Add a Title
+## Add a title
 The title of the sunburst chart provides quick information to the user about the data being plotted in the chart. The [Title](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SfSunburstChart.html#Syncfusion_Maui_Toolkit_SunburstChart_SfSunburstChart_Title) property accepts a `View` and is used to set a title for the sunburst chart. The following example uses a `Label` as the title within a `ContentPage`.
 
 {% tabs %} 
@@ -173,7 +173,7 @@ this.Content = sunburst;
 
 ![Stroke and stroke width in MAUI Sunburst Chart.](Appearance_images/maui_stroke_output.png)
 
-## Level Based Segment Coloring
+## Level based segment coloring
 
 The appearance of segments at each hierarchy level can be customized by using the [Fill]() property of the [SunburstHierarchicalLevel](). This property applies the specified brush to all segments generated from the corresponding hierarchy level, allowing each level to have a distinct visual appearance and making it easier to identify the hierarchy depth.
 

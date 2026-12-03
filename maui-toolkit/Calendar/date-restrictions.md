@@ -7,7 +7,7 @@ control: SfCalendar
 documentation: ug
 ---
 
-# Date Restrictions in .NET MAUI Calendar control
+# Date restrictions in .NET MAUI calendar control
 
 ## Minimum date
 The [MinimumDate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_MinimumDate) property will restrict the backward navigation of date selection and also you cannot swipe beyond the minimum date range.

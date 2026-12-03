@@ -7,7 +7,7 @@ control:  SfNumericUpDown
 documentation: ug
 ---
 
-# UpDown Button in .NET MAUI Numeric UpDown
+# UpDown button in .NET MAUI numeric UpDown
 
 This section describes how to change the value in the [Numeric UpDown](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html) control using keys, mouse scrolling, and the up-down button
 
@@ -234,7 +234,7 @@ N> The UpDownButton template only supports Inline Placement mode.
 
 ![UpDownButtonTemplate support in .NET MAUI Numeric UpDown](UpDownButton_images/UpDownButtonTemplate.png)
 
-## Auto reverse in SfNumericUpDown
+## Auto reverse in numeric up-down
 
 [Auto-reverse](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html#Syncfusion_Maui_Toolkit_NumericUpDown_SfNumericUpDown_AutoReverse) in NumericUpDown allows the control to automatically switch direction when reaching its [Minimum](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_Minimum) or [Maximum](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_Maximum) value. When incrementing, it starts at the `Minimum` and progresses to the `Maximum`, and conversely.
 

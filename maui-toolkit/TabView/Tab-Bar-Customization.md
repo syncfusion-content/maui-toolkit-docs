@@ -7,7 +7,7 @@ control: SfTabView
 documentation: UG
 ---
 
-# Customize the Tab Bar in .NET MAUI Tab View
+# Customize the tab bar in .NET MAUI tab view
 
 ## Tab width options
 
@@ -147,7 +147,7 @@ SfTabView tabView = new SfTabView();
 
 ## Header item spacing
 
-The [HeaderItemSpacing](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_HeaderItemSpacing) property is used to control the spacing between adjacent tab header items in the SfTabView. This property helps improve readability and visual alignment by adjusting the gap between each tab header.
+The [HeaderItemSpacing](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_HeaderItemSpacing) property is used to control the spacing between adjacent tab header items in the tab view. This property helps improve readability and visual alignment by adjusting the gap between each tab header.
 
 {% tabs %}
 

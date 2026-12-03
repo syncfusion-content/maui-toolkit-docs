@@ -7,7 +7,7 @@ control: Segmented Control
 documentation: ug
 ---
 
-# Events in .NET MAUI Segmented Control
+# Events in .NET MAUI segmented control
 
 The Segmented Control supports the [Tapped](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_Tapped), and [SelectionChanged](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_SelectionChanged) events to interact with .NET MAUI Segmented Control
 
@@ -17,7 +17,7 @@ A Tapped event occurs, each time a segment tapped.
 
 Below is a list of the arguments:
 
-* `Sender`: This contains the [SfSegmentedControl](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#constructors) object.
+* `Sender`: This contains the [segmented control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#constructors) object.
 
 * [Tapped](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_Tapped): The tapped action performed on an Segment can be found in the [SegmentTappedEventArgs](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SegmentTappedEventArgs.html), you can see details about the [SegmentItem](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SegmentTappedEventArgs.html#Syncfusion_Maui_Toolkit_SegmentedControl_SegmentTappedEventArgs_SegmentItem).
 

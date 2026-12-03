@@ -7,6 +7,6 @@ control: SfEffectsView
 documentation: UG
 ---
 
-# Effects in .NET MAUI Effects View
+# Effects in .NET MAUI effects view
 
 The [Effects View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.EffectsView.SfEffectsView.html) control provides modern effects such as highlight, ripple, selection, scaling, and rotation. This section explains these effects in detail.

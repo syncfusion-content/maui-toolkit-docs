@@ -7,7 +7,7 @@ control: SfLinearProgressBar
 documentation: ug
 ---
 
-# Appearance in .NET MAUI Linear Progress Bar
+# Appearance in .NET MAUI linear progress bar
 
 ## Range colors
 

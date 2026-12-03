@@ -7,16 +7,16 @@ control: SfAccordion
 documentation: ug
 --- 
 
-# Accordion Events in .NET MAUI Accordion (SfAccordion)
+# Accordion events in .NET MAUI accordion
 
-There are four built-in events in the SfAccordion control namely:
+There are four built-in events in the accordion control namely:
 
 * `Expanding`
 * `Expanded`
 * `Collapsing`
 * `Collapsed`
 
-## Expanding Event
+## Expanding event
 
 The `Expanding` event will be triggered when the accordion item is being expanded. It can cancel the expansion using `ExpandingAndCollapsingEventArgs`, which contains the following property:
 
@@ -47,7 +47,7 @@ private void accordion_Expanding(object sender, Syncfusion.Maui.Toolkit.Accordio
 {% endhighlight %}
 {% endtabs %}
 
-## Expanded Event
+## Expanded event
 
 The `Expanded` event is triggered when an accordion item is fully expanded. You can execute your own code when this event occurs.
 
@@ -73,7 +73,7 @@ private void accordion_Expanded(object sender, Syncfusion.Maui.Toolkit.Accordion
 {% endhighlight %}
 {% endtabs %}
 
-## Collapsing Event
+## Collapsing event
 
 The `Collapsing` event will be triggered when the expander control is being collapsed. You can cancel the collapsing using `ExpandingAndCollapsingEventArgs`, which contains the following property:
 
@@ -104,7 +104,7 @@ private void accordion_Collapsing(object sender, Syncfusion.Maui.Toolkit.Accordi
 {% endhighlight %}
 {% endtabs %}
 
-## Collapsed Event 
+## Collapsed event 
 
 The `Collapsed` event is triggered when an accordion item is collapsed. You can execute your own code when this event occurs.
 

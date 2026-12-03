@@ -7,7 +7,7 @@ control: SfBottomSheet
 documentation: UG
 ---
 
-# Getting Started with .NET MAUI Bottom Sheet
+# Getting started with .NET MAUI bottom sheet
 
 This section provides a comprehensive overview of how to get started with the [Bottom Sheet](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html) for .NET MAUI and illustrates how to configure the .NET MAUI Bottom Sheet in a real-time scenario. Follow the steps below to add the .NET MAUI Bottom Sheet to your project.
 
@@ -105,7 +105,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Create Model
+## Step 4: Create model
 
 The following code demonstrates how to add a Bottom Sheet that displays detailed book information. It uses a ViewModel for effective data binding to ensure seamless updates and interaction.
 
@@ -127,7 +127,7 @@ public class Book
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Initialize View Model
+## Step 5: Initialize view model
 Create a model repository class with a `Books` collection property initialized with a set of data objects, and save it as `BookViewModel.cs` file:
 
 {% tabs %}
@@ -201,7 +201,7 @@ using Syncfusion.Maui.Toolkit.BottomSheet;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 7: Add the Bottom Sheet component
+## Step 7: Add the bottom sheet component
 
 Initialize the `Bottom Sheet` component with properties and events.
 

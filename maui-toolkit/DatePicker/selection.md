@@ -7,11 +7,11 @@ control: SfDatePicker
 documentation: ug
 ---
 
-# Selection in .NET MAUI Date Picker control
+# Selection in .NET MAUI date picker control
 
-## Set selected date to the Date Picker
+## Set selected date to the date picker
 
-The SfDatePicker control allows you to select the date using the [SelectedDate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html#Syncfusion_Maui_Picker_SfDatePicker_SelectedDate) property in the [SfDatePicker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html). The default value of the `SelectedDate` is the current date.
+The date picker control allows you to select the date using the [SelectedDate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html#Syncfusion_Maui_Picker_SfDatePicker_SelectedDate) property in the [date picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html). The default value of the `SelectedDate` is the current date.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="2" %}

@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui text input layout, syncfusion text input layout, text input layout maui, .net maui hint label.
 ---
 
-# Getting Started with .NET MAUI Text Input Layout
+# Getting started with .NET MAUI text input layout
 
 This section guides you through setting up and configuring a [Text Input Layout](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html) in your .NET MAUI application. Follow the steps below to add a basic TextInputLayout to your project.
 
@@ -121,7 +121,7 @@ using Syncfusion.Maui.Toolkit.TextInputLayout;
 
 ## Step 5: Add the TextInputLayout component
 
-### Adding the .NET MAUI Text Input Layout control
+### Adding the .NET MAUI text input layout control
 
 Add any input view control such as [Entry](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/entry) and [Editor](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/editor) controls and add hint label (floating label).
 

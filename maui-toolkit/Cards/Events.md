@@ -7,7 +7,7 @@ control: Cards
 documentation: ug
 ---
 
-# Events in MAUI Cards
+# Events in MAUI cards
 
 ## Tapped
 

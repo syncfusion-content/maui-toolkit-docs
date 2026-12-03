@@ -7,7 +7,7 @@ control: SfCircularProgressBar
 documentation: ug
 ---
 
-# Events in .NET MAUI Circular Progress Bar
+# Events in .NET MAUI circular progress bar
 
 ## ProgressChanged
 

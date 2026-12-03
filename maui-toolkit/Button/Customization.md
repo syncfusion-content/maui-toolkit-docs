@@ -7,11 +7,11 @@ control: Sfbutton
 documentation: ug
 ---
 
-# Customization in .NET MAUI Button
+# Customization in .NET MAUI button
 
 The [.NET MAUI Button](https://www.syncfusion.com/maui-controls/maui-button) control supports to customize the border color, image width, corner radius, background color, and more. The button control can be customized using the following properties:
 
-## Text Customization
+## Text customization
 
 The text inside the button can be customized by its text color, font size, font attributes, font family and text alignment.
 
@@ -36,7 +36,7 @@ button.CornerRadius= 10;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with text color](images/customization-images/Button_textcolor.png)
+![button with text color](images/customization-images/Button_textcolor.png)
 
 ### FontSize
 
@@ -59,7 +59,7 @@ button.CornerRadius= 10;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with font size](images/customization-images/Button_fontsize.png)
+![button with font size](images/customization-images/Button_fontsize.png)
 
 ### FontAttributes
 
@@ -82,7 +82,7 @@ button.CornerRadius= 10;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with fontattributes](images/customization-images/Button_fontattributes.png)
+![button with fontattributes](images/customization-images/Button_fontattributes.png)
 
 ### FontFamily
 
@@ -105,7 +105,7 @@ button.CornerRadius= 10;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with fontfamily](images/customization-images/Button_fontfamily.jpg)
+![button with fontfamily](images/customization-images/Button_fontfamily.jpg)
 
 ### TextAlignment
 
@@ -128,7 +128,7 @@ button.VerticalTextAlignment = TextAlignment.Center;
 {% endhighlight %}
 {% endtabs %}
 
-### Text Transform
+### Text transform
 
 Users can now customize the [Button](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html) text casing using the [`TextTransform`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html#Syncfusion_Maui_Toolkit_Buttons_SfButton_TextTransform) property. They can easily switch between uppercase, lowercase, none, or default casing.
 
@@ -183,13 +183,13 @@ button.ImageSource="Cart.png";
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with LineBreakMode](images/customization-images/Button_linebreakmode.png)
+![button with LineBreakMode](images/customization-images/Button_linebreakmode.png)
 
-## Background Customization
+## Background customization
 
 The background of the button can be customized by its background color, border color, border width and corner radius.
 
-### Background Color
+### Background color
 
 The [`Background`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html#Syncfusion_Maui_Toolkit_Buttons_SfButton_Background) property is used to customize the background color of [Button](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html).
 
@@ -210,13 +210,13 @@ button.CornerRadius= 10;
 {% endhighlight %}
 {% endtabs %}
 
-N> When defining the background colors of the SfButton control, always use the `Background` property instead of the `BackgroundColor` property.
+N> When defining the background colors of the button control, always use the `Background` property instead of the `BackgroundColor` property.
 
-![SfButton with background color](images/customization-images/Button_backgroundcolor.png)
+![button with background color](images/customization-images/Button_backgroundcolor.png)
 
 ### Button background image
 
-The button background image can be defined using the [BackgroundImageSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ButtonBase.html#Syncfusion_Maui_Toolkit_ButtonBase_BackgroundImageSource) property of [SfButton](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html).
+The button background image can be defined using the [BackgroundImageSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ButtonBase.html#Syncfusion_Maui_Toolkit_ButtonBase_BackgroundImageSource) property of [button](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html).
 
 {% tabs %}
 {% highlight xaml %}
@@ -264,7 +264,7 @@ button.CornerRadius= 10;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with stroke](images/customization-images/Button_border.png)
+![button with stroke](images/customization-images/Button_border.png)
 
 ### StrokeThickness
 
@@ -288,7 +288,7 @@ button.CornerRadius= 10;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with strokethickness](images/customization-images/Button_borderthickness.png)
+![button with strokethickness](images/customization-images/Button_borderthickness.png)
 
 ### CornerRadius
 
@@ -310,9 +310,9 @@ button.CornerRadius = 20;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with cornerradius](images/customization-images/Button_cornerradius.png)
+![button with cornerradius](images/customization-images/Button_cornerradius.png)
 
-## Image Customization
+## Image customization
 
 The Image can be customized by its ShowIcon, ImageSource, ImageSize and ImageAlignment.
 
@@ -361,7 +361,7 @@ button.CornerRadius= 2;
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with image with content](images/customization-images/Button_icon.png)
+![button with image with content](images/customization-images/Button_icon.png)
 
 ### ImageSize
 
@@ -438,7 +438,7 @@ SfButton button = new SfButton()
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with image with icon image with end alignment](images/customization-images/Button_imagealignment_end.png)
+![button with image with icon image with end alignment](images/customization-images/Button_imagealignment_end.png)
 
 **Start image alignment in `SfButton`**
 
@@ -478,7 +478,7 @@ SfButton button = new SfButton()
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with image with icon image with start alignment](images/customization-images/Button_imagealignment_start.png)
+![button with image with icon image with start alignment](images/customization-images/Button_imagealignment_start.png)
 
 **Top image alignment in `SfButton`**
 
@@ -518,7 +518,7 @@ SfButton button = new SfButton()
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with image with icon image with top alignment](images/customization-images/Button_imagealignment_top.png)
+![button with image with icon image with top alignment](images/customization-images/Button_imagealignment_top.png)
 
 **Bottom image alignment in `SfButton`**
 
@@ -558,7 +558,7 @@ SfButton button = new SfButton()
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with image with icon image with top alignment](images/customization-images/Button_imagealignment_bottom.png)
+![button with image with icon image with top alignment](images/customization-images/Button_imagealignment_bottom.png)
 
 **Default image alignment in `SfButton`**
 
@@ -598,7 +598,7 @@ SfButton button = new SfButton()
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with image with icon image with default alignment](images/customization-images/Button_imagealignment_default.png)
+![button with image with icon image with default alignment](images/customization-images/Button_imagealignment_default.png)
 
 **Left image alignment in `SfButton`**
 
@@ -640,7 +640,7 @@ SfButton button = new SfButton()
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with image with icon image with left alignment](images/customization-images/Button_imagealignment_left.png)
+![button with image with icon image with left alignment](images/customization-images/Button_imagealignment_left.png)
 
 **Right image alignment in `SfButton`**
 
@@ -682,7 +682,7 @@ SfButton button = new SfButton()
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with image with icon image with right alignment](images/customization-images/Button_imagealignment_right.png)
+![button with image with icon image with right alignment](images/customization-images/Button_imagealignment_right.png)
 
 ## BackgroundImageSource
 
@@ -720,7 +720,7 @@ this.Content = stackLayout;
 
 {% endtabs %}
 
-![SfButton with image property](images/getting-started/net-maui-button-with-background-image.png)
+![button with image property](images/getting-started/net-maui-button-with-background-image.png)
 
 ## BackgroundImageAspect
 
@@ -760,7 +760,7 @@ this.Content = stackLayout;
 
 {% endtabs %}
 
-![SfButton with image property](images/getting-started/net-maui-button-with-background-image.png)
+![button with image property](images/getting-started/net-maui-button-with-background-image.png)
 
 ## EnableRippleEffect
 

@@ -7,9 +7,9 @@ control: SfPicker
 documentation: ug
 ---
 
-# Localization in .NET MAUI Picker control
+# Localization in .NET MAUI picker control
 
-Localization is the process of translating the application resources into different language for the specific cultures. The SfPicker can be localized by adding resource file.
+Localization is the process of translating the application resources into different language for the specific cultures. The picker can be localized by adding resource file.
 
 ## Setting CurrentUICulture to the application
 

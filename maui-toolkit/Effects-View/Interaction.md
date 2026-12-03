@@ -7,7 +7,7 @@ control: SfEffectsView
 documentation: UG
 ---
 
-# Interaction in .NET MAUI Effects View
+# Interaction in .NET MAUI effects view
 
 Effects can be set on different interactions. This section explains how to set effects on different interactions available in the Effects View.
 

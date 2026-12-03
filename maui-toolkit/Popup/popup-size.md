@@ -7,9 +7,9 @@ control: SfPopup
 documentation: ug
 ---
 
-# Popup size in .NET Maui Popup (SfPopup)
+# Popup size in .NET MAUI popup
 
-The SfPopup allows the display of the Popup at any desired width and height by setting the `SfPopup.WidthRequest` and `SfPopup.HeightRequest`. The Popup size can also be changed by setting the width request and height request to the views loaded inside the templates of the Popup.
+The popup allows the display of the Popup at any desired width and height by setting the `SfPopup.WidthRequest` and `SfPopup.HeightRequest`. The Popup size can also be changed by setting the width request and height request to the views loaded inside the templates of the Popup.
 
 In the following code snippet the Popup is loaded in 320x320 pixels, where width request is set for the ListView that is loaded as template content and height request is set for the `PopupView`.
 
@@ -101,7 +101,7 @@ namespace PopupMaui
 
 ## Full screen
 
-The SfPopup can be shown in full width and height of the screen using,
+The popup can be shown in full width and height of the screen using,
 
   * `IsFullScreen`
   * `Show(bool isFullScreen)`

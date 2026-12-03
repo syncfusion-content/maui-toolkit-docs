@@ -7,7 +7,7 @@ control: SfPicker
 documentation: ug
 ---
 
-# Events in .NET MAUI Picker control
+# Events in .NET MAUI picker control
 
 Three events have been used for a [.NET MAUI Picker](https://www.syncfusion.com/maui-controls/maui-picker) when it is in the Dialog mode. They are, 
 
@@ -30,17 +30,17 @@ The [Closing](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolki
 
 The [Closed](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_Closed) event is raised after the picker pop-up is closed.
 
-## SelectionChanged Event
+## SelectionChanged event
 The [SelectionChanged](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html#Syncfusion_Maui_Toolkit_Picker_SfPicker_SelectionChanged) is raised after the selected index changed on the `SfPicker`.
 
 N> In `SfPicker`, the [SelectedIndex](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerColumn.html#Syncfusion_Maui_Toolkit_Picker_PickerColumn_SelectedIndex) and [SelectedItem](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerColumn.html#Syncfusion_Maui_Toolkit_Picker_PickerColumn_SelectedItem) properties are updated only when the OK button in the footer view is tapped. This behavior applies when the [Mode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_Mode) is set to `Dialog` or `RelativeDialog`, the [Height](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_Height) of the PickerFooterView is greater than zero, and [ShowOkButton]
 (https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Picker_PickerFooterView_ShowOkButton) is enabled. This applies only when there is a single picker column.
 
-## OkButtonClicked Event
+## OkButtonClicked event
 
 The [OkButtonClicked](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_OkButtonClicked) event is raised after the `ok` button clicked on the `SfPicker`. This event is not applicable while the footer view and `ok` button are not visible.
 
-## CancelButtonClicked Event
+## CancelButtonClicked event
 
 The [CancelButtonClicked](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_CancelButtonClicked) is raised after the `Cancel` button clicked on the `SfPicker`. This event is not applicable while the footer view is not visible.
 
@@ -103,7 +103,7 @@ The [CancelButtonClicked](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion
 
 ### SelectionChangedCommand
 
-The SfPicker includes a built-in event called `SelectionChanged` that is triggered whenever the selection index in the picker changes. This event can be invoked through the [SelectionChangedCommand](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html#Syncfusion_Maui_Toolkit_Picker_SfPicker_SelectionChangedCommand), which passes the `PickerSelectionChangedEventArgs` as a parameter.
+The picker includes a built-in event called `SelectionChanged` that is triggered whenever the selection index in the picker changes. This event can be invoked through the [SelectionChangedCommand](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html#Syncfusion_Maui_Toolkit_Picker_SfPicker_SelectionChangedCommand), which passes the `PickerSelectionChangedEventArgs` as a parameter.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
@@ -136,7 +136,7 @@ public class ViewModel
 
 ### AcceptCommand
 
-The SfPicker includes a built-in event called `OkButtonClicked`, which is triggered when the confirm button is tapped on the picker. This event can be invoked through the [AcceptCommand](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_AcceptCommand).
+The picker includes a built-in event called `OkButtonClicked`, which is triggered when the confirm button is tapped on the picker. This event can be invoked through the [AcceptCommand](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_AcceptCommand).
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
@@ -169,7 +169,7 @@ public class ViewModel
 
 ### DeclineCommand
 
-The SfPicker includes a built-in event called `CancelButtonClicked`, which is triggered when the cancel button is tapped on the picker. This event can be invoked through the [DeclineCommand](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_DeclineCommand).
+The picker includes a built-in event called `CancelButtonClicked`, which is triggered when the cancel button is tapped on the picker. This event can be invoked through the [DeclineCommand](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_DeclineCommand).
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}

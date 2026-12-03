@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui cartesian chart axis overview, .net maui cartesian chart control axis, .net maui cartesian chart axis features, .net maui cartesian chart control axis functionality.
 ---
 
-# Axis in .NET MAUI Cartesian Chart
+# Axis in .NET MAUI Cartesian chart
 
 [ChartAxis](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartAxis.html) is used to locate a data point inside the chart area. Charts typically have two axes that are used to measure and categorize data: a vertical (Y) axis, and a horizontal (X) axis.
 

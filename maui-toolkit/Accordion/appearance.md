@@ -7,7 +7,7 @@ control: SfAccordion
 documentation: ug
 ---
 
-# Appearance in Maui Accordion (SfAccordion)
+# Appearance in MAUI accordion
 
 The .NET MAUI Accordion comes with built-in support for customizing the appearance of the header.
 
@@ -218,7 +218,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion Maui Accordion Header icon position](Images\appearance\maui-accordion-header-position-start.png)
+![Syncfusion MAUI Accordion Header icon position](Images\appearance\maui-accordion-header-position-start.png)
 
 ## Header background color customization
 
@@ -421,7 +421,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion Maui Accordion Header background color customization](Images\appearance\maui-accordion-header-background-color.png)
+![Syncfusion MAUI Accordion Header background color customization](Images\appearance\maui-accordion-header-background-color.png)
 
 ## Icon color customization
 
@@ -625,9 +625,9 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion Maui Accordion Icon color customization](Images\appearance\maui-accordion-icon-color.png)
+![Syncfusion MAUI Accordion Icon color customization](Images\appearance\maui-accordion-icon-color.png)
 
-## Visual State Manager
+## Visual state manager
 
 The appearance of the `SfAccordion` can be customized using the following `VisualStates`:
 
@@ -728,4 +728,4 @@ The following properties can be set through the `VisualState` setters:
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion Maui Accordion Expanded and collapsed visual states](Images/appearance/maui-accordion-with-visual-state-manager.gif)
+![Syncfusion MAUI Accordion Expanded and collapsed visual states](Images/appearance/maui-accordion-with-visual-state-manager.gif)

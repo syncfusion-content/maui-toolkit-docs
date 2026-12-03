@@ -7,7 +7,7 @@ control: SfNumericUpDown
 documentation: ug
 ---
 
-# Value Formatting with .NET MAUI Numeric UpDown
+# Value formatting with .NET MAUI numeric UpDown
 
 This section explains how to change the value format of the [Numeric UpDown](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html) control using the `CustomFormat` properties.
 

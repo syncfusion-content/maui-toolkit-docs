@@ -7,11 +7,11 @@ control: SfAccordion
 documentation: ug
 ---
 
-# BindableLayout in .NET MAUI Accordion (SfAccordion)
+# BindableLayout in .NET MAUI accordion
 
 The `SfAccordion` control allows the use of [.NET MAUI BindableLayout](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/layouts/bindablelayout) to bind a data collection using `BindableLayout.ItemsSource` and `BindableLayout.ItemTemplate` properties.
 
-## Creating Data Model
+## Creating data model
 
 Create a simple data model to bind the data for `SfAccordion`, as shown in the following code example, in a new class file. Save it as `EmployeeInfo.cs`.
 
@@ -206,7 +206,7 @@ this.BindingContext = new EmployeeDetails();
 {% endhighlight %}
 {% endtabs %}
 
-## Binding data to SfAccordion
+## Binding data to accordion
 
 The `SfAccordion` can be bound to data by setting the `ItemsSource` property of the `BindableLayout`.
 

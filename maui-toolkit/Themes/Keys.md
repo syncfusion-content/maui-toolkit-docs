@@ -7,11 +7,11 @@ control: General
 documentation: UG
 ---
 
-# Keys of Syncfusion<sup>®</sup> Controls
+# Keys of Syncfusion<sup>®</sup> controls
 
 This page lists the keys for each control and the element to which it is mapped for all the controls.
 
-## SfBottomSheet
+## Bottom sheet
 
 <table>
     <tr>
@@ -27,7 +27,7 @@ This page lists the keys for each control and the element to which it is mapped 
 		<td> SfBottomSheetTheme <br/> <br/>
         </td>
         <td>    
-            By merging this key in application resources, you can customize the appearance of SfBottomSheet without merging common theme resource and control style resource dictionaries.
+            By merging this key in application resources, you can customize the appearance of bottom sheet without merging common theme resource and control style resource dictionaries.
 			
 {% highlight xaml %}
 
@@ -63,7 +63,7 @@ This page lists the keys for each control and the element to which it is mapped 
    
  </table>
 
-## SfCartesian Chart
+## Cartesian chart
 
 <table>
     <tr>
@@ -79,7 +79,7 @@ This page lists the keys for each control and the element to which it is mapped 
 		<td> SfCartesianChartTheme <br/> <br/>
         </td>
         <td>    
-            By merging this key in application resources, you can customize the appearance of SfCartesianChart without merging common theme resource and control style resource dictionaries.
+            By merging this key in application resources, you can customize the appearance of Cartesian chart without merging common theme resource and control style resource dictionaries.
 			
 {% highlight xaml %}
 
@@ -166,7 +166,7 @@ This page lists the keys for each control and the element to which it is mapped 
     </tr>   
  </table>
 
-## SfChips
+## Chips
 
 <table>
     <tr>
@@ -196,7 +196,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>    
-            By merging this key in application resources, you can customize the appearance of SfChips without merging common theme resource and control style resource dictionaries.
+            By merging this key in application resources, you can customize the appearance of chips without merging common theme resource and control style resource dictionaries.
 			
 {% highlight xaml %}
 
@@ -228,7 +228,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            StrokeThickness of the SfChips.
+            StrokeThickness of the chips.
             <br/>
             <br/>
         </td>
@@ -240,7 +240,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            FontSize of the SfChips.
+            FontSize of the chips.
             <br/>
             <br/>
         </td>
@@ -252,7 +252,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            CornerRadius of the SfChips.
+            CornerRadius of the chips.
             <br/>
             <br/>
         </td>
@@ -264,7 +264,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChips Background.
+            Color of the chips Background.
             <br/>
             <br/>
         </td>
@@ -276,7 +276,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChip TextColor.
+            Color of the chip TextColor.
             <br/>
             <br/>
         </td>
@@ -300,7 +300,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChips stroke.
+            Color of the chips stroke.
             <br/>
             <br/>
         </td>
@@ -312,7 +312,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChips selection indicator.
+            Color of the chips selection indicator.
             <br/>
             <br/>
         </td>
@@ -324,7 +324,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChips background in disabled state.
+            Color of the chips background in disabled state.
             <br/>
             <br/>
         </td>
@@ -336,7 +336,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChips text in disabled state.
+            Color of the chips text in disabled state.
             <br/>
             <br/>
         </td>
@@ -360,7 +360,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChips stroke in disabled state.
+            Color of the chips stroke in disabled state.
             <br/>
             <br/>
         </td>
@@ -372,7 +372,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChips selection indicator in disabled state.
+            Color of the chips selection indicator in disabled state.
             <br/>
             <br/>
         </td>
@@ -384,7 +384,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>    
-            By merging this key in application resources, you can customize the appearance of SfChipGroup without merging common theme resource and control style resource dictionaries.
+            By merging this key in application resources, you can customize the appearance of chip group without merging common theme resource and control style resource dictionaries.
 			
 {% highlight xaml %}
 
@@ -416,7 +416,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            StrokeThickness of the SfChipGroup.
+            StrokeThickness of the chip group.
             <br/>
             <br/>
         </td>
@@ -428,7 +428,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            CornerRadius of the SfChipGroup.
+            CornerRadius of the chip group.
             <br/>
             <br/>
         </td>
@@ -440,7 +440,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChipGroup selected text in normal state.
+            Color of the chip group selected text in normal state.
             <br/>
             <br/>
         </td>
@@ -464,7 +464,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChipGroup background.
+            Color of the chip group background.
             <br/>
             <br/>
         </td>
@@ -476,7 +476,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChipGroup text.
+            Color of the chip group text.
             <br/>
             <br/>
         </td>
@@ -488,7 +488,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChipGroup stroke in normal state.
+            Color of the chip group stroke in normal state.
             <br/>
             <br/>
         </td>
@@ -500,7 +500,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChipGroup selection background.
+            Color of the chip group selection background.
             <br/>
             <br/>
         </td>
@@ -512,7 +512,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChipGroup selection indicator.
+            Color of the chip group selection indicator.
             <br/>
             <br/>
         </td>
@@ -524,7 +524,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChipGroup stroke in pressed state.
+            Color of the chip group stroke in pressed state.
             <br/>
             <br/>
         </td>
@@ -536,7 +536,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChipGroup background in disabled state.
+            Color of the chip group background in disabled state.
             <br/>
             <br/>
         </td>
@@ -548,7 +548,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChipGroup text in disabled state.
+            Color of the chip group text in disabled state.
             <br/>
             <br/>
         </td>
@@ -560,7 +560,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChipGroup stroke in disabled state.
+            Color of the chip group stroke in disabled state.
             <br/>
             <br/>
         </td>
@@ -572,7 +572,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChipGroup selected background in disabled state.
+            Color of the chip group selected background in disabled state.
             <br/>
             <br/>
         </td>
@@ -584,7 +584,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChipGroup selected text in disabled state.
+            Color of the chip group selected text in disabled state.
             <br/>
             <br/>
         </td>
@@ -596,14 +596,14 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfChipGroup selection indicator in disabled state.
+            Color of the chip group selection indicator in disabled state.
             <br/>
             <br/>
         </td>
     </tr>
 </table>
 
-## SfCircular Chart
+## Circular chart
  <table>
      <tr>
          <th>Theme Dictionary <br/> <br/> </th>        
@@ -617,7 +617,7 @@ This page lists the keys for each control and the element to which it is mapped 
          <td> SfCircularChartTheme <br/> <br/>
          </td>
          <td>    
-             By merging this key in application resources, you can customize the appearance of SfCircularChart without merging common theme resource and control style resource dictionaries.
+             By merging this key in application resources, you can customize the appearance of circular chart without merging common theme resource and control style resource dictionaries.
              
  {% highlight xaml %}
  <Application xmlns:syncTheme="clr-namespace:Syncfusion.Maui.Toolkit.Themes;assembly=Syncfusion.Maui.Toolkit"
@@ -662,7 +662,7 @@ This page lists the keys for each control and the element to which it is mapped 
     </tr>
   </table>  
 
-## SfEffectsView
+## Effects view
 
 <table>
     <tr>
@@ -692,7 +692,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>    
-            By merging this key in application resources, you can customize the appearance of SfEffectsView without merging common theme resource and control style resource dictionaries.
+            By merging this key in application resources, you can customize the appearance of effects view without merging common theme resource and control style resource dictionaries.
 			
 {% highlight xaml %}
 
@@ -724,7 +724,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfEffectsView ripple background.
+            Color of the effects view ripple background.
             <br/>
             <br/>
         </td>
@@ -736,7 +736,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfEffectsView selection background
+            Color of the effects view selection background
             <br/>
             <br/>
         </td>
@@ -748,7 +748,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfEffectsView highlight background.
+            Color of the effects view highlight background.
             <br/>
             <br/>
         </td>
@@ -760,14 +760,14 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Duration of the SfEffectsView ripple animation.
+            Duration of the effects view ripple animation.
             <br/>
             <br/>
         </td>
     </tr>
     </table>
 
-## SfFunnel Chart
+## Funnel chart
 
 <table>
      <tr>
@@ -782,7 +782,7 @@ This page lists the keys for each control and the element to which it is mapped 
          <td> SfFunnelChartTheme <br/> <br/>
          </td>
          <td>    
-             By merging this key in application resources, you can customize the appearance of SfFunnelChart without merging common theme resource and control style resource dictionaries.
+             By merging this key in application resources, you can customize the appearance of funnel chart without merging common theme resource and control style resource dictionaries.
              
  {% highlight xaml %}
  <Application xmlns:syncTheme="clr-namespace:Syncfusion.Maui.Toolkit.Themes;assembly=Syncfusion.Maui.Toolkit"
@@ -827,7 +827,7 @@ This page lists the keys for each control and the element to which it is mapped 
     </tr>
   </table>
 
-## SfNavigationDrawer
+## Navigation drawer
 
 <table>
     <tr>
@@ -857,7 +857,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>    
-            By merging this key in application resources, you can customize the appearance of SfNavigationDrawer without merging common theme resource and control style resource dictionaries.
+            By merging this key in application resources, you can customize the appearance of navigation drawer without merging common theme resource and control style resource dictionaries.
 			
 {% highlight xaml %}
 
@@ -889,7 +889,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfNavigationDrawer background.
+            Color of the navigation drawer background.
             <br/>
             <br/>
         </td>
@@ -901,14 +901,14 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfNavigationDrawer layout background.
+            Color of the navigation drawer layout background.
             <br/>
             <br/>
         </td>
     </tr>
     </table>
 
-## SfOtpInput
+## OTP input
 
 <table>
     <tr>
@@ -938,7 +938,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>    
-            By merging this key in application resources, you can customize the appearance of SfOtpInput without merging common theme resource and control style resource dictionaries.
+            By merging this key in application resources, you can customize the appearance of OTP input without merging common theme resource and control style resource dictionaries.
 			
 {% highlight xaml %}
 
@@ -1062,7 +1062,7 @@ This page lists the keys for each control and the element to which it is mapped 
 
     </table>
 
-## SfPopup
+## Popup
 
 <table>
     <tr>
@@ -1092,7 +1092,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>    
-            By merging this key in application resources, you can customize the appearance of SfPopup without merging common theme resource and control style resource dictionaries.
+            By merging this key in application resources, you can customize the appearance of popup without merging common theme resource and control style resource dictionaries.
 			
 {% highlight xaml %}
 
@@ -1210,7 +1210,7 @@ This page lists the keys for each control and the element to which it is mapped 
     </tr>
 </table>
 
-## SfPullToRefresh
+## Pull-to-refresh
 
 <table>
     <tr>
@@ -1240,7 +1240,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>    
-            By merging this key in application resources, you can customize the appearance of SfPullToRefresh without merging common theme resource and control style resource dictionaries.
+            By merging this key in application resources, you can customize the appearance of pull-to-refresh without merging common theme resource and control style resource dictionaries.
 			
 {% highlight xaml %}
 
@@ -1282,7 +1282,7 @@ This page lists the keys for each control and the element to which it is mapped 
     </tr>
 </table>
 
-## SfPyramid Chart
+## Pyramid chart
   <table>
       <tr>
           <th>Theme Dictionary <br/> <br/> </th>        
@@ -1296,7 +1296,7 @@ This page lists the keys for each control and the element to which it is mapped 
           <td> SfPyramidChartTheme <br/> <br/>
           </td>
           <td>    
-              By merging this key in application resources, you can customize the appearance of SfPyramidChart without merging common theme resource and control style resource dictionaries.
+              By merging this key in application resources, you can customize the appearance of pyramid chart without merging common theme resource and control style resource dictionaries.
               
   {% highlight xaml %}
   <Application xmlns:syncTheme="clr-namespace:Syncfusion.Maui.Toolkit.Themes;assembly=Syncfusion.Maui.Toolkit"
@@ -1341,7 +1341,7 @@ This page lists the keys for each control and the element to which it is mapped 
     </tr>
    </table>
 
-## SfSegmentedControl
+## Segmented control
 
 <table>
     <tr>
@@ -1371,7 +1371,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>    
-            By merging this key in application resources, you can customize the appearance of SfSegmentedControl without merging common theme resource and control style resource dictionaries.
+            By merging this key in application resources, you can customize the appearance of segmented control without merging common theme resource and control style resource dictionaries.
 			
 {% highlight xaml %}
 
@@ -1596,7 +1596,7 @@ This page lists the keys for each control and the element to which it is mapped 
     </tr>
 </table>
 
-## SfShimmer
+## Shimmer
 
 <table>
     <tr>
@@ -1625,7 +1625,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>    
-            By merging this key in application resources, you can customize the appearance of SfShimmer without merging common theme resource and control style resource dictionaries.
+            By merging this key in application resources, you can customize the appearance of shimmer without merging common theme resource and control style resource dictionaries.
 
 {% highlight xaml %}
 
@@ -1691,7 +1691,7 @@ This page lists the keys for each control and the element to which it is mapped 
     </tr>
 </table>
 
-## SfSunburst Chart
+## Sunburst chart
 
  <table>
     <tr>
@@ -1720,7 +1720,7 @@ This page lists the keys for each control and the element to which it is mapped 
              <br/>
          </td>
          <td>    
-             By merging this key in application resources, you can customize the appearance of SfSunburstChart without merging common theme resource and control style resource dictionaries.
+             By merging this key in application resources, you can customize the appearance of sunburst chart without merging common theme resource and control style resource dictionaries.
              
 {% highlight xaml %}
 
@@ -1822,7 +1822,7 @@ This page lists the keys for each control and the element to which it is mapped 
     </tr>    
 </table>
 
-## SfTabView
+## Tab view
 
 <table>
     <tr>
@@ -1852,7 +1852,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>    
-            By merging this key in application resources, you can customize the appearance of SfTabView without merging common theme resource and control style resource dictionaries.
+            By merging this key in application resources, you can customize the appearance of tab view without merging common theme resource and control style resource dictionaries.
 			
 {% highlight xaml %}
 
@@ -1884,7 +1884,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfTabView text in disabled state.
+            Color of the tab view text in disabled state.
             <br/>
             <br/>
         </td>
@@ -1896,7 +1896,7 @@ This page lists the keys for each control and the element to which it is mapped 
 			<br/>
 		</td>
 		<td>
-			Background color of the active SfTabView when disabled.
+			Background color of the active tab view when disabled.
 			<br/>
 			<br/>
 		</td>
@@ -1908,7 +1908,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            BackgroundColor of the active indicator in a SfTabView.
+            BackgroundColor of the active indicator in a tab view.
             <br/>
             <br/>
         </td>
@@ -1920,7 +1920,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            BackgroundColor of the active indicator in a SfTabView when hovered.
+            BackgroundColor of the active indicator in a tab view when hovered.
             <br/>
             <br/>
         </td>
@@ -1932,7 +1932,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            BackgroundColor of the active indicator in a SfTabView when disabled. 
+            BackgroundColor of the active indicator in a tab view when disabled. 
             <br/>
             <br/>
         </td>
@@ -1944,7 +1944,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfTabView text.
+            Color of the tab view text.
             <br/>
             <br/>
         </td>
@@ -1956,7 +1956,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            BackgroundColor of the active SfTabView. 
+            BackgroundColor of the active tab view. 
             <br/>
             <br/>
         </td>
@@ -1968,7 +1968,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            TextColor of the inactive SfTabView. 
+            TextColor of the inactive tab view. 
             <br/>
             <br/>
         </td>
@@ -1980,7 +1980,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            BackgroundColor of the active SfTabView in pressed state.
+            BackgroundColor of the active tab view in pressed state.
             <br/>
             <br/>
         </td>
@@ -1992,7 +1992,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            TextColor of the inactive SfTabView.
+            TextColor of the inactive tab view.
             <br/>
             <br/>
         </td>
@@ -2004,7 +2004,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            BackgroundColor of the inactive SfTabView in pressed state.
+            BackgroundColor of the inactive tab view in pressed state.
             <br/>
             <br/>
         </td>
@@ -2016,7 +2016,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            TextColor of the active SfTabView. 
+            TextColor of the active tab view. 
             <br/>
             <br/>
         </td>
@@ -2028,7 +2028,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            BackgroundColor of the inactive SfTabView.
+            BackgroundColor of the inactive tab view.
             <br/>
             <br/>
         </td>
@@ -2040,7 +2040,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            TextColor of the selected SfTabView.
+            TextColor of the selected tab view.
             <br/>
             <br/>
         </td>
@@ -2052,7 +2052,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            BackgroundColor of the inactive SfTabView in disabled state.
+            BackgroundColor of the inactive tab view in disabled state.
             <br/>
             <br/>
         </td>
@@ -2064,7 +2064,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            BackgroundColor of the inactive SfTabView in hover state.
+            BackgroundColor of the inactive tab view in hover state.
             <br/>
             <br/>
         </td>
@@ -2076,7 +2076,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the filled SfTabView text.
+            Color of the filled tab view text.
             <br/>
             <br/>
         </td>
@@ -2088,7 +2088,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the active fill SfTabView background.
+            Color of the active fill tab view background.
             <br/>
             <br/>
         </td>
@@ -2100,7 +2100,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the active hovered fill SfTabView text.
+            Color of the active hovered fill tab view text.
             <br/>
             <br/>
         </td>
@@ -2112,7 +2112,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            BackgroundColor of the active SfTabView in hover state.
+            BackgroundColor of the active tab view in hover state.
             <br/>
             <br/>
         </td>
@@ -2124,7 +2124,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            TextColor of the inactive SfTabView in hover state.
+            TextColor of the inactive tab view in hover state.
             <br/>
             <br/>
         </td>
@@ -2136,7 +2136,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            BackgroundColor of the inactive fill SfTabView in hover state.
+            BackgroundColor of the inactive fill tab view in hover state.
             <br/>
             <br/>
         </td>
@@ -2148,7 +2148,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            TextColor of the active filled SfTabView in pressed state.
+            TextColor of the active filled tab view in pressed state.
             <br/>
             <br/>
         </td>
@@ -2160,7 +2160,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            BackgroundColor of the active filled SfTabView in pressed state.
+            BackgroundColor of the active filled tab view in pressed state.
             <br/>
             <br/>
         </td>
@@ -2172,7 +2172,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            TextColor of the inactive filled SfTabView in pressed state.
+            TextColor of the inactive filled tab view in pressed state.
             <br/>
             <br/>
         </td>
@@ -2184,7 +2184,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            BackgroundColor of the inactive filled SfTabView in pressed state.
+            BackgroundColor of the inactive filled tab view in pressed state.
             <br/>
             <br/>
         </td>
@@ -2196,7 +2196,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            TextColor of the active filled SfTabView in focus state.
+            TextColor of the active filled tab view in focus state.
             <br/>
             <br/>
         </td>
@@ -2208,7 +2208,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            BackgroundColor of the active filled SfTabView in focus state.
+            BackgroundColor of the active filled tab view in focus state.
             <br/>
             <br/>
         </td>
@@ -2220,7 +2220,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            TextColor of the selected filled SfTabView.
+            TextColor of the selected filled tab view.
             <br/>
             <br/>
         </td>
@@ -2232,7 +2232,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            BackgroundColor of the selected filled SfTabView.
+            BackgroundColor of the selected filled tab view.
             <br/>
             <br/>
         </td>
@@ -2244,7 +2244,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            TextColor of the disabled filled SfTabView.
+            TextColor of the disabled filled tab view.
             <br/>
             <br/>
         </td>
@@ -2256,7 +2256,7 @@ This page lists the keys for each control and the element to which it is mapped 
 			<br/>
 		</td>
 		<td>
-			Background color of the active filled SfTabView in hover state.
+			Background color of the active filled tab view in hover state.
 			<br/>
 			<br/>
 		</td>
@@ -2268,7 +2268,7 @@ This page lists the keys for each control and the element to which it is mapped 
 			<br/>
 		</td>
 		<td>
-			Background color of the SfTabView tab bar when disabled.
+			Background color of the tab view tab bar when disabled.
 			<br/>
 			<br/>
 		</td>
@@ -2280,7 +2280,7 @@ This page lists the keys for each control and the element to which it is mapped 
 			<br/>
 		</td>
 		<td>
-			Background color of the inactive SfTabView in focus state.
+			Background color of the inactive tab view in focus state.
 			<br/>
 			<br/>
 		</td>
@@ -2292,7 +2292,7 @@ This page lists the keys for each control and the element to which it is mapped 
 			<br/>
 		</td>
 		<td>
-			Font size of the text in the SfTabView when in normal state.
+			Font size of the text in the tab view when in normal state.
 			<br/>
 			<br/>
 		</td>
@@ -2304,7 +2304,7 @@ This page lists the keys for each control and the element to which it is mapped 
 			<br/>
 		</td>
 		<td>
-			Background color of the SfTabView tab bar in normal state.
+			Background color of the tab view tab bar in normal state.
 			<br/>
 			<br/>
 		</td>
@@ -2316,7 +2316,7 @@ This page lists the keys for each control and the element to which it is mapped 
 			<br/>
 		</td>
 		<td>
-			Background color of the SfTabView scroll button.
+			Background color of the tab view scroll button.
 			<br/>
 			<br/>
 		</td>
@@ -2328,7 +2328,7 @@ This page lists the keys for each control and the element to which it is mapped 
 			<br/>
 		</td>
 		<td>
-			Icon color of the SfTabView scroll button when disabled.
+			Icon color of the tab view scroll button when disabled.
 			<br/>
 			<br/>
 		</td>
@@ -2340,7 +2340,7 @@ This page lists the keys for each control and the element to which it is mapped 
 			<br/>
 		</td>
 		<td>
-			Icon color of the SfTabView scroll button.
+			Icon color of the tab view scroll button.
 			<br/>
 			<br/>
 		</td>
@@ -2352,7 +2352,7 @@ This page lists the keys for each control and the element to which it is mapped 
 			<br/>
 		</td>
 		<td>
-			Text color of the inactive SfTabView in normal state.
+			Text color of the inactive tab view in normal state.
 			<br/>
 			<br/>
 		</td>
@@ -2364,14 +2364,14 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            BackgroundColor of the disabled filled SfTabView.
+            BackgroundColor of the disabled filled tab view.
             <br/>
             <br/>
         </td>
     </tr>
 </table>
 
-## SfTextInputLayout
+## Text input layout
 
 <table>
     <tr>
@@ -2401,7 +2401,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>    
-            By merging this key in application resources, you can customize the appearance of SfTextInputLayout without merging common theme resource and control style resource dictionaries.
+            By merging this key in application resources, you can customize the appearance of text input layout without merging common theme resource and control style resource dictionaries.
 			
 {% highlight xaml %}
 
@@ -2433,7 +2433,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfTextInputLayout background in normal state.
+            Color of the text input layout background in normal state.
             <br/>
             <br/>
         </td>
@@ -2445,7 +2445,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfTextInputLayout stroke.
+            Color of the text input layout stroke.
             <br/>
             <br/>
         </td>
@@ -2457,7 +2457,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfTextInputLayout background text in hover state.
+            Color of the text input layout background text in hover state.
             <br/>
             <br/>
         </td>
@@ -2469,7 +2469,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfTextInputLayout background.
+            Color of the text input layout background.
             <br/>
             <br/>
         </td>
@@ -2481,7 +2481,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfTextInputLayout stroke in hover state.
+            Color of the text input layout stroke in hover state.
             <br/>
             <br/>
         </td>
@@ -2493,7 +2493,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfTextInputLayout background in focused state.
+            Color of the text input layout background in focused state.
             <br/>
             <br/>
         </td>
@@ -2505,7 +2505,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfTextInputLayout common stroke.
+            Color of the text input layout common stroke.
             <br/>
             <br/>
         </td>
@@ -2517,7 +2517,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfTextInputLayout background in disabled state.
+            Color of the text input layout background in disabled state.
             <br/>
             <br/>
         </td>
@@ -2529,7 +2529,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfTextInputLayout stroke in disabled state.
+            Color of the text input layout stroke in disabled state.
             <br/>
             <br/>
         </td>
@@ -2541,7 +2541,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the SfTextInputLayout error stroke.
+            Color of the text input layout error stroke.
             <br/>
             <br/>
         </td>

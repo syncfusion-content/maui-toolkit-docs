@@ -7,11 +7,11 @@ control: SfShimmer
 documentation: ug
 ---
 
-# Built-in Views in .NET MAUI Shimmer
+# Built-in views in .NET MAUI shimmer
 
 ## Built-in types
 
-Syncfusion [.NET MAUI Shimmer](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html) (SfShimmer) control provides seven built-in Shimmer view types such as CirclePersona, SquarePersona, Profile, Article, Video, Feed, and Shopping.
+Syncfusion [.NET MAUI Shimmer](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html) control provides seven built-in Shimmer view types such as CirclePersona, SquarePersona, Profile, Article, Video, Feed, and Shopping.
 
    ![Types of view in .NET MAUI Shimmer.](images/overview/maui-multiple-shimmer-views.gif)
 

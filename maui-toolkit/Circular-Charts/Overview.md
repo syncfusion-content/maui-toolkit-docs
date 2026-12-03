@@ -7,7 +7,7 @@ control: SfCircularChart
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Circular Chart Control
+# About Syncfusion® .NET MAUI circular chart control
 
 Syncfusion® [.NET MAUI Circular Chart](https://www.syncfusion.com/maui-controls/maui-circular-charts) is used to create the chart with beautiful and enhanced UI visualization of data that are used in high-quality .NET MAUI applications.
 
@@ -87,7 +87,7 @@ The following table summarizes the globalization support available in this contr
 - [Funnel Charts](https://help.syncfusion.com/maui-toolkit/funnel-charts/overview) for visualizing stages in a process or pipeline.
 - [Pyramid Charts](https://help.syncfusion.com/maui-toolkit/pyramid-charts/overview) for hierarchical or comparative data representation.  
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/circular-charts/getting-started) shows a step‑by‑step guide to begin using the Circular Chart control.  
 - [Pie Chart](https://help.syncfusion.com/maui-toolkit/circular-charts/piechart) creates simple part‑to‑whole visualizations with clear category splits.  

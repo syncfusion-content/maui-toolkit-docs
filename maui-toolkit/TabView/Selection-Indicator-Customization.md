@@ -7,7 +7,7 @@ control: SfTabView
 documentation: UG
 ---
 
-# Customize the Selection Indicator in .NET MAUI Tab View
+# Customize the selection indicator in .NET MAUI tab view
 
 ## Placement options
 

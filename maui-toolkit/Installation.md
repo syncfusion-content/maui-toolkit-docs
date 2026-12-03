@@ -7,11 +7,11 @@ component: Common
 documentation: UG
 ---
 
-# Install Syncfusion<sup>®</sup> MAUI Toolkit NuGet Packages
+# Install Syncfusion<sup>®</sup> MAUI Toolkit NuGet packages
 
 NuGet is a package management system used in Visual Studio, simplifying the process of adding, updating, and removing external libraries in your applications. Syncfusion<sup>®</sup> publishes the **Syncfusion.Maui.Toolkit** NuGet package, which can be found on [nuget.org](https://www.nuget.org/packages?q=Syncfusion.Maui.Toolkit).
 
-## Installation using Package Manager UI
+## Installation using package manager UI
 
 The **NuGet Package Manager UI** allows you to search for, install, uninstall, and update Syncfusion<sup>®</sup> MAUI Toolkit packages easily. Follow these steps to install the Syncfusion.Maui.Toolkit package in your MAUI application:
 
@@ -33,11 +33,11 @@ The **NuGet Package Manager UI** allows you to search for, install, uninstall, a
 
 4. Once the installation is complete, your application will have all the necessary **Syncfusion<sup>®</sup> assemblies** required to begin developing using the **Syncfusion<sup>®</sup> .NET MAUI Toolkit components**.
 
-## Installation using Dotnet (.NET) CLI
+## Installation using dotnet (.NET) CLI
 
 The [.NET Command Line Interface (CLI)](https://learn.microsoft.com/en-us/nuget/consume-packages/install-use-packages-dotnet-cli) allows you to add, restore, and manage packages without making changes to your project files manually. Here are the steps to install the **Syncfusion.Maui.Toolkit** package using the .NET CLI:
 
-Follow the below instructions to use the dotnet CLI command to install the Syncfusion<sup>®</sup> Maui NuGet packages.
+Follow the below instructions to use the dotnet CLI command to install the Syncfusion<sup>®</sup> MAUI NuGet packages.
 
 1. Open a command prompt and navigate to your **MAUI application directory**.
 
@@ -56,7 +56,7 @@ Follow the below instructions to use the dotnet CLI command to install the Syncf
 
 4. Run  [dotnet restore](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-restore?tabs=netcore2x) to install all dependencies and ensure that your project is ready.
 
-## Installation using Package Manager Console
+## Installation using package manager console
 
 The **Package Manager Console**  provides an efficient way to install the **Syncfusion.Maui.Toolkit NuGet package**. Follow these steps:
 

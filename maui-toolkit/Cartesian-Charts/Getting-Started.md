@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui cartesian chart, .net maui charting, cartesian chart maui, syncfusion cartesian chart maui, maui chart control, .net maui data visualization, cartesian chart example maui.
 ---
 
-# Getting Started with .NET MAUI Cartesian Chart
+# Getting started with .NET MAUI Cartesian chart
 
 This section explains how to populate the Cartesian chart with data, a title, data labels, a legend, and tooltips, as well as the essential aspects for getting started with the chart.
 
@@ -76,7 +76,7 @@ Before proceeding, ensure the following are set up:
 2. Set up a .NET MAUI environment with JetBrains Rider 2024.3 or later.
 3. Make sure the MAUI workloads are installed and configured as described [here.](https://www.jetbrains.com/help/rider/MAUI.html#before-you-start)
 
-## Step 1: Create a new .NET MAUI Project
+## Step 1: Create a new .NET MAUI project
 
 1. Go to **File > New Solution,** Select .NET (C#) and choose the .NET MAUI App template.
 2. Enter the Project Name, Solution Name, and Location.
@@ -134,7 +134,7 @@ public static class MauiProgram
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Define Model and View Model
+## Step 4: Define model and view model
 
 Now, let us define a simple data model that represents a data point in the chart.
 
@@ -179,7 +179,7 @@ public class PersonViewModel
 
 {% endtabs %} 
 
-## Step 5: Import the Cartesian Chart namespace
+## Step 5: Import the Cartesian chart namespace
 
 Add the following namespace in your XAML or C#.
 
@@ -196,7 +196,7 @@ using Syncfusion.Maui.Toolkit.Charts;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 6: Add the Cartesian Chart component
+## Step 6: Add the Cartesian chart component
 
 Create an instance for the Cartesian Chart control. Set the `PersonViewModel` instance as the `BindingContext` of your page to bind `PersonViewModel` properties to the chart. 
  

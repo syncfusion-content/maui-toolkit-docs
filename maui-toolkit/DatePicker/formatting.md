@@ -7,7 +7,7 @@ control: SfDatePicker
 documentation: ug
 ---
 
-# Formatting in .NET MAUI Date Picker control
+# Formatting in .NET MAUI date picker control
 
 Format is a way to represent the date in a different string format. You can customize the date format using the [Format](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDatePicker_Format) property in [PickerDateFormat](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerDateFormat.html). The default format is `yyyy_MM_dd`.
 

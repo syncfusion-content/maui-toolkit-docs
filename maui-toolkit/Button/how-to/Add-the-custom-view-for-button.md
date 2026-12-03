@@ -7,7 +7,7 @@ control: Sfbutton
 documentation: ug
 ---
 
-# How to Add Custom View in .NET MAUI Button
+# How to add custom view in .NET MAUI button
 
 You can customize the appearance of the button by adding your custom view in the [`Content`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html#Syncfusion_Maui_Toolkit_Buttons_SfButton_Content) property. The following code sample demonstrates how to apply the busy indicator control as a custom view for a button.
 
@@ -64,4 +64,4 @@ SfButton button = new SfButton
 {% endhighlight %}
 {% endtabs %}
 
-![SfButton with custom view](images/button-content.png)
+![button with custom view](images/button-content.png)

@@ -7,7 +7,7 @@ control: SfGridSplitter
 documentation: UG
 ---
 
-# Methods in .NET MAUI Grid Splitter
+# Methods in .NET MAUI grid splitter
 
 The [.NET MAUI Grid Splitter](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SfGridSplitter.html) control provides methods to add, remove, collapse, and expand panes programmatically. These methods enable you to dynamically modify the splitter layout at runtime based on user actions or application requirements.
 
