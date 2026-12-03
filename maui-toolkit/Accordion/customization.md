@@ -11,7 +11,7 @@ documentation: ug
 
 ## Animation duration
 
-The `SfAccordion` allows you to customize the expanding and collapsing duration of Accordion items by using the `AnimationDuration` property. By default, the animation duration is set to `200 milliseconds`. 
+The `Accordion` allows you to customize the expanding and collapsing duration of Accordion items by using the `AnimationDuration` property. By default, the animation duration is set to `200 milliseconds`. 
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}
@@ -41,7 +41,7 @@ accordion.AnimationEasing = ExpanderAnimationEasing.SinOut;
 
 ## Auto scroll position
 
-The `SfAccordion` allows you to customize the scroll position of the expanded Accordion item using the `AutoScrollPosition` property. By default, the auto-scroll position is set to `MakeVisible`.  
+The `Accordion` allows you to customize the scroll position of the expanded Accordion item using the `AutoScrollPosition` property. By default, the auto-scroll position is set to `MakeVisible`.  
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}
@@ -148,7 +148,7 @@ accordion.ExpandMode = AccordionExpandMode.Multiple;
 
 ## Item spacing
 
-The `SfAccordion` allows you to customize the vertical spacing between the Accordion items by using the `ItemSpacing` property. 
+The `Accordion` allows you to customize the vertical spacing between the Accordion items by using the `ItemSpacing` property. 
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}

@@ -11,7 +11,7 @@ documentation: ug
 Each cell of the Month, Year, Decade and Century views can be customized in [.NET MAUI Calendar](https://www.syncfusion.com/maui-controls/maui-calendar).
     
 ## Month cell customization
-You can customize the Calendar month view cell by using the `MonthView` property of `SfCalendar`.
+You can customize the Calendar month view cell by using the `MonthView` property of `Calendar`.
 
 *    **Month dates** – You can customize the month dates text style and background of the `Calendar` by using the [TextStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarMonthView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarMonthView_TextStyle) and [Background](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarMonthView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarMonthView_Background) properties of [MonthView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarMonthView.html).
 
