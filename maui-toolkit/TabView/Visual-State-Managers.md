@@ -13,7 +13,7 @@ Use the [VisualStateManager](https://learn.microsoft.com/en-us/dotnet/api/micros
 
 Refer to the following example to implement Visual State Manager in the `Tab View` control. This example demonstrates how to define visual states and apply them to the `Tab View` control to change its appearance based on different states:
 
-Additionally, the C# example demonstrates how to create a `CustomTabItem` class that inherits from Tab Item. This class sets up the visual states programmatically, allowing for more dynamic control over the visual states.
+Additionally, the C# example demonstrates how to create a `CustomTabItem` class that inherits from `Tab Item`. This class sets up the visual states programmatically, allowing for more dynamic control over the visual states.
 
 {% tabs %}
 

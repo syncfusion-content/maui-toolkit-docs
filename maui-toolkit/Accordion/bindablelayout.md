@@ -9,11 +9,11 @@ documentation: ug
 
 # BindableLayout in .NET MAUI Accordion
 
-The Accordion control allows the use of [.NET MAUI BindableLayout](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/layouts/bindablelayout) to bind a data collection using `BindableLayout.ItemsSource` and `BindableLayout.ItemTemplate` properties.
+The `Accordion` control allows the use of [.NET MAUI BindableLayout](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/layouts/bindablelayout) to bind a data collection using `BindableLayout.ItemsSource` and `BindableLayout.ItemTemplate` properties.
 
 ## Creating data model
 
-Create a simple data model to bind the data for Accordion, as shown in the following code example, in a new class file. Save it as `EmployeeInfo.cs`.
+Create a simple data model to bind the data for `Accordion`, as shown in the following code example, in a new class file. Save it as `EmployeeInfo.cs`.
 
 {% tabs %}
 {% highlight c# %}
@@ -193,7 +193,7 @@ public class EmployeeDetails
 {% endhighlight %}
 {% endtabs %}
 
-Set the ViewModel instance as the `BindingContext` of your page to bind properties of the ViewModel to `SfAccordion`.
+Set the ViewModel instance as the `BindingContext` of your page to bind properties of the ViewModel to `Accordion`.
 
 {% tabs %} 
 {% highlight xaml %}
@@ -208,7 +208,7 @@ this.BindingContext = new EmployeeDetails();
 
 ## Binding data to Accordion
 
-The `SfAccordion` can be bound to data by setting the `ItemsSource` property of the `BindableLayout`.
+The `Accordion` can be bound to data by setting the `ItemsSource` property of the `BindableLayout`.
 
 The following code example binds the collection created in the previous step to the `BindableLayout.ItemsSource` property.
 
@@ -232,7 +232,7 @@ BindableLayout.SetItemsSource(Accordion, viewModel.Employees ?? new ObservableCo
 
 ## Defining the AccordionItem
 
-The `SfAccordion` accepts the `AccordionItem` as its child element. The appearance of each `AccordionItem` can be defined by setting the `BindableLayout.ItemTemplate` property.
+The `Accordion` accepts the `AccordionItem` as its child element. The appearance of each `AccordionItem` can be defined by setting the `BindableLayout.ItemTemplate` property.
 
 {% tabs %}
 {% highlight xaml hl_lines="2 3" %}

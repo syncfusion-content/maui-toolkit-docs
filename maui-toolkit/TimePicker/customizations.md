@@ -13,7 +13,7 @@ The [.NET MAUI Time Picker](https://www.syncfusion.com/maui-controls/maui-timepi
 
 ## Header customization
 
-Customize the Time Picker header by using the `HeaderView` property of the Time Picker.
+Customize the Time Picker header by using the `HeaderView` property of the `Time Picker`.
 
 ### Set the header text
 
@@ -123,7 +123,7 @@ this.Content = timePicker;
 
 ## Column header customization
 
-Customize the Time Picker column header by using the `ColumnHeaderView` property of the `SfTimePicker`.
+Customize the Time Picker column header by using the `ColumnHeaderView` property of the `Time Picker`.
 
 ### Set the custom column header
 
@@ -240,7 +240,7 @@ this.Content = timePicker;
 
 ## Footer customization
 
-Customize the Time Picker footer view by using the `FooterView` property of the`SfTimePicker`.
+Customize the Time Picker footer view by using the `FooterView` property of the`Time Picker`.
 
 ### Set the footer with ok and cancel Button customizations
 
@@ -353,7 +353,7 @@ this.Content = timePicker;
 
 ## Selection view customization
 
-Customize the Time Picker selection view by using the `SelectionView` property of the `SfTimePicker`.
+Customize the Time Picker selection view by using the `SelectionView` property of the `Time Picker`.
 
 ### Set the selection view
 

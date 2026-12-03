@@ -120,7 +120,7 @@ using Syncfusion.Maui.Toolkit.Expander;
 
 ## Step 5: Add the Expander component
 
-The `SfExpander` is a layout control that includes a `Header` and a `Content` section, where any view can be loaded. The visibility of the content can be controlled using the `IsExpanded` property. Users can expand or collapse the content view by tapping the header.
+The `Expander` is a layout control that includes a `Header` and a `Content` section, where any view can be loaded. The visibility of the content can be controlled using the `IsExpanded` property. Users can expand or collapse the content view by tapping the header.
 
 Here, the grid with label is loaded in the header and content of the Expander. 
 

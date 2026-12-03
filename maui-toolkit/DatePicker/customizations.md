@@ -13,7 +13,7 @@ The [.NET MAUI Date Picker](https://www.syncfusion.com/maui-controls/maui-datepi
 
 ## Header customization
 
-Customize the Date Picker header by using the `HeaderView` property of the Date Picker.
+Customize the Date Picker header by using the `HeaderView` property of the `Date Picker`.
 
 ### Set the header text
 
@@ -123,7 +123,7 @@ this.Content = datePicker;
 
 ## Column header customization
 
-Customize the Date Picker column header by using the `ColumnHeaderView` property of the `SfDatePicker`.
+Customize the Date Picker column header by using the `ColumnHeaderView` property of the `Date Picker`.
 
 ### Set custom column header 
 
@@ -349,7 +349,7 @@ this.Content = datePicker;
 
 ## Selection view customization
 
-Customize the Date Picker selection view by using the `SelectionView` property of the `SfDatePicker`.
+Customize the Date Picker selection view by using the `SelectionView` property of the `Date Picker`.
 
 ### Set selection view
 

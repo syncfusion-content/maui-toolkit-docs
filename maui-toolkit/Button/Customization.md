@@ -401,7 +401,7 @@ The [`ImageAlignment`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Ma
 
 N> Enable the `ShowIcon` property to enable the `ImageAlignment` property.
 
-**End image alignment in `SfButton`**
+**End image alignment in `Button`**
 
 {% tabs %}
 {% highlight xaml %}
@@ -440,7 +440,7 @@ SfButton button = new SfButton()
 
 ![Button with image with icon image with end alignment](images/customization-images/Button_imagealignment_end.png)
 
-**Start image alignment in `SfButton`**
+**Start image alignment in `Button`**
 
 {% tabs %}
 {% highlight xaml %}
@@ -480,7 +480,7 @@ SfButton button = new SfButton()
 
 ![Button with image with icon image with start alignment](images/customization-images/Button_imagealignment_start.png)
 
-**Top image alignment in `SfButton`**
+**Top image alignment in `Button`**
 
 {% tabs %}
 {% highlight xaml %}
@@ -520,7 +520,7 @@ SfButton button = new SfButton()
 
 ![Button with image with icon image with top alignment](images/customization-images/Button_imagealignment_top.png)
 
-**Bottom image alignment in `SfButton`**
+**Bottom image alignment in `Button`**
 
 {% tabs %}
 {% highlight xaml %}
@@ -560,7 +560,7 @@ SfButton button = new SfButton()
 
 ![Button with image with icon image with top alignment](images/customization-images/Button_imagealignment_bottom.png)
 
-**Default image alignment in `SfButton`**
+**Default image alignment in `Button`**
 
 {% tabs %}
 {% highlight xaml %}
@@ -600,7 +600,7 @@ SfButton button = new SfButton()
 
 ![Button with image with icon image with default alignment](images/customization-images/Button_imagealignment_default.png)
 
-**Left image alignment in `SfButton`**
+**Left image alignment in `Button`**
 
 In RTL flow direction, image alignment with [`Start`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Alignment.html#Syncfusion_Maui_Core_Alignment_Start) will change its direction of placing image to the right. To keep that in same left position, set [`Left`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Alignment.html#Syncfusion_Maui_Core_Alignment_Left) alignment as shown in the following code sample.
 
@@ -642,7 +642,7 @@ SfButton button = new SfButton()
 
 ![Button with image with icon image with left alignment](images/customization-images/Button_imagealignment_left.png)
 
-**Right image alignment in `SfButton`**
+**Right image alignment in `Button`**
 
 In RTL flow direction, image alignment with [`End`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Alignment.html#Syncfusion_Maui_Core_Alignment_End) will change its direction of placing image to the left. To keep that in same right position, set [`Right`](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.Alignment.html#Syncfusion_Maui_Core_Alignment_Right) alignment as shown in the following code sample.
 

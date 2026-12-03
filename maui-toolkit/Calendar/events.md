@@ -15,7 +15,7 @@ The Calendar has the events `ViewChanged`, `SelectionChanged`, `Tapped`, `Double
 
 The [ViewChanged](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_ViewChanged) event is used to notify when the current view of the Calendar is changed while the view is swiped to the previous or next view, as well as when the Calendar view is switched to another Calendar view.
 
-* `Sender`: This contains the Calendar object.
+* `Sender`: This contains the `Calendar` object.
 
 * `EventArgs`: In Calendar, [CalendarViewChangedEventArgs](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarViewChangedEventArgs.html) is used for this event which holds the data of previous and new Calendar views.
 
@@ -53,7 +53,7 @@ Whenever a Calendar view is changed, the `SelectableDayPredicate` function must 
 
 The [SelectionChanged](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_SelectionChanged) event is used to notify when the cell selection is changed onto the view in the [Calendar](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html).
 
-* `Sender`: This contains the `SfCalendar` object.
+* `Sender`: This contains the `Calendar` object.
 
 * `EventArgs`: In Calendar, [CalendarSelectionChangedEventArgs](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarSelectionChangedEventArgs.html) is used for this event which holds the data of NewValue and OldValue.
 
@@ -88,7 +88,7 @@ The `Tapped` event is triggered first, followed by 'selection-changed' event wil
 
 A [Tapped](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_Tapped) event is triggered, each time a Calendar view is tapped. The following are the list of arguments:
 
-* `Sender`: This contains the `SfCalendar` object.
+* `Sender`: This contains the `Calendar` object.
 
 * `EventArgs`: In Calendar, [CalendarTappedEventArgs](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarTappedEventArgs.html) is used for this event which holds the data of date and element.
 
@@ -121,7 +121,7 @@ private void OnCalendarTapped(object sender, CalendarTappedEventArgs e)
 
 Whenever the [Calendar](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html) elements are double-tapped onto the view, the [DoubleTapped](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_DoubleTapped) event occurs. The following are the list of arguments:
 
-* `Sender`: This contains the `SfCalendar` object.
+* `Sender`: This contains the `Calendar` object.
 
 * `EventArgs`: In Calendar, [CalendarDoubleTappedEventArgs](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarDoubleTappedEventArgs.html) is used for this event which holds the data of date and element.
 
@@ -155,7 +155,7 @@ private void OnCalendarDoubleTapped(object sender, CalendarDoubleTappedEventArgs
 
 Whenever the [Calendar](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html) elements are long-pressed onto the view, the [LongPressed](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_LongPressed) event is triggered. The following are the list of arguments:
 
-* `Sender`: This contains the `SfCalendar` object.
+* `Sender`: This contains the `Calendar` object.
 
 * `EventArgs`: In Calendar, [CalendarLongPressedEventArgs](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarLongPressedEventArgs.html) is used for this event which holds the data of date and element.
 

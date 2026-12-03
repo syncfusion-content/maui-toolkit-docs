@@ -9,7 +9,7 @@ documentation: ug
 
 # Center view in .NET MAUI Sunburst Chart
 
-Any view can be added to the center of the Sunburst Chart using the [CenterView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SfSunburstChart.html#Syncfusion_Maui_Toolkit_SunburstChart_SfSunburstChart_CenterView) property of [Sunburst Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SfSunburstChart.html). The view placed in the center of the chart is useful for displaying summary or contextual information about the Sunburst Chart. The binding context of the CenterView is the Sunburst Chart instance, so any binding in the CenterView resolves against the chart.
+Any view can be added to the center of the Sunburst Chart using the [CenterView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SfSunburstChart.html#Syncfusion_Maui_Toolkit_SunburstChart_SfSunburstChart_CenterView) property of [Sunburst Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SfSunburstChart.html). The view placed in the center of the chart is useful for displaying summary or contextual information about the Sunburst Chart. The binding context of the CenterView is the `Sunburst Chart` instance, so any binding in the CenterView resolves against the chart.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Sunburst Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/sunburstchart/getting-started)** guide.
 

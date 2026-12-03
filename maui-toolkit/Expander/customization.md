@@ -10,7 +10,7 @@ documentation: ug
 
 ## Animation duration
 
-The Expander allows you to customize the duration of the expanding and collapsing animations by using the `AnimationDuration` property. By default, the animation duration is set to `300 milliseconds`.
+The `Expander` allows you to customize the duration of the expanding and collapsing animations by using the `AnimationDuration` property. By default, the animation duration is set to `300 milliseconds`.
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}
@@ -24,7 +24,7 @@ The Expander allows you to customize the duration of the expanding and collapsin
 
 ## Animation easing
 
-The `SfExpander` allows you to customize the rate of change of parameters over time or the animation style by using the `AnimationEasing` property. By default, the animation easing is set to `Linear`.
+The `Expander` allows you to customize the rate of change of parameters over time or the animation style by using the `AnimationEasing` property. By default, the animation easing is set to `Linear`.
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}
@@ -38,7 +38,7 @@ expander.AnimationEasing = ExpanderAnimationEasing.SinOut;
 
 ## Expand and collapse 
 
-The `SfExpander` allows users to programmatically expand or collapse its content using the `IsExpanded` property. Users can manage the expand and collapse actions by handling the `Expanding` and `Collapsing` events.
+The `Expander` allows users to programmatically expand or collapse its content using the `IsExpanded` property. Users can manage the expand and collapse actions by handling the `Expanding` and `Collapsing` events.
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}

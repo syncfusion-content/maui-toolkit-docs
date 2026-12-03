@@ -58,7 +58,7 @@ The Time Picker control has interact with the item source in Picker items. The i
 ![Picker Items in .NET MAUI Time Picker.](images/accessibility/maui-accessibility-timepicker-items.png)
 
 ## Keyboard
-Time Picker supports selection using keyboard interactions.
+`Time Picker` supports selection using keyboard interactions.
 
 <table>
 <tr>

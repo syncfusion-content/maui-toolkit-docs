@@ -13,7 +13,7 @@ The [.NET MAUI Date Time Picker](https://www.syncfusion.com/maui-controls/maui-d
 
 ## Header customization
 
-Customize the Date Time Picker header by using the `HeaderView` property of the Date-Time Picker.
+Customize the Date Time Picker header by using the `HeaderView` property of the `Date-Time Picker`.
 
 ### Date Time Picker header
 
@@ -88,11 +88,11 @@ this.Content = dateTimePicker;
 
 ## Column header customization
 
-Customize the Date Time Picker column header by using the `ColumnHeaderView` property of the `SfDateTimePicker`.
+Customize the Date Time Picker column header by using the `ColumnHeaderView` property of the `Date-Time Picker`.
 
 ### Set the custom column header
 
-The `SfDateTimePicker` provides a custom text to its column header by setting the [ColumnHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDateTimePicker_ColumnHeaderView) property of the [Date-Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html), which has [DayHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DateTimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_DateTimePickerColumnHeaderView_DayHeaderText), [MonthHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DateTimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_DateTimePickerColumnHeaderView_MonthHeaderText), [YearHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DateTimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_DateTimePickerColumnHeaderView_YearHeaderText), [HourHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DateTimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_DateTimePickerColumnHeaderView_HourHeaderText), [MinuteHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DateTimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_DateTimePickerColumnHeaderView_MinuteHeaderText), [SecondHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DateTimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_DateTimePickerColumnHeaderView_SecondHeaderText), [MilliSecondHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DateTimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_DateTimePickerColumnHeaderView_MilliSecondHeaderText), and [MeridiemHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DateTimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_DateTimePickerColumnHeaderView_MeridiemHeaderText) properties in the [DateTimePickerColumnHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DateTimePickerColumnHeaderView.html). The default value of `DayHeaderText` is "Day", `MonthHeaderText` is "Month", `YearHeaderText` is "Year", `HourHeaderText` is "Hour", `MinuteHeaderText` is "Minute", `SecondHeaderText` is "Second", `MilliSecondHeaderText` is "MilliSecond", and `MeridiemHeaderText` is "string.Empty".
+The `Date-Time Picker` provides a custom text to its column header by setting the [ColumnHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDateTimePicker_ColumnHeaderView) property of the [Date-Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html), which has [DayHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DateTimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_DateTimePickerColumnHeaderView_DayHeaderText), [MonthHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DateTimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_DateTimePickerColumnHeaderView_MonthHeaderText), [YearHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DateTimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_DateTimePickerColumnHeaderView_YearHeaderText), [HourHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DateTimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_DateTimePickerColumnHeaderView_HourHeaderText), [MinuteHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DateTimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_DateTimePickerColumnHeaderView_MinuteHeaderText), [SecondHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DateTimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_DateTimePickerColumnHeaderView_SecondHeaderText), [MilliSecondHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DateTimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_DateTimePickerColumnHeaderView_MilliSecondHeaderText), and [MeridiemHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DateTimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_DateTimePickerColumnHeaderView_MeridiemHeaderText) properties in the [DateTimePickerColumnHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DateTimePickerColumnHeaderView.html). The default value of `DayHeaderText` is "Day", `MonthHeaderText` is "Month", `YearHeaderText` is "Year", `HourHeaderText` is "Hour", `MinuteHeaderText` is "Minute", `SecondHeaderText` is "Second", `MilliSecondHeaderText` is "MilliSecond", and `MeridiemHeaderText` is "string.Empty".
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}
@@ -199,7 +199,7 @@ this.Content = dateTimePicker;
 
 ## Footer customization
 
-Customize the Date Time Picker footer view by using the `FooterView` property of the `SfDateTimePicker`.
+Customize the Date Time Picker footer view by using the `FooterView` property of the `Date-Time Picker`.
 
 ### Set the footer text with ok and cancel Button customizations
 
@@ -302,7 +302,7 @@ this.Content = dateTimePicker;
 
 ## Selection view customization
 
-Customize the Date Time Picker selection view by using the `SelectionView` property of the `SfDateTimePicker`.
+Customize the Date Time Picker selection view by using the `SelectionView` property of the `Date-Time Picker`.
 
 ### Set the selection view
 

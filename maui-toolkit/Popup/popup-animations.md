@@ -214,7 +214,7 @@ public MainPage()
 
 ## Animation duration
 
-The `SfPopup` allows you to customize the opening and closing animation duration of Popup view by using the `AnimationDuration` property. By default, the animation duration is set to `300 milliseconds`. 
+The `Popup` allows you to customize the opening and closing animation duration of Popup view by using the `AnimationDuration` property. By default, the animation duration is set to `300 milliseconds`. 
 
 {% tabs %}
 {% highlight xaml %}
@@ -237,7 +237,7 @@ public MainPage()
 
 ## Animation easing
 
-The `SfPopup` allows to show the Popup view with various easing effects for all the available `SfPopup.AnimationMode` using the `SfPopup.AnimationEasing` property.
+The `Popup` allows to show the Popup view with various easing effects for all the available `SfPopup.AnimationMode` using the `SfPopup.AnimationEasing` property.
 
 {% tabs %}
 

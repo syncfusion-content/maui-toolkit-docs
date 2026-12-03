@@ -22,7 +22,7 @@ This section explains how to customize the Shimmer control.
 
 ## Fill
 
-The background of the Shimmer view can be customized by using the [Fill](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html#Syncfusion_Maui_Toolkit_Shimmer_SfShimmer_Fill) property. The default value of the `Fill` property is `#F3EDF7`.
+The background of the `Shimmer` view can be customized by using the [Fill](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html#Syncfusion_Maui_Toolkit_Shimmer_SfShimmer_Fill) property. The default value of the `Fill` property is `#F3EDF7`.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="3" %}
@@ -59,7 +59,7 @@ this.Content = Shimmer;
 
 ## WaveColor
 
-The wave color in the `SfShimmer` view can be customized using the [WaveColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html#Syncfusion_Maui_Toolkit_Shimmer_SfShimmer_WaveColor) property. The default value of `WaveColor` is the `#FFFBFE` Color.
+The wave color in the `Shimmer` view can be customized using the [WaveColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html#Syncfusion_Maui_Toolkit_Shimmer_SfShimmer_WaveColor) property. The default value of `WaveColor` is the `#FFFBFE` Color.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="3" %}
@@ -96,7 +96,7 @@ this.Content = Shimmer;
 
 ## WaveWidth
 
-The width of the wave in the `SfShimmer` view can be customized using the [WaveWidth](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html#Syncfusion_Maui_Toolkit_Shimmer_SfShimmer_WaveWidth) property. The default value of `WaveWidth` is `200`.
+The width of the wave in the `Shimmer` view can be customized using the [WaveWidth](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html#Syncfusion_Maui_Toolkit_Shimmer_SfShimmer_WaveWidth) property. The default value of `WaveWidth` is `200`.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="4" %}
@@ -135,7 +135,7 @@ this.Content = Shimmer;
 
 ## WaveDirection
 
-The direction of the wave in the `SfShimmer` view can be customized by using the [WaveDirection](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html#Syncfusion_Maui_Toolkit_Shimmer_SfShimmer_WaveDirection) property. By default, wave direction is rendered by the [Default](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.ShimmerWaveDirection.html#Syncfusion_Maui_Toolkit_Shimmer_ShimmerWaveDirection_Default) wave. The following wave directions are available in Shimmer:
+The direction of the wave in the `Shimmer` view can be customized by using the [WaveDirection](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html#Syncfusion_Maui_Toolkit_Shimmer_SfShimmer_WaveDirection) property. By default, wave direction is rendered by the [Default](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.ShimmerWaveDirection.html#Syncfusion_Maui_Toolkit_Shimmer_ShimmerWaveDirection_Default) wave. The following wave directions are available in Shimmer:
 
 * `Default` - Default enum of the animation direction allows the animation from left top to right bottom.
 * `LeftToRight` - LeftToRight enum of the animation direction allows the animation from left to right.
@@ -178,7 +178,7 @@ this.Content = Shimmer;
 
 ## RepeatCount
 
-The [RepeatCount](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html#Syncfusion_Maui_Toolkit_Shimmer_SfShimmer_RepeatCount) of the Shimmer defines the number of the times the Shimmer shape needed to render in the `SfShimmer` view. The default value of `RepeatCount` is `1`.
+The [RepeatCount](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html#Syncfusion_Maui_Toolkit_Shimmer_SfShimmer_RepeatCount) of the Shimmer defines the number of the times the Shimmer shape needed to render in the `Shimmer` view. The default value of `RepeatCount` is `1`.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="3" %}
@@ -215,7 +215,7 @@ this.Content = Shimmer;
 
 ## AnimationDuration
 
-The duration of the animation in the `SfShimmer` view can be customized using the [AnimationDuration](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html#Syncfusion_Maui_Toolkit_Shimmer_SfShimmer_AnimationDuration) property. The default value of `AnimationDuration` is `1000 ms`.
+The duration of the animation in the `Shimmer` view can be customized using the [AnimationDuration](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html#Syncfusion_Maui_Toolkit_Shimmer_SfShimmer_AnimationDuration) property. The default value of `AnimationDuration` is `1000 ms`.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="3" %}

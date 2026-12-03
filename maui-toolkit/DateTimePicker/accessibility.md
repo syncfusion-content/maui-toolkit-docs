@@ -77,7 +77,7 @@ The Date-Time Picker control has interact with the item source in Picker items. 
 ![Picker Items in .NET MAUI Date Time Picker.](images/accessibility/maui-accessibility-datetimepicker-items.png)
 
 ## Keyboard
-Date-Time Picker supports selection using keyboard interactions.
+`Date-Time Picker` supports selection using keyboard interactions.
 
 <table>
 <tr>

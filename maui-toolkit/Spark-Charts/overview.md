@@ -11,7 +11,7 @@ documentation: ug
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Spark Charts** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/spark-charts/getting-started)** guide.
 
-The Syncfusion® .NET MAUI Spark Chart ([Spark Chart](https://www.syncfusion.com/maui-controls/maui-spark-charts)) control is used to visualize data trends in a compact and lightweight format. It is ideal for displaying quick insights within limited space, such as dashboards, grids, and summary views in .NET MAUI applications.
+The Syncfusion® .NET MAUI Spark Chart ([`Spark Chart`](https://www.syncfusion.com/maui-controls/maui-spark-charts)) control is used to visualize data trends in a compact and lightweight format. It is ideal for displaying quick insights within limited space, such as dashboards, grids, and summary views in .NET MAUI applications.
 
 ## Business use cases
 

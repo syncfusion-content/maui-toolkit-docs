@@ -13,7 +13,7 @@ The .NET MAUI Expander comes with built-in support for customizing the appearanc
 
 ## Header icon position 
 
-The Expander allows you to customize the position of the header icon by using the `HeaderIconPosition` property. By default, the header icon position is `End`.
+The `Expander` allows you to customize the position of the header icon by using the `HeaderIconPosition` property. By default, the header icon position is `End`.
 
 {% tabs %}
 {% highlight xaml hl_lines="8 26 56 83" %}
@@ -356,7 +356,7 @@ public partial class MainPage : ContentPage
 
 ## Header background color customization
 
-The `SfExpander` allows you to customize the background color of the Expander header by using the `HeaderBackground` property.
+The `Expander` allows you to customize the background color of the Expander header by using the `HeaderBackground` property.
 
 {% tabs %}
 {% highlight xaml hl_lines="8 81" %}
@@ -697,7 +697,7 @@ public partial class MainPage : ContentPage
 
 ## Icon color customization
 
-The `SfExpander` allows you to customize the color of the Expander icon by using the `HeaderIconColor` property.
+The `Expander` allows you to customize the color of the Expander icon by using the `HeaderIconColor` property.
 
 {% tabs %}
 {% highlight xaml hl_lines="8 26 56 83" %}
@@ -1040,7 +1040,7 @@ public partial class MainPage : ContentPage
 
 ## Visual state manager
 
-The appearance of the `SfExpander` can be customized using the following `VisualStates`:
+The appearance of the `Expander` can be customized using the following `VisualStates`:
 
 * Expanded
 * Collapsed

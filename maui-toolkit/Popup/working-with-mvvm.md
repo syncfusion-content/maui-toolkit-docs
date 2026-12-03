@@ -9,7 +9,7 @@ documentation: ug
 
 # Working with MVVM in MAUI Popup
 
-Popup can be used in the MVVM architecture applications easily. In the below example, the `SfPopup.IsOpen` property is bound to a property in the `ViewModel` based on which the Popup is opened or closed. Refer to the following code example to display the Popup in MVVM.
+`Popup` can be used in the MVVM architecture applications easily. In the below example, the `SfPopup.IsOpen` property is bound to a property in the `ViewModel` based on which the Popup is opened or closed. Refer to the following code example to display the Popup in MVVM.
 
 In the following code sample, note that the BindingContext is set for the page, and the property (IsOpen) of the ViewModel is bound to the `SfPopup.IsOpen`.
 
@@ -86,7 +86,7 @@ public class ViewModel : INotifyPropertyChanged
 
 ## How to use commands for Popup buttons?
 
-`SfPopup` provides command support for the Popup buttons,
+`Popup` provides command support for the Popup buttons,
 
  * `SfPopup.AcceptCommand`
 
@@ -94,7 +94,7 @@ public class ViewModel : INotifyPropertyChanged
 
 ## How to use MAUI Popup as a page?
 
-To use the `SfPopup` as a page, create a new XAML file with `SfPopup`. You can use this XAML file instance (Popup view) across any file in your project wherever you may want to display a Popup, thus allowing you to re-use the same instance of the Popup where you can modify or change the required properties alone based on the current context to be displayed.
+To use the `Popup` as a page, create a new XAML file with `Popup`. You can use this XAML file instance (Popup view) across any file in your project wherever you may want to display a Popup, thus allowing you to re-use the same instance of the Popup where you can modify or change the required properties alone based on the current context to be displayed.
 
 The following code sample shows how to create a Popup in a XAML file. We have created a simple Popup to display an error message Popup to users on an unsuccessful login.
 

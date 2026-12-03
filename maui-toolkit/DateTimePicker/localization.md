@@ -9,7 +9,7 @@ documentation: ug
 
 # Localization in .NET MAUI date Time Picker control
 
-Localization is the process of translating the application resources into different language for the specific cultures. The Date-Time Picker can be localized by adding `resource` file. In Date-Time Picker, provides the support to localize the below strings
+Localization is the process of translating the application resources into different language for the specific cultures. The `Date-Time Picker` can be localized by adding `resource` file. In `Date-Time Picker`, provides the support to localize the below strings
 
    * `Day`
    * `Month`

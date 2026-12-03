@@ -11,7 +11,7 @@ documentation: ug
 
 ## Popup appearance mode for footer
 
-The Popup supports two types of `AppearanceMode`. By default, the `OneButton` is set. Change the appearance by using the `AppearanceMode` property.
+The `Popup` supports two types of `AppearanceMode`. By default, the `OneButton` is set. Change the appearance by using the `AppearanceMode` property.
 
 The two different appearance modes in the Popup are as follows:
 <table>
@@ -691,7 +691,7 @@ public partial class MainPage : ContentPage
 
 ### Display Popup in Android native embedding
 
-Enables showing `SfPopup` inside apps that embed MAUI content natively. Create the `SfPopup` by passing the current `Activity` and `IMauiContext`, convert the MAUI layout using ToPlatform, and set it as the Activity’s content.
+Enables showing `Popup` inside apps that embed MAUI content natively. Create the `Popup` by passing the current `Activity` and `IMauiContext`, convert the MAUI layout using ToPlatform, and set it as the Activity’s content.
 
 {% tabs %}
 {% highlight c# hl_lines="18 19 20 21 22 37 38" %}
@@ -741,7 +741,7 @@ namespace AndroidApp
 
 ### Display Popup in iOS native embedding
 
-Allows showing `SfPopup` in an iOS app that embeds MAUI content natively. Create the Popup using the native `UIWindow` and `MauiContext` in the `SceneDelegate`, convert the layout to a `UIView` using ToPlatform, and host it through the window’s `root controller`.
+Allows showing `Popup` in an iOS app that embeds MAUI content natively. Create the Popup using the native `UIWindow` and `MauiContext` in the `SceneDelegate`, convert the layout to a `UIView` using ToPlatform, and host it through the window’s `root controller`.
 
 {% tabs %}
 {% highlight c# hl_lines="27 28 29 30 31 32 51 52 53 54 56 57" %}
@@ -812,7 +812,7 @@ namespace iOSApp
 
 ### Show listView as a Popup
 
-The `SfPopup` allows loading the `SfListView` as the content of the Popup.
+The `Popup` allows loading the `List View` as the content of the Popup.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}

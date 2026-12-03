@@ -9,11 +9,11 @@ documentation: ug
 
 # Styles in .NET MAUI Popup
 
-The Popup applies style to all of its elements by using the `PopupStyle` property.
+The `Popup` applies style to all of its elements by using the `PopupStyle` property.
 
 ## Styling Popup header
 
-The Popup allows customizing the header appearance using the following properties.
+The `Popup` allows customizing the header appearance using the following properties.
 
 <table>
 <tr>
@@ -161,7 +161,7 @@ public partial class MainPage : ContentPage
 
 ## Styling Popup message
 
-The `SfPopup` allows customizing the message appearance using the following properties.
+The `Popup` allows customizing the message appearance using the following properties.
 
 <table>
 <tr>
@@ -232,7 +232,7 @@ public partial class MainPage : ContentPage
 
 ## Stroke customization
 
-The `SfPopup` allows customizing the stroke appearance using the following properties.
+The `Popup` allows customizing the stroke appearance using the following properties.
 
 <table>
 <tr>
@@ -287,7 +287,7 @@ public partial class MainPage : ContentPage
 
 ## Popup background
 
-The `SfPopup` allows to customize the background color of the Popup view using the `PopupBackground` property.
+The `Popup` allows to customize the background color of the Popup view using the `PopupBackground` property.
 
 {% tabs %}
 {% highlight xaml hl_lines="3" %}
@@ -343,7 +343,7 @@ public partial class MainPage : ContentPage
 
 ### Set overlay opacity
 
-The `SfPopup` allows you adjust the opacity of the overlay color by setting the color value as rgba in hexadecimal value.
+The `Popup` allows you adjust the opacity of the overlay color by setting the color value as rgba in hexadecimal value.
 
 {% tabs %}
 {% highlight xaml hl_lines="3" %}
@@ -369,7 +369,7 @@ public partial class MainPage : ContentPage
 
 ### Blurred background
 
-The `SfPopup` allows blurring of the background using the `OverlayMode` and `BlurIntensity` properties respectively.
+The `Popup` allows blurring of the background using the `OverlayMode` and `BlurIntensity` properties respectively.
 
 {% tabs %}
 {% highlight xaml hl_lines="13 16" %}
@@ -430,7 +430,7 @@ namespace GettingStarted
 
 ### Set custom blur intensity
 
-The `SfPopup` allows customization of the blur effect by setting the `BlurIntensity` property to `Custom` and the `BlurRadius`, which adjusts the blur effect according to the specified value.
+The `Popup` allows customization of the blur effect by setting the `BlurIntensity` property to `Custom` and the `BlurRadius`, which adjusts the blur effect according to the specified value.
 
 {% tabs %}
 {% highlight xaml hl_lines="13 16" %}
@@ -492,7 +492,7 @@ namespace GettingStarted
 
 ## Change the close Button icon
 
-You can change the close Button icon of the `SfPopup`, please find the code example of the same below.
+You can change the close Button icon of the `Popup`, please find the code example of the same below.
 
 {% tabs %}
 {% highlight xaml hl_lines="16" %}
@@ -578,7 +578,7 @@ public partial class MainPage : ContentPage
 
 ## Set shadow
 
-The `SfPopup` allows you to add a shadow effect to the Popup view. Refer to the code example below for reference.
+The `Popup` allows you to add a shadow effect to the Popup view. Refer to the code example below for reference.
 
 {% tabs %}
 {% highlight xaml hl_lines="15" %}
@@ -620,4 +620,4 @@ public partial class MainPage : ContentPage
 
 ## Limitations
 
-The `SfPopup` control does not support dynamic style changes while it is open. Any modifications to style properties must be applied before the Popup is displayed. If you need to change style properties at runtime, you will need to close the Popup, apply the changes, and then reopen it for the updates to take effect.
+The `Popup` control does not support dynamic style changes while it is open. Any modifications to style properties must be applied before the Popup is displayed. If you need to change style properties at runtime, you will need to close the Popup, apply the changes, and then reopen it for the updates to take effect.

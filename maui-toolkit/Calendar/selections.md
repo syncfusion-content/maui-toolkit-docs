@@ -8,7 +8,7 @@ documentation: ug
 ---
 
 # Selections in .NET MAUI Calendar control
-The Selection mode is specified in the Calendar property enumeration. You can select the dates by tapping the cell in the Calendar. Calendar provides three types of modes such as `Single`, `Multiple`, and `Range` Selection. The default [SelectionMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_SelectionMode) is Single, which allows the user to select only one date at a time.
+The Selection mode is specified in the Calendar property enumeration. You can select the dates by tapping the cell in the Calendar. `Calendar` provides three types of modes such as `Single`, `Multiple`, and `Range` Selection. The default [SelectionMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_SelectionMode) is Single, which allows the user to select only one date at a time.
 
 >**NOTE** You can select the cells in the Year, Decade, and Century views in the Calendar only when the `AllowViewNavigation` property is set to false.
 

@@ -9,7 +9,7 @@ documentation: ug
 
 # About Syncfusion® .NET MAUI numeric UpDown control
 
-The Syncfusion<sup>&reg;</sup> [.NET MAUI Numeric UpDown](https://www.syncfusion.com/maui-controls/maui-numericupdown) (Numeric Up-Down) control is used to input and adjust numeric values using increment and decrement buttons. It provides an intuitive way to modify values with built-in validation and formatting support, making it suitable for precise numeric input scenarios in .NET MAUI applications.
+The Syncfusion<sup>&reg;</sup> [.NET MAUI Numeric UpDown](https://www.syncfusion.com/maui-controls/maui-numericupdown) (`Numeric Up-Down`) control is used to input and adjust numeric values using increment and decrement buttons. It provides an intuitive way to modify values with built-in validation and formatting support, making it suitable for precise numeric input scenarios in .NET MAUI applications.
 
 ![.NET MAUI Numeric UpDown](Overview_images/overview_img.png)
 

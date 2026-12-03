@@ -8,7 +8,7 @@ documentation: ug
 ---
  
 # Layout in .NET MAUI Segmented Control
-The Segmented Control supports changing the layout width, height and the number of visible segments displayed.
+The `Segmented Control` supports changing the layout width, height and the number of visible segments displayed.
 
 ## Change the segment width
 Change the width of the Segmented Control and each Segment Item.

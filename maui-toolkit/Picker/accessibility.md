@@ -35,7 +35,7 @@ The Picker control has interact with the [Item Source](https://help.syncfusion.c
 ![Picker Items in .NET MAUI Picker.](images/accessibility/maui-accessibility-pickeritems.png)
 
 ## Keyboard
-Picker supports selection using keyboard interactions.
+`Picker` supports selection using keyboard interactions.
 
 <table>
 <tr>

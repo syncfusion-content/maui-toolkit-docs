@@ -10,7 +10,7 @@ keywords: .net maui cartesian chart touch position, maui cartesian chart touch p
 
 # How to get touch position in .NET MAUI Cartesian Chart
 
-[ChartInteractiveBehavior](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartInteractiveBehavior.html) provides the following override methods to get the x and y positions when touching the [Cartesian Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfCartesianChart.html).
+[ChartInteractiveBehavior](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartInteractiveBehavior.html) provides the following override methods to get the x and y positions when touching the [`Cartesian Chart`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfCartesianChart.html).
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Cartesian Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started)** guide.
 

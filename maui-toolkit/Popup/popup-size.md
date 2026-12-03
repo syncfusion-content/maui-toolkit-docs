@@ -169,7 +169,7 @@ Executing the above codes renders the following output in windows.
 
 ## Auto-size Popup
 
-The `SfPopup` can auto-size the Popup view based on the contents loaded inside its `ContentTemplate` property using the `AutoSizeMode` property. The default value is `AutoSizeMode.None`. You can choose to auto-size the Popup in the height, width or in both .height and width of its contents. By default, the `HeightRequest` and `WidthRequest` set to the `SfPopup` or the views loaded inside the template are given higher priority than the `AutoSizeMode`.
+The `Popup` can auto-size the Popup view based on the contents loaded inside its `ContentTemplate` property using the `AutoSizeMode` property. The default value is `AutoSizeMode.None`. You can choose to auto-size the Popup in the height, width or in both .height and width of its contents. By default, the `HeightRequest` and `WidthRequest` set to the `Popup` or the views loaded inside the template are given higher priority than the `AutoSizeMode`.
 
 In the following code sample, the Popup is auto-sized in the height based on the content loaded inside the `ContentTemplate` property.
 
