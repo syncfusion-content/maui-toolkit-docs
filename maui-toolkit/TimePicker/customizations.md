@@ -13,7 +13,7 @@ The [.NET MAUI Time Picker](https://www.syncfusion.com/maui-controls/maui-timepi
 
 ## Header customization
 
-Customize the Time Picker header by using the `HeaderView` property of the `SfTimePicker`.
+Customize the Time Picker header by using the `HeaderView` property of the Time Picker.
 
 ### Set the header text
 

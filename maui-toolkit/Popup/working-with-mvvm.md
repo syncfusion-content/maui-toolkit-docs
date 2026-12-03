@@ -9,7 +9,7 @@ documentation: ug
 
 # Working with MVVM in MAUI Popup
 
-`SfPopup` can be used in the MVVM architecture applications easily. In the below example, the `SfPopup.IsOpen` property is bound to a property in the `ViewModel` based on which the Popup is opened or closed. Refer to the following code example to display the Popup in MVVM.
+Popup can be used in the MVVM architecture applications easily. In the below example, the `SfPopup.IsOpen` property is bound to a property in the `ViewModel` based on which the Popup is opened or closed. Refer to the following code example to display the Popup in MVVM.
 
 In the following code sample, note that the BindingContext is set for the page, and the property (IsOpen) of the ViewModel is bound to the `SfPopup.IsOpen`.
 

@@ -13,7 +13,7 @@ documentation: ug
 
 The [SelectionChanged](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDatePicker_SelectionChanged) event is used to notify when the date selection is changed onto the view in the [Date Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html).
 
-* `Sender`: This contains the `SfDatePicker` object.
+* `Sender`: This contains the Date Picker object.
 
 * `EventArgs`: In the Date Picker, the [DatePickerSelectionChangedEventArgs](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DatePickerSelectionChangedEventArgs.html) is used for this event, which holds the data of NewValue and OldValue.
 

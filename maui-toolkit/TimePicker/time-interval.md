@@ -9,7 +9,7 @@ documentation: ug
 
 # Time interval in .NET MAUI Time Picker
 
-The `SfTimePicker` provides three intervals in [.NET MAUI Time Picker](https://www.syncfusion.com/maui-controls/maui-timepicker).
+The Time Picker provides three intervals in [.NET MAUI Time Picker](https://www.syncfusion.com/maui-controls/maui-timepicker).
 
  * [`HourInterval`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_HourInterval)
  * [`MinuteInterval`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_MinuteInterval)

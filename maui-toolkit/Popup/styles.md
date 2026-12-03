@@ -9,11 +9,11 @@ documentation: ug
 
 # Styles in .NET MAUI Popup
 
-The `SfPopup` applies style to all of its elements by using the `PopupStyle` property.
+The Popup applies style to all of its elements by using the `PopupStyle` property.
 
 ## Styling Popup header
 
-The `SfPopup` allows customizing the header appearance using the following properties.
+The Popup allows customizing the header appearance using the following properties.
 
 <table>
 <tr>

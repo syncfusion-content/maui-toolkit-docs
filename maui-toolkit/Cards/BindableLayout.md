@@ -11,11 +11,11 @@ documentation: ug
 
 Layout&lt;T&gt; introduces a feature called `BindableLayout`, which works with all layouts derived from Layout&lt;T&gt;. By simply setting the ItemTemplate and ItemsSource, BindableLayout automatically generates a group of UI elements (based on the provided ItemTemplate) for each data item in the ItemsSource and adds them as children.
 
-Since [`SfCardLayout`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Cards.SfCardLayout.html) is an extended class of Layout&lt;T&gt;, this approach is also possible for `SfCardLayout`.
+Since [Card Layout](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Cards.SfCardLayout.html) is an extended class of Layout&lt;T&gt;, this approach is also possible for Card Layout.
 
 ## Initialize view model
 
-Define a simple data model that represents data to be populated for [`SfCardLayout`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Cards.SfCardLayout.html).
+Define a simple data model that represents data to be populated for [Card Layout](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Cards.SfCardLayout.html).
 
 {% highlight c# %}
 

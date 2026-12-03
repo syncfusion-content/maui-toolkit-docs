@@ -13,7 +13,7 @@ The [.NET MAUI Date Time Picker](https://www.syncfusion.com/maui-controls/maui-d
 
 ## Header customization
 
-Customize the Date Time Picker header by using the `HeaderView` property of the `SfDateTimePicker`.
+Customize the Date Time Picker header by using the `HeaderView` property of the Date-Time Picker.
 
 ### Date Time Picker header
 

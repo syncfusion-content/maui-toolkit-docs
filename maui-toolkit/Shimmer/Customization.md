@@ -22,7 +22,7 @@ This section explains how to customize the Shimmer control.
 
 ## Fill
 
-The background of the `SfShimmer` view can be customized by using the [Fill](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html#Syncfusion_Maui_Toolkit_Shimmer_SfShimmer_Fill) property. The default value of the `Fill` property is `#F3EDF7`.
+The background of the Shimmer view can be customized by using the [Fill](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html#Syncfusion_Maui_Toolkit_Shimmer_SfShimmer_Fill) property. The default value of the `Fill` property is `#F3EDF7`.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="3" %}

@@ -9,7 +9,7 @@ documentation: ug
  
 # Right-To-Left in .NET MAUI Segmented Control
 
-The `SfSegmentedControl` supports changing the flow direction of items rendering in the right-to-left order by setting the `FlowDirection` to `RightToLeft`.
+The Segmented Control supports changing the flow direction of items rendering in the right-to-left order by setting the `FlowDirection` to `RightToLeft`.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}

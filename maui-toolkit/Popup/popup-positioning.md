@@ -9,7 +9,7 @@ documentation: ug
 
 # Popup positioning in MAUI Popup
 
-The `SfPopup` allows showing the Popup content at various available positions.
+The Popup allows showing the Popup content at various available positions.
 
 Following are the list of options available to show Popup at various positions.
 
@@ -48,12 +48,12 @@ Following are the list of options available to show Popup at various positions.
 
 ## Center positioning
 
-The `SfPopup` can be shown at the center by using the following options.
+The Popup can be shown at the center by using the following options.
 
  * IsOpen property
  * SfPopup.Show
 
-To open the `SfPopup`, use the [IsOpen](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Popup.SfPopup.html#Syncfusion_Maui_Toolkit_Popup_SfPopup_IsOpen) property as in the following code sample.
+To open the Popup, use the [IsOpen](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Popup.SfPopup.html#Syncfusion_Maui_Toolkit_Popup_SfPopup_IsOpen) property as in the following code sample.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}

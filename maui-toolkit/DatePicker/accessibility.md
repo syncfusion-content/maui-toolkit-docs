@@ -58,7 +58,7 @@ The Date Picker control has interact with the item source in Picker items. The i
 ![Picker Items in .NET MAUI Date Picker.](images/accessibility/maui-accessibility-datepicker-datepickeritems.png)
 
 ## Keyboard
-`SfDatePicker` supports selection using keyboard interactions.
+Date Picker supports selection using keyboard interactions.
 
 <table>
 <tr>

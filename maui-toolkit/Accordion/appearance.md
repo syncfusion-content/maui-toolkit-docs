@@ -13,7 +13,7 @@ The .NET MAUI Accordion comes with built-in support for customizing the appearan
 
 ## Header icon position 
  
-The `SfAccordion` allows you to customize the position of the header icon in each Accordion item using the `HeaderIconPosition` property. By default, the header icon position is set to `End`.
+The Accordion allows you to customize the position of the header icon in each Accordion item using the `HeaderIconPosition` property. By default, the header icon position is set to `End`.
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}

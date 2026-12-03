@@ -11,7 +11,7 @@ documentation: ug
 
 ## Animation duration
 
-The `SfAccordion` allows you to customize the expanding and collapsing duration of Accordion items by using the `AnimationDuration` property. By default, the animation duration is set to `200 milliseconds`. 
+The Accordion allows you to customize the expanding and collapsing duration of Accordion items by using the `AnimationDuration` property. By default, the animation duration is set to `200 milliseconds`. 
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}

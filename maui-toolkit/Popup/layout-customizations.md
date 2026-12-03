@@ -11,7 +11,7 @@ documentation: ug
 
 ## Popup appearance mode for footer
 
-The `SfPopup` supports two types of `AppearanceMode`. By default, the `OneButton` is set. Change the appearance by using the `AppearanceMode` property.
+The Popup supports two types of `AppearanceMode`. By default, the `OneButton` is set. Change the appearance by using the `AppearanceMode` property.
 
 The two different appearance modes in the Popup are as follows:
 <table>

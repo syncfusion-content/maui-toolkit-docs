@@ -15,7 +15,7 @@ The Calendar has the events `ViewChanged`, `SelectionChanged`, `Tapped`, `Double
 
 The [ViewChanged](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_ViewChanged) event is used to notify when the current view of the Calendar is changed while the view is swiped to the previous or next view, as well as when the Calendar view is switched to another Calendar view.
 
-* `Sender`: This contains the `SfCalendar` object.
+* `Sender`: This contains the Calendar object.
 
 * `EventArgs`: In Calendar, [CalendarViewChangedEventArgs](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarViewChangedEventArgs.html) is used for this event which holds the data of previous and new Calendar views.
 

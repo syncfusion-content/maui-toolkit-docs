@@ -13,7 +13,7 @@ documentation: ug
 
 The [SelectionChanged](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html#Syncfusion_Maui_Toolkit_Picker_SfPicker_SelectionChanged) event is used to notify when the date time selection is changed onto the view in the [Date-Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html).
 
-* `Sender`: This contains the `SfDateTimePicker` object.
+* `Sender`: This contains the Date-Time Picker object.
 
 * `EventArgs`: In the Date-Time Picker, the [DateTimePickerSelectionChangedEventArgs](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionChangedEventArgs.html) is used for this event, which holds the data of NewValue and OldValue.
 

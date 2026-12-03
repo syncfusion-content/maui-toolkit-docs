@@ -13,7 +13,7 @@ documentation: ug
 
 The [SelectionChanged](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_SelectionChanged) event is used to notify when the time selection is changed onto the view in the [Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html).
 
-* `Sender`: This contains the `SfTimePicker` object.
+* `Sender`: This contains the Time Picker object.
 
 * `EventArgs`: In the Time Picker, the [TimePickerSelectionChangedEventArgs](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerSelectionChangedEventArgs.html) is used for this event which holds the data of NewValue and OldValue.
 

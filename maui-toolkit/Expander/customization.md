@@ -10,7 +10,7 @@ documentation: ug
 
 ## Animation duration
 
-The `SfExpander` allows you to customize the duration of the expanding and collapsing animations by using the `AnimationDuration` property. By default, the animation duration is set to `300 milliseconds`.
+The Expander allows you to customize the duration of the expanding and collapsing animations by using the `AnimationDuration` property. By default, the animation duration is set to `300 milliseconds`.
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}

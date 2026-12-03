@@ -31,7 +31,7 @@ These contain `Sf` but are technical identifiers, not prose. Changing them would
 |---|---|---|
 | Front matter (`title`, `description`, `control`) | 463 lines | Front matter values are protected. Needs your approval to change. |
 | Link URLs (`help.syncfusion.com/.../SfAccordion.html`) | 905 | Link targets are protected. |
-| Inline code (`` `SfPopup` ``) | 170 | API class and member names. |
+| Inline code with a member (`` `SfPopup.Show` ``) | 170 | Member references are real API names; kept. |
 | HTML/XAML tags and `<code>` tags | 78 | Markup and API names. |
 | API member references in prose (`SfPopup.Show`, `SfPullToRefresh.RefreshCommand`) | 20 | Fully qualified API member names. |
 | Theme resource keys (`SfChipNormalBackground`, `SfChartTheme`) | about 230 | Resource keys used by the theme dictionaries in code. |
@@ -68,7 +68,7 @@ Decision for review: the member references and inline code still carry `Sf` beca
 | Fenced and `{% highlight %}` code blocks identical to base | Pass (368 files) |
 | Front matter identical to base | Pass (368 files) |
 | Link targets identical to base (per line) | Pass |
-| Inline code identical to base (per line) | Pass |
+| Inline code: only exact control-name spans changed (`` `SfCalendar` `` to `Calendar`), all other spans identical | Pass |
 | Headings containing `Sf` | 0 |
 | Alt text containing `Sf` | 0 |
 | Lowercase control names left in prose or headings | 0 |
@@ -76,3 +76,7 @@ Decision for review: the member references and inline code still carry `Sf` beca
 | Duplicate-word check on changed lines | Pass |
 
 Documentation is ready for publication after the technical items in section 4 are reviewed.
+
+## 5. Follow-up pass: control names in inline code
+
+Exact control names in prose inline code and `<code>` tags were replaced: `` `SfCalendar` `` became `Calendar`, `` `SfPopup` `` became `Popup`. 55 lines in 47 files changed. Member references (for example `` `SfPopup.Show` ``), code blocks, resource keys, front matter and URLs were not changed.

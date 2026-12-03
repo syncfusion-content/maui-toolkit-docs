@@ -18,7 +18,7 @@ Refer to this `documentation` to know more details about populating the Chips co
 
 ## Populating Chip as items
 
-Chips control also provides support to create and set [`SfChip`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChip.html) as item. It can be achieved using the [`Items`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_Items) property.
+Chips control also provides support to create and set [Chip](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChip.html) as item. It can be achieved using the [`Items`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_Items) property.
 
 {% tabs %}
 
