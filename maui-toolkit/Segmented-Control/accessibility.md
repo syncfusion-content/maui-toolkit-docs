@@ -7,11 +7,11 @@ control: SfSegmentedControl
 documentation: ug
 ---
 
-# Accessibility in .NET MAUI segmented control
+# Accessibility in .NET MAUI Segmented Control
 
 The Segmented Control is designed to work effectively with the segment elements, providing voice descriptions of their segment items.
 
-## Keyboard shortcuts in .NET MAUI segmented control
+## Keyboard shortcuts in .NET MAUI Segmented Control
 
 <table>
 <tr>
@@ -20,7 +20,7 @@ The Segmented Control is designed to work effectively with the segment elements,
 <b> Descriptions </b> <br/><br/></td></tr>
 <tr>
 <td>
-Right arrow<br/><br/></td><td>Moves to the next item on the segmented control's right side. It does not make any selection and only navigates to the next item. If the focus border is on the last item, pressing the RightArrow does nothing.<br/><br/></td></tr>
+Right arrow<br/><br/></td><td>Moves to the next item on the Segmented Control's right side. It does not make any selection and only navigates to the next item. If the focus border is on the last item, pressing the RightArrow does nothing.<br/><br/></td></tr>
 <tr>
 <td>
 Left arrow<br/><br/></td><td>
@@ -28,7 +28,7 @@ Moves to the previous item on the Segmented Control's left side. It does not mak
 <tr>
 <td>
 Enter<br/><br/></td><td>
-Pressing the Enter key when the segment item is in focus will make a selection.<br/><br/></td></tr>
+Pressing the Enter key when the Segment Item is in focus will make a selection.<br/><br/></td></tr>
 </table>
 
 

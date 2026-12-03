@@ -8,9 +8,9 @@ documentation: ug
 keywords: .net maui sfCartesianChart overview,  introduction to sfCartesianChart in .net maui, exploring sfCartesianChart in .net maui.
 ---
 
-# About Syncfusion® .NET MAUI Cartesian chart control
+# About Syncfusion® .NET MAUI Cartesian Chart control
 
-The Syncfusion® [.NET MAUI Cartesian chart](https://www.syncfusion.com/maui-controls/maui-cartesian-charts) provides a perfect way to visualize data with a high level of user involvement that focuses on development, productivity, and simplicity of use. Chart also provides a wide variety of charting features that can be used to visualize large quantities of data, as well as flexibility in data binding and user customization.
+The Syncfusion® [.NET MAUI Cartesian Chart](https://www.syncfusion.com/maui-controls/maui-cartesian-charts) provides a perfect way to visualize data with a high level of user involvement that focuses on development, productivity, and simplicity of use. Chart also provides a wide variety of charting features that can be used to visualize large quantities of data, as well as flexibility in data binding and user customization.
 
 ![.NET MAUI cartesian chart overview ](Overview_Images/cartesian_chart.png)
 
@@ -94,7 +94,7 @@ The following table summarizes the globalization support available in this contr
 
 ## See also
 
-- [Getting Started](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started) shows how to begin using the Cartesian chart control step by step.  
+- [Getting Started](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started) shows how to begin using the Cartesian Chart control step by step.  
 - [Customization and Styling](https://help.syncfusion.com/maui-toolkit/cartesian-charts/appearance) shows how to configure chart appearance, axes, gridlines, labels, legends, and themes.  
 - [Labels](https://help.syncfusion.com/maui-toolkit/cartesian-charts/datalabels) display values directly on data points.
 - [Zooming & Panning](https://help.syncfusion.com/maui-toolkit/cartesian-charts/zooming-and-panning) provides interactive navigation to focus on specific ranges and move across large datasets smoothly.

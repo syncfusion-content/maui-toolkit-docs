@@ -7,9 +7,9 @@ control: SfButton
 documentation: ug
 ---
 
-# Right to left in .NET MAUI button
+# Right to left in .NET MAUI Button
 
-[button](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html) supports changing the layout direction of the control in the right-to-left direction by setting the [FlowDirection](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.device.flowdirection?view=net-maui-7.0) to `RightToLeft` or by changing the device language.
+[Button](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html) supports changing the layout direction of the control in the right-to-left direction by setting the [FlowDirection](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.device.flowdirection?view=net-maui-7.0) to `RightToLeft` or by changing the device language.
 
 {% tabs %}
 {% highlight xaml %}

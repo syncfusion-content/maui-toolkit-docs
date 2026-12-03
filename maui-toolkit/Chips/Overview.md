@@ -6,24 +6,24 @@ description: Learn all about the introduction of the Syncfusion® Toolkit .NET M
 control: SfChip
 ---
 
-# About Syncfusion® .NET MAUI chips control
+# About Syncfusion® .NET MAUI Chips control
 
-The Syncfusion® [.NET MAUI Chips](https://www.syncfusion.com/maui-controls/maui-chips) control is a versatile and feature-rich component that allows you to present information in an interactive and customizable layout. It enables you to arrange multiple chips in a layout and group them, making a selection and interaction seamless.
+The Syncfusion® [.NET MAUI Chips](https://www.syncfusion.com/maui-controls/maui-chips) control is a versatile and feature-rich component that allows you to present information in an interactive and customizable layout. It enables you to arrange multiple Chips in a layout and group them, making a selection and interaction seamless.
 
    ![NET MAUI Chip](images/overview/maui_chip.png)
 
 ## Business use cases
 
 - Applications that require tag or category selection for filtering and classification.  
-- Search interfaces that use filter chips to refine results dynamically.  
+- Search interfaces that use filter Chips to refine results dynamically.  
 - E-commerce apps that allow users to select product attributes such as size, color, or category.  
 - Mobile and business apps that need compact selectable UI elements for quick interactions.  
 
 ## Key features
 
-- **Flexible layout options** allow arranging chips using layouts such as stack, flex, and other configurable arrangements.  
-- **Text-to-chip conversion** allows transforming text values into compact chip representations for better readability.  
-- **Background customization** allows adding background images to enhance chip visuals.  
+- **Flexible layout options** allow arranging Chips using layouts such as stack, flex, and other configurable arrangements.  
+- **Text-to-chip conversion** allows transforming text values into compact Chip representations for better readability.  
+- **Background customization** allows adding background images to enhance Chip visuals.  
 - **Comprehensive styling support** allows modifying text color, background color, border color, border thickness, and selection color for a consistent UI design.
 
 ## Globalization
@@ -82,8 +82,8 @@ The following table summarizes the globalization support available in this contr
 ## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/chips/getting-started) shows a step‑by‑step guide to begin using the Chips control.  
-- [Chip Types](https://help.syncfusion.com/maui-toolkit/chips/chips-types) explores different chip variations such as input, choice, filter, and action chips, and explains how each type can be used to represent data or user actions.  
-- [Customization](https://help.syncfusion.com/maui-toolkit/chips/customization) helps personalize chip appearance by modifying styles, colors, icons, and templates to match your application’s design.  
+- [Chip Types](https://help.syncfusion.com/maui-toolkit/chips/chips-types) explores different Chip variations such as input, choice, filter, and action Chips, and explains how each type can be used to represent data or user actions.  
+- [Customization](https://help.syncfusion.com/maui-toolkit/chips/customization) helps personalize Chip appearance by modifying styles, colors, icons, and templates to match your application’s design.  
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 
 ## Resources

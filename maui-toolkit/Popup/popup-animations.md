@@ -7,12 +7,12 @@ control: SfPopup
 documentation: ug
 --- 
 
-# Popup animations in .NET MAUI popup
+# Popup animations in .NET MAUI Popup
 
 ## Animation modes
 
-Built-in animations are available in popup, which is applied when the Popup view opens and closes in the screen. By default, the animation mode is set to `Fade`
-The popup has different animation modes as listed below:
+Built-in animations are available in Popup, which is applied when the Popup view opens and closes in the screen. By default, the animation mode is set to `Fade`
+The Popup has different animation modes as listed below:
 
 * `Zoom`
 * `Fade`

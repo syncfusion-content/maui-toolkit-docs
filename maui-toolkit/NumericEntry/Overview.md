@@ -7,7 +7,7 @@ control: SfNumericEntry
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI numeric entry control
+# About Syncfusion® .NET MAUI Numeric Entry control
 
 The Syncfusion® [.NET MAUI Numeric Entry](https://www.syncfusion.com/maui-controls/maui-numeric-entry) control is designed to provide a user-friendly and advanced input experience for numeric values. It supports a wide range of numeric formats, including currency, percentages, decimals, and more. With its key features, it enables enhanced user experience and facilitates input validation.
 

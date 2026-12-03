@@ -7,7 +7,7 @@ control: SfTabView
 documentation: UG
 ---
 
-# Populating ItemsSource in .NET MAUI tab view
+# Populating ItemsSource in .NET MAUI Tab View
 
 ## Step 6: Populate tab items using ItemsSource
 

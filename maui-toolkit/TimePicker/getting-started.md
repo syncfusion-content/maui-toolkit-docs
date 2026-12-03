@@ -7,8 +7,8 @@ control: SfTimePicker
 documentation: ug
 ---
 
-# Getting started with .NET MAUI time picker
-This section explains how to add the [.NET MAUI Time Picker](https://www.syncfusion.com/maui-controls/maui-timepicker) control. It covers only the basic features needed to get started with the Syncfusion Time Picker. Follow the steps below to add a .NET MAUI Time picker to your project.
+# Getting started with .NET MAUI Time Picker
+This section explains how to add the [.NET MAUI Time Picker](https://www.syncfusion.com/maui-controls/maui-timepicker) control. It covers only the basic features needed to get started with the Syncfusion Time Picker. Follow the steps below to add a .NET MAUI Time Picker to your project.
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}
@@ -101,7 +101,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Import time picker namespace
+## Step 4: Import Time Picker namespace
 
 Add the following namespace in your XAML or C#.
 {% tabs %}
@@ -117,9 +117,9 @@ using Syncfusion.Maui.Toolkit.Picker;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Add the time picker control
+## Step 5: Add the Time Picker control
 
-Add the time picker control to your page and initialize it with basic properties.The time picker control allows you to add the header text by setting the [Text](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html#Syncfusion_Maui_Toolkit_Picker_PickerHeaderView_Text) property in the [PickerHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html). Enable the header view by setting the [Height](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html#Syncfusion_Maui_Toolkit_Picker_PickerHeaderView_HeightProperty) property in the [PickerHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html).
+Add the Time Picker control to your page and initialize it with basic properties.The Time Picker control allows you to add the header text by setting the [Text](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html#Syncfusion_Maui_Toolkit_Picker_PickerHeaderView_Text) property in the [PickerHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html). Enable the header view by setting the [Height](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html#Syncfusion_Maui_Toolkit_Picker_PickerHeaderView_HeightProperty) property in the [PickerHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html).
 
 {% tabs %}
 {% highlight xaml %}
@@ -145,6 +145,6 @@ this.Content = picker;
 {% endhighlight %}
 {% endtabs %}
 
-![Set header view in .NET MAUI Time picker.](images/getting-started/maui-time-picker-set-header-view.png)
+![Set header view in .NET MAUI Time Picker.](images/getting-started/maui-time-picker-set-header-view.png)
 
 You can download the Time Picker Getting Started sample from [here](https://github.com/SyncfusionExamples/dotnet-maui-timepicker-sample).

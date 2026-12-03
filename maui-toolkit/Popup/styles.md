@@ -7,11 +7,11 @@ control: SfPopup
 documentation: ug
 --- 
 
-# Styles in .NET MAUI popup
+# Styles in .NET MAUI Popup
 
 The `SfPopup` applies style to all of its elements by using the `PopupStyle` property.
 
-## Styling popup header
+## Styling Popup header
 
 The `SfPopup` allows customizing the header appearance using the following properties.
 
@@ -82,9 +82,9 @@ public partial class MainPage : ContentPage
 
 ![Displaying a .NET MAUI Popup with header customization](Images/styles/maui-popup-with-header-customization.png)
 
-## Styling popup footer
+## Styling Popup footer
 
-The popup allows customizing the footer appearance using the following properties.
+The Popup allows customizing the footer appearance using the following properties.
 
 <table>
 <tr>
@@ -97,19 +97,19 @@ The popup allows customizing the footer appearance using the following propertie
 </tr>
 <tr>
 <td> {{'`AcceptButtonBackground`'| markdownify }} </td>
-<td> Gets or sets the background color for the Accept button in the footer.</td>
+<td> Gets or sets the background color for the Accept Button in the footer.</td>
 </tr>
 <tr>
 <td> {{'`AcceptButtonTextColor`'| markdownify }} </td>
-<td> Gets or sets the foreground color for the Accept button in the footer.</td>
+<td> Gets or sets the foreground color for the Accept Button in the footer.</td>
 </tr>
 <tr>
 <td> {{'`DeclineButtonBackground`'| markdownify }} </td>
-<td> Gets or sets the background color for the Decline button in the footer.</td>
+<td> Gets or sets the background color for the Decline Button in the footer.</td>
 </tr>
 <tr>
 <td> {{'`DeclineButtonTextColor`'| markdownify }} </td>
-<td> Gets or sets the foreground color for the Decline button in the footer.</td>
+<td> Gets or sets the foreground color for the Decline Button in the footer.</td>
 </tr>
 <tr>
 <td> {{'`FooterButtonCornerRadius`'| markdownify }} </td>
@@ -159,7 +159,7 @@ public partial class MainPage : ContentPage
 
 ![Displaying a .NET MAUI Popup with footer customization](Images/styles/maui-popup-with-footer-customization.png)
 
-## Styling popup message
+## Styling Popup message
 
 The `SfPopup` allows customizing the message appearance using the following properties.
 
@@ -287,7 +287,7 @@ public partial class MainPage : ContentPage
 
 ## Popup background
 
-The `SfPopup` allows to customize the background color of the popup view using the `PopupBackground` property.
+The `SfPopup` allows to customize the background color of the Popup view using the `PopupBackground` property.
 
 {% tabs %}
 {% highlight xaml hl_lines="3" %}
@@ -315,7 +315,7 @@ public partial class MainPage : ContentPage
 
 ## Styling overlay background
 
-The popup allows to customize the background color of overlay using the `OverlayColor` property.
+The Popup allows to customize the background color of overlay using the `OverlayColor` property.
 
 {% tabs %}
 {% highlight xaml hl_lines="3" %}
@@ -490,9 +490,9 @@ namespace GettingStarted
 
 ![Displaying a .NET MAUI Popup with blur radius](Images/styles/maui-popup-with-blur-radius.png)
 
-## Change the close button icon
+## Change the close Button icon
 
-You can change the close button icon of the `SfPopup`, please find the code example of the same below.
+You can change the close Button icon of the `SfPopup`, please find the code example of the same below.
 
 {% tabs %}
 {% highlight xaml hl_lines="16" %}
@@ -531,11 +531,11 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Displaying a .NET MAUI Popup with close button icon](Images/styles/maui-popup-with-close-button-icon.png)
+![Displaying a .NET MAUI Popup with close Button icon](Images/styles/maui-popup-with-close-button-icon.png)
 
-## Change the close button icon color
+## Change the close Button icon color
 
-You can change the close button icon color of the [popup](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Popup.SfPopup.html), please find the code example of the same below.
+You can change the close Button icon color of the [Popup](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Popup.SfPopup.html), please find the code example of the same below.
 
 {% tabs %}
 {% highlight xaml hl_lines="16" %}
@@ -574,11 +574,11 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Displaying a .NET MAUI Popup with close button icon color](Images/styles/maui-popup-with-close-button-icon-color.png)
+![Displaying a .NET MAUI Popup with close Button icon color](Images/styles/maui-popup-with-close-button-icon-color.png)
 
 ## Set shadow
 
-The `SfPopup` allows you to add a shadow effect to the popup view. Refer to the code example below for reference.
+The `SfPopup` allows you to add a shadow effect to the Popup view. Refer to the code example below for reference.
 
 {% tabs %}
 {% highlight xaml hl_lines="15" %}
@@ -620,4 +620,4 @@ public partial class MainPage : ContentPage
 
 ## Limitations
 
-The `SfPopup` control does not support dynamic style changes while it is open. Any modifications to style properties must be applied before the popup is displayed. If you need to change style properties at runtime, you will need to close the popup, apply the changes, and then reopen it for the updates to take effect.
+The `SfPopup` control does not support dynamic style changes while it is open. Any modifications to style properties must be applied before the Popup is displayed. If you need to change style properties at runtime, you will need to close the Popup, apply the changes, and then reopen it for the updates to take effect.

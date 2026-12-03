@@ -7,9 +7,9 @@ control: SfPullToRefresh
 documentation: ug
 ---
 
-# How to refresh the .NET MAUI pull-to-refresh from ViewModel
+# How to refresh the .NET MAUI Pull-to-Refresh from ViewModel
 
-[pull-to-refresh](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.PullToRefresh.html) is fully MVVM compatible and can be refreshed by binding a property in the view model to the [SfPullToRefresh.IsRefreshing](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.PullToRefresh.SfPullToRefresh.html#Syncfusion_Maui_Toolkit_PullToRefresh_SfPullToRefresh_IsRefreshing) property.
+[Pull-to-Refresh](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.PullToRefresh.html) is fully MVVM compatible and can be refreshed by binding a property in the view model to the [SfPullToRefresh.IsRefreshing](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.PullToRefresh.SfPullToRefresh.html#Syncfusion_Maui_Toolkit_PullToRefresh_SfPullToRefresh_IsRefreshing) property.
 
 `SfPullToRefresh` also provides support for [SfPullToRefresh.RefreshCommand](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.PullToRefresh.SfPullToRefresh.html#Syncfusion_Maui_Toolkit_PullToRefresh_SfPullToRefresh_RefreshCommand) that will be executed when the pulling is completed and the pointer is released.  You can also pass a desired object as parameter to the SfPullToRefresh.RefreshCommand using the [SfPullToRefresh.RefreshCommandParameter](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.PullToRefresh.SfPullToRefresh.html#Syncfusion_Maui_Toolkit_PullToRefresh_SfPullToRefresh_RefreshCommandParameter).
 

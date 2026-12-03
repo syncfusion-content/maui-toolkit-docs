@@ -7,9 +7,9 @@ control: SfExpander
 documentation: ug
 ---
 
-# Appearance in .NET MAUI expander
+# Appearance in .NET MAUI Expander
 
-The .NET MAUI expander comes with built-in support for customizing the appearance of the header.
+The .NET MAUI Expander comes with built-in support for customizing the appearance of the header.
 
 ## Header icon position 
 
@@ -356,7 +356,7 @@ public partial class MainPage : ContentPage
 
 ## Header background color customization
 
-The `SfExpander` allows you to customize the background color of the expander header by using the `HeaderBackground` property.
+The `SfExpander` allows you to customize the background color of the Expander header by using the `HeaderBackground` property.
 
 {% tabs %}
 {% highlight xaml hl_lines="8 81" %}
@@ -697,7 +697,7 @@ public partial class MainPage : ContentPage
 
 ## Icon color customization
 
-The `SfExpander` allows you to customize the color of the expander icon by using the `HeaderIconColor` property.
+The `SfExpander` allows you to customize the color of the Expander icon by using the `HeaderIconColor` property.
 
 {% tabs %}
 {% highlight xaml hl_lines="8 26 56 83" %}

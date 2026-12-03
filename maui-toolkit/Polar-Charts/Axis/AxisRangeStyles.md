@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui polar chart axis range style, polar chart range styles maui, customize polar axis elements maui, polar chart axis label style maui, syncfusion maui polar axis range style.
 ---
 
-# Axis range styles in .NET MAUI polar chart
+# Axis range styles in .NET MAUI Polar Chart
 
 The [RangeStyles]() property allows you to customize the appearance of individual axis elements within a specified range.
 

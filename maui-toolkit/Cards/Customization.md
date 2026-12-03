@@ -7,7 +7,7 @@ control: Cards
 documentation: ug
 ---
 
-# Customization in .NET MAUI cards
+# Customization in .NET MAUI Cards
 
 ## ShowSwipedCard
 
@@ -33,7 +33,7 @@ SfCardLayout cardLayout = new SfCardLayout()
 
 {% endtabs %}
 
-![ShowSwipedCard in MAUI card layout](images/maui-card-showswipecard.png)
+![ShowSwipedCard in MAUI Card Layout](images/maui-card-showswipecard.png)
 
 ## VisibleIndex
 
@@ -59,7 +59,7 @@ SfCardLayout cardLayout = new SfCardLayout()
 
 {% endtabs %}
 
-![VisibleCardIndex in MAUI card layout](images/maui-card-index.png)
+![VisibleCardIndex in MAUI Card Layout](images/maui-card-index.png)
 
 ## SwipeDirection
 
@@ -86,11 +86,11 @@ SfCardLayout cardLayout = new SfCardLayout()
 
 {% endtabs %}
 
-![SwipeDirection in MAUI card layout](images/maui-card-swipedirection.png)
+![SwipeDirection in MAUI Card Layout](images/maui-card-swipedirection.png)
 
 ## SwipeToDismiss
 
-The [SwipeToDismiss](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Cards.SfCardView.html#Syncfusion_Maui_Toolkit_Cards_SfCardView_SwipeToDismiss) property enables or disables the swiping feature in card view.
+The [SwipeToDismiss](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Cards.SfCardView.html#Syncfusion_Maui_Toolkit_Cards_SfCardView_SwipeToDismiss) property enables or disables the swiping feature in Card View.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="1" %}
@@ -127,11 +127,11 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}	
 
-N> This property will not work when adding the card view as a child of card layout.
+N> This property will not work when adding the Card View as a child of Card Layout.
 
-![MAUI card view image](images/maui-card-swiptodismiss.gif)
+![MAUI Card View image](images/maui-card-swiptodismiss.gif)
 
-## Dismiss the card programmatically
+## Dismiss the Card programmatically
 
 The [IsDismissed](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Cards.SfCardView.html#Syncfusion_Maui_Toolkit_Cards_SfCardView_IsDismissed) property enables you to retrieve the view state of the Card, and also provides the capability for the user to programmatically modify the Card's view state.
 
@@ -213,11 +213,11 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}	
 
-![MAUI card view image](images/maui-card-cardlayout.gif)
+![MAUI Card View image](images/maui-card-cardlayout.gif)
 
 ## SwipeToDismiss
 
-The [SwipeToDismiss](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Cards.SfCardView.html#Syncfusion_Maui_Toolkit_Cards_SfCardView_SwipeToDismiss) property enables or disables the swiping feature in card view.
+The [SwipeToDismiss](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Cards.SfCardView.html#Syncfusion_Maui_Toolkit_Cards_SfCardView_SwipeToDismiss) property enables or disables the swiping feature in Card View.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="1" %}
@@ -254,11 +254,11 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}	
 
-N> This property will not work when adding the card view as a child of card layout.
+N> This property will not work when adding the Card View as a child of Card Layout.
 
-![MAUI card view image](images/maui-card-swiptodismiss.gif)
+![MAUI Card View image](images/maui-card-swiptodismiss.gif)
 
-## Dismiss the card programmatically
+## Dismiss the Card programmatically
 
 The [IsDismissed](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Cards.SfCardView.html#Syncfusion_Maui_Toolkit_Cards_SfCardView_IsDismissed) property enables you to retrieve the view state of the Card, and also provides the capability for the user to programmatically modify the Card's view state.
 
@@ -360,7 +360,7 @@ Customization of the border color, thickness, and Card corner radius can be achi
 
 {% endtabs %}
 
-![Card customization in MAUI card layout](images/maui-card-customization.png)
+![Card customization in MAUI Card Layout](images/maui-card-customization.png)
 
 ### Indicator customization
 
@@ -398,7 +398,7 @@ SfCardView cardView = new SfCardView()
 
 {% endtabs %}
 
-![Indicator in MAUI card layout](images/maui-card-indicatorcolor.png)
+![Indicator in MAUI Card Layout](images/maui-card-indicatorcolor.png)
 
 ### FadeOutOnSwiping
 
@@ -423,4 +423,4 @@ SfCardView cardView = new SfCardView()
 
 {% endtabs %}
 
-N> This property won't work when adding the card view as a child of card layout.
+N> This property won't work when adding the Card View as a child of Card Layout.

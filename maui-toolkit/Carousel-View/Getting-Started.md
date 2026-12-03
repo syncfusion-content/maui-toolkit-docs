@@ -7,7 +7,7 @@ control: Carousel
 documentation: ug
 ---
 
-# Getting started with .NET MAUI carousel
+# Getting started with .NET MAUI Carousel
 
 This section guides you through setting up and configuring a [Carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) in your .NET MAUI application. Follow the steps below to add a basic Carousel to your project.
 
@@ -102,7 +102,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Import carousel namespace
+## Step 4: Import Carousel namespace
 
 Add the following namespace in your XAML or C#.
 {% tabs %}
@@ -120,7 +120,7 @@ using Syncfusion.Maui.Toolkit.Carousel;
 
 ## Step 5: Define the model and ViewModel
 
-Carousel items can be added to the control using the [ItemsSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_ItemsSource) property of [carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html). Objects of any class can be given as items for `Carousel` by using `ItemsSource`. The views corresponding to the objects can be set using the [ItemTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_ItemTemplate) for the content.
+Carousel items can be added to the control using the [ItemsSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_ItemsSource) property of [Carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html). Objects of any class can be given as items for `Carousel` by using `ItemsSource`. The views corresponding to the objects can be set using the [ItemTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_ItemTemplate) for the content.
 
 Create a model class using the image collection property that is initialized with the required number of data objects, as shown in the following code example.
 
@@ -163,7 +163,7 @@ public class GalleryViewModel
 
 N> The images used in the above view model should be added in the Resources folder of the Application.
 
-## Step 6: Add the carousel component
+## Step 6: Add the Carousel component
 The following code example illustrates how to add the collection in Carousel,
 
 {% tabs %}

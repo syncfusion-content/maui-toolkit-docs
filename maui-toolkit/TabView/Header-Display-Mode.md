@@ -7,7 +7,7 @@ control: SfTabView
 documentation: UG
 ---
 
-# Header display mode in .NET MAUI tab view
+# Header display mode in .NET MAUI Tab View
 
 By default, the [Tab View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html) control displays the title of each Tab Item. It can be customized to display in any of the following modes:
 
@@ -78,4 +78,4 @@ tabView.Items.Add(tabItem3);
 
 {% endtabs %}
 
-N> The [HeaderDisplayMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_HeaderDisplayMode) property will only apply if both a [Header](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_Header) and an [ImageSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_ImageSource) are provided for the tab item. If either is missing, the tab item will automatically apply the default mode.
+N> The [HeaderDisplayMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_HeaderDisplayMode) property will only apply if both a [Header](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_Header) and an [ImageSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_ImageSource) are provided for the Tab Item. If either is missing, the Tab Item will automatically apply the default mode.

@@ -7,7 +7,7 @@ control: Carousel
 documentation: ug
 ---
 
-# Swipe events in .NET MAUI carousel
+# Swipe events in .NET MAUI Carousel
 
 ## SwipeStarted event
 
@@ -17,7 +17,7 @@ The [SwipeStarted](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.T
 
 ## SwipeEnded event
 
-The [SwipeEnded](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_SwipeEnded) event can be triggered after the swiping is completed in the carousel items.
+The [SwipeEnded](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_SwipeEnded) event can be triggered after the swiping is completed in the Carousel items.
 
 {% tabs %}
 

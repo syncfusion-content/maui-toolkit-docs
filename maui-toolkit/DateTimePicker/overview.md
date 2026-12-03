@@ -7,15 +7,15 @@ control: SfDateTimePicker
 documentation: ug
 ---
 
-# About Syncfusion .NET MAUI date time picker control
+# About Syncfusion .NET MAUI date Time Picker control
 
 The Syncfusion<sup>&reg;</sup> [.NET MAUI Date Time Picker](https://www.syncfusion.com/maui-controls/maui-datetimepicker) provides a way to pick a date, time, or date and time. The Date Time Picker also enables you to set date ranges and date and time formats and to customize its dialog appearance by configuring its header, footer, and more.
 
-![Picker interactions in .NET MAUI Date Time picker.](images/overview/maui-date-time-picker-interaction.gif) 
+![Picker interactions in .NET MAUI Date Time Picker.](images/overview/maui-date-time-picker-interaction.gif) 
 
 ## Business use cases
 
-- Scheduling and calendar applications that require selecting both date and time for events or appointments.  
+- Scheduling and Calendar applications that require selecting both date and time for events or appointments.  
 - Booking and reservation systems that depend on validated date-time inputs within specific ranges.  
 - Form-based applications that require structured date and time entry for user data.  
 - Data-driven applications that use time-based filtering and configuration for analytics or reporting.  
@@ -34,7 +34,7 @@ The Syncfusion<sup>&reg;</sup> [.NET MAUI Date Time Picker](https://www.syncfusi
 
 - **Time format support** allows configuring time values using predefined formats.  
 
-- **Picker mode options** allow displaying the picker in popup or dialog modes with flexible positioning.
+- **Picker mode options** allow displaying the Picker in Popup or dialog modes with flexible positioning.
 
 - **Date restriction support** allows limiting date selection within minimum and maximum values.  
 
@@ -90,7 +90,7 @@ The following table summarizes the globalization support available in this contr
 ## Related controls
 
 - [Date Picker](https://help.syncfusion.com/maui-toolkit/datepicker/overview) for selecting date-only values.  
-- [Calendar](https://help.syncfusion.com/maui-toolkit/calendar/overview) for navigating and selecting dates using full calendar views.
+- [Calendar](https://help.syncfusion.com/maui-toolkit/calendar/overview) for navigating and selecting dates using full Calendar views.
 - [Time Picker](https://help.syncfusion.com/maui-toolkit/timepicker/overview) for picking time values with an intuitive clock‑style interface.
 
 ## See also

@@ -7,7 +7,7 @@ control: SfTextInputLayout
 documentation: ug
 keywords: .net maui text input layout, syncfusion text input layout, text input layout maui.
 --- 
-# How to customize stroke thickness in .NET MAUI text input layout
+# How to customize stroke thickness in .NET MAUI Text Input Layout
 
 ## Customize the thickness of stroke 
 

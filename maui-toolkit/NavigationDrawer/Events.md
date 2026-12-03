@@ -7,7 +7,7 @@ control: SfNavigationDrawer
 documentation: UG
 ---
 
-# Events in .NET MAUI navigation drawer
+# Events in .NET MAUI Navigation Drawer
 
 There are five built-in events in the [Navigation Drawer](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NavigationDrawer.SfNavigationDrawer.html) control namely:
 

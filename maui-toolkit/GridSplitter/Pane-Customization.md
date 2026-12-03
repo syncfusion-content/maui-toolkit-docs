@@ -7,9 +7,9 @@ control: SfGridSplitter
 documentation: UG
 ---
 
-# Pane customization in .NET MAUI grid splitter
+# Pane customization in .NET MAUI Grid Splitter
 
-The [SplitterPane](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SplitterPane.html) class represents an individual pane within the [grid splitter](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SfGridSplitter.html) control. Each pane can host custom content and provides several properties to control its appearance and behavior.
+The [SplitterPane](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SplitterPane.html) class represents an individual pane within the [Grid Splitter](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SfGridSplitter.html) control. Each pane can host custom content and provides several properties to control its appearance and behavior.
 
 The following sections describe the pane customization options available in the Grid Splitter control.
 

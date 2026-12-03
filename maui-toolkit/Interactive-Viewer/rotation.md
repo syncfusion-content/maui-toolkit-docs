@@ -7,7 +7,7 @@ control: SfInteractiveViewer
 documentation: ug
 ---
 
-# Rotation in .NET MAUI interactive viewer
+# Rotation in .NET MAUI Interactive Viewer
 
 The [`Rotate`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.InteractiveViewer.SfInteractiveViewer.html#Syncfusion_Maui_Toolkit_InteractiveViewer_SfInteractiveViewer_Rotate) method enables rotating the content hosted in the Interactive Viewer control. Each invocation rotates the content by 90 degrees clockwise and cycles through the available orientations.
 

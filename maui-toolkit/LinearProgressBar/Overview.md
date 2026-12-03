@@ -7,7 +7,7 @@ control: SfLinearProgressBar
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI linear progress bar control
+# About Syncfusion® .NET MAUI Linear Progress Bar control
 
 The Syncfusion<sup>&reg;</sup> [.NET MAUI Linear Progress Bar](https://www.syncfusion.com/maui-controls/maui-progressbar) shows the progress of a task with custom visuals. It displays the progress of a process in rectangular shapes, determinate and indeterminate states, segments, and smooth animation. You can also define ranges with different colors.
 

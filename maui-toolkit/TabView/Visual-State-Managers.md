@@ -7,7 +7,7 @@ control: SfTabView
 documentation: UG
 ---
 
-# Visual state manager in .NET MAUI tab view
+# Visual state manager in .NET MAUI Tab View
 
 Use the [VisualStateManager](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.controls.visualstatemanager?view=net-maui-8.0) to change the properties of the [Tab View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html) control based on visual states defined in your code. The applicable visual states are `Selected`, `Normal`, and `Disabled`. 
 

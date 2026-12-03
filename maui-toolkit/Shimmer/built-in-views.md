@@ -7,7 +7,7 @@ control: SfShimmer
 documentation: ug
 ---
 
-# Built-in views in .NET MAUI shimmer
+# Built-in views in .NET MAUI Shimmer
 
 ## Built-in types
 

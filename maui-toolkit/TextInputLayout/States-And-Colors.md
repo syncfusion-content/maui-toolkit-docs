@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui text input layout, syncfusion text input layout, text input layout maui.
 ---
 
-# States and colors in .NET MAUI text input layout
+# States and colors in .NET MAUI Text Input Layout
 
 Use the visual state manager to change the [Stroke](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_Stroke) properties based on the visual states set from the code. The applicable visual states are normal, focused, and error.
 
@@ -17,7 +17,7 @@ Based on the states, the colors will be applied to the floated hint label and bo
 N> The error color will not be set to `CurrentActiveColor` when the `HasError` property is set to `true.`
 
 ## Stroke
-The [Stroke](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_Stroke) property value will be applied to the hint label and border of the text input layout.
+The [Stroke](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_Stroke) property value will be applied to the hint label and border of the Text Input Layout.
 
 I> Cursor color of the input view will be same as the `Accent` color of the application in each platform.
 
@@ -103,7 +103,7 @@ inputLayout.Style = style;
 
 ## Disabled state
 
-The text input layout is disabled by setting the [IsEnabled](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_IsEnabled) property to `false.` The color of the container and other UI elements will also be changed to the disabled state, but its color cannot be customized.
+The Text Input Layout is disabled by setting the [IsEnabled](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_IsEnabled) property to `false.` The color of the container and other UI elements will also be changed to the disabled state, but its color cannot be customized.
 
 {% tabs %} 
 

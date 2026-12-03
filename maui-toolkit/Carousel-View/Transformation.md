@@ -7,13 +7,13 @@ control : Carousel
 documentation : ug
 ---
 
-# Transformation in .NET MAUI carousel
+# Transformation in .NET MAUI Carousel
 
-The [Offset](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_Offset) between selected and unselected item can be customized in  [carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) control. And also the items can be scaled to the specified value.
+The [Offset](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_Offset) between selected and unselected item can be customized in  [Carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) control. And also the items can be scaled to the specified value.
 
 ## Tilt non selected items
 
-The [RotationAngle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_RotationAngle) property in the [carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) control is utilized to tilt all unselected items at a specified angle in the [Default](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.ViewMode.html#Syncfusion_Maui_Toolkit_Carousel_ViewMode_Default) mode.
+The [RotationAngle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_RotationAngle) property in the [Carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) control is utilized to tilt all unselected items at a specified angle in the [Default](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.ViewMode.html#Syncfusion_Maui_Toolkit_Carousel_ViewMode_Default) mode.
 
 N> If the angle value is positive, then the rotation is in the clockwise direction. If the angle value is negative, the rotation is in the counterclockwise direction. 
 
@@ -50,7 +50,7 @@ carousel.ItemTemplate = itemTemplate;
 
 ## Set gap between selected item
 
-Distance between the selected item and other items can be customized by using [SelectedItemOffset](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_SelectedItemOffset) property of the  [carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) control in the Default mode.
+Distance between the selected item and other items can be customized by using [SelectedItemOffset](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_SelectedItemOffset) property of the  [Carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) control in the Default mode.
 
 {% tabs %}
 
@@ -86,7 +86,7 @@ carousel.ItemTemplate = itemTemplate;
 
 ## Set gap between unselected items
 
-The [Offset](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_Offset) property is used to define the accurate distance between unselected items in the [carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) panel in the Default mode.
+The [Offset](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_Offset) property is used to define the accurate distance between unselected items in the [Carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) panel in the Default mode.
 
 N> The default offset value is 40 for desktop platforms and 18 for mobile platforms.
 
@@ -122,9 +122,9 @@ carousel.ItemTemplate = itemTemplate;
 
 ![Offset in .NET MAUI Carousel.](images/net-maui-carousel-view-offset.png)
 
-## Set scaling for carousel items
+## Set scaling for Carousel items
 
-The [ScaleOffset](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_ScaleOffset) property in the  [carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) control is used to scale all the items to the specified scale value in the Default mode.
+The [ScaleOffset](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_ScaleOffset) property in the  [Carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) control is used to scale all the items to the specified scale value in the Default mode.
 
 {% tabs %}
 

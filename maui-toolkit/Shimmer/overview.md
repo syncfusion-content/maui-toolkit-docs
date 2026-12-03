@@ -7,7 +7,7 @@ control: SfShimmer
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI shimmer control
+# About Syncfusion® .NET MAUI Shimmer control
 
 Syncfusion<sup>&reg;</sup> .NET MAUI Shimmer ([Shimmer](https://www.syncfusion.com/maui-controls/maui-shimmer)) control can increase an application's responsiveness by displaying a Shimmer effect while the content is loading or processing in the background.
 
@@ -15,7 +15,7 @@ Syncfusion<sup>&reg;</sup> .NET MAUI Shimmer ([Shimmer](https://www.syncfusion.c
 
 ## Business use cases
 
-- Mobile applications that require loading placeholders for lists, cards, or content-heavy screens.  
+- Mobile applications that require loading placeholders for lists, Cards, or content-heavy screens.  
 - Data-driven applications that display temporary UI while data is fetched from services or APIs.  
 - Dashboard applications that provide visual feedback during data refresh or processing operations.  
 - Content-driven apps that require smooth transition between loading and loaded states.  

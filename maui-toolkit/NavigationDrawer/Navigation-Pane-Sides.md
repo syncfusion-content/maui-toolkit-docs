@@ -7,7 +7,7 @@ control: SfNavigationDrawer
 documentation: UG
 ---
 
-# Drawer position in .NET MAUI navigation drawer
+# Drawer position in .NET MAUI Navigation Drawer
 
 The supplemental pane can be pulled in and out from all four sides. The [Position](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NavigationDrawer.DrawerSettings.html#Syncfusion_Maui_Toolkit_NavigationDrawer_DrawerSettings_Position) property is used to change the side of the pane, and the options are:
 

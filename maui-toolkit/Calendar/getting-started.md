@@ -7,9 +7,9 @@ control: SfCalendar
 documentation: ug
 ---
 
-# Getting started with .NET MAUI calendar
+# Getting started with .NET MAUI Calendar
 
-This section explains how to add the [.NET MAUI Calendar](https://www.syncfusion.com/maui-controls/maui-calendar) control. This section covers only the basic features needed to get started with Syncfusion Calendar. Follow the steps below to add .NET MAUI calendar control to your project.
+This section explains how to add the [.NET MAUI Calendar](https://www.syncfusion.com/maui-controls/maui-calendar) control. This section covers only the basic features needed to get started with Syncfusion Calendar. Follow the steps below to add .NET MAUI Calendar control to your project.
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}
@@ -102,7 +102,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Import calendar namespace
+## Step 4: Import Calendar namespace
 
 Add the following namespace in your XAML or C#.
 {% tabs %}
@@ -118,7 +118,7 @@ using Syncfusion.Maui.Toolkit.Calendar;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Add the calendar component
+## Step 5: Add the Calendar component
 
 The [.NET MAUI Calendar](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html) control provides four different types of views to display dates, and it can be assigned to the control using the [View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_View) property. By default, the control is assigned to the [Month](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarView_Month) view. Initially, all Calendar views will show the current date.
 
@@ -139,6 +139,6 @@ this.calendar.View = CalendarView.Month;
 
 The following screenshot illustrates the result of the above code.
 
-![Change different calendar views in .NET MAUI Calendar.](images/getting-started/net-maui-calendar-month-view.png)
+![Change different Calendar views in .NET MAUI Calendar.](images/getting-started/net-maui-calendar-month-view.png)
 
 You can download the Calendar Getting Started sample from [here](https://github.com/syncfusion/maui-demos/tree/master/MAUI/Calendar).

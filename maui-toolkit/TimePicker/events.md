@@ -7,15 +7,15 @@ control: SfTimePicker
 documentation: ug
 ---
 
-# Events in .NET MAUI time picker
+# Events in .NET MAUI Time Picker
 
 ## Selection changed event
 
-The [SelectionChanged](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_SelectionChanged) event is used to notify when the time selection is changed onto the view in the [time picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html).
+The [SelectionChanged](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_SelectionChanged) event is used to notify when the time selection is changed onto the view in the [Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html).
 
 * `Sender`: This contains the `SfTimePicker` object.
 
-* `EventArgs`: In the time picker, the [TimePickerSelectionChangedEventArgs](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerSelectionChangedEventArgs.html) is used for this event which holds the data of NewValue and OldValue.
+* `EventArgs`: In the Time Picker, the [TimePickerSelectionChangedEventArgs](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerSelectionChangedEventArgs.html) is used for this event which holds the data of NewValue and OldValue.
 
     * [NewValue](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerSelectionChangedEventArgs.html#Syncfusion_Maui_Toolkit_Picker_TimePickerSelectionChangedEventArgs_NewValue) : Returns the new selected time.
     * [OldValue](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerSelectionChangedEventArgs.html#Syncfusion_Maui_Toolkit_Picker_TimePickerSelectionChangedEventArgs_OldValue) : Returns the old selected time.
@@ -45,11 +45,11 @@ private void OnTimePickerSelectionChanged(object sender, TimePickerSelectionChan
 
 {% endtabs %}
 
-N> In `SfTimePicker`, the [SelectedTime](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_SelectedTime) is confirmed only when the OK button in the footer view is tapped. This behavior applies when the [Mode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_Mode) is set to `Dialog` or `RelativeDialog`, the [Height](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_Height) of the PickerFooterView is greater than zero, and [ShowOkButton](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Picker_PickerFooterView_ShowOkButton) is enabled.
+N> In `SfTimePicker`, the [SelectedTime](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_SelectedTime) is confirmed only when the OK Button in the footer view is tapped. This behavior applies when the [Mode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_Mode) is set to `Dialog` or `RelativeDialog`, the [Height](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_Height) of the PickerFooterView is greater than zero, and [ShowOkButton](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Picker_PickerFooterView_ShowOkButton) is enabled.
 
 ## Events in dialog mode
 
-In `SfTimePicker`, three events are used while the time picker is in Dialog mode.
+In `SfTimePicker`, three events are used while the Time Picker is in Dialog mode.
 
  * [`Opened`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_Opened)
  * [`Closing`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_Closing)
@@ -57,11 +57,11 @@ In `SfTimePicker`, three events are used while the time picker is in Dialog mode
 
 ### Opened event
 
-The [Opened](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_Opened) event occurs when the picker popup is opened in the [time picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html).
+The [Opened](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_Opened) event occurs when the Picker Popup is opened in the [Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html).
 
 * `Sender`: This contains the `SfTimePicker` object.
 
-* `EventArgs`: In the time picker, `EventArgs` is used for this event.
+* `EventArgs`: In the Time Picker, `EventArgs` is used for this event.
 
 {% tabs %}
 
@@ -89,11 +89,11 @@ private void OnTimePickerPopUpOpened(object sender, EventArgs e)
 
 ### Closing event
 
-The [Closing](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_Closing) event occurs when the picker popup is closing in the [time picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html).
+The [Closing](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_Closing) event occurs when the Picker Popup is closing in the [Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html).
 
 * `Sender`: This contains the `SfTimePicker` object.
 
-* `EventArgs`: In the time picker, `CancelEventArgs` is used to describe a cancel event which holds the bool value.
+* `EventArgs`: In the Time Picker, `CancelEventArgs` is used to describe a cancel event which holds the bool value.
 
     * `Cancel` : Indicating whether you should cancel the operation or not.
 
@@ -123,11 +123,11 @@ private void OnTimePickerPopUpClosing(object sender, CancelEventArgs e)
 
 ### Closed event
 
-The [Closed](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_Closed) event occurs when the picker popup is closed in the [time picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html).
+The [Closed](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_Closed) event occurs when the Picker Popup is closed in the [Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html).
 
 * `Sender`: This contains the `SfTimePicker` object.
 
-* `EventArgs`: In the time picker, `EventArgs` is used for this event.
+* `EventArgs`: In the Time Picker, `EventArgs` is used for this event.
 
 {% tabs %}
 
@@ -162,11 +162,11 @@ In the `SfTimePicker` footer view provides two events. These events are not appl
 
 ### OkButtonClicked event
 
- The [OkButtonClicked](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_OkButtonClicked) event occurs when the ok button is clicked in the [time picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html) footer view. This event is not applicable when the footer view is not visible and the ok button is not visible.
+ The [OkButtonClicked](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_OkButtonClicked) event occurs when the ok Button is clicked in the [Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html) footer view. This event is not applicable when the footer view is not visible and the ok Button is not visible.
 
 * `Sender`: This contains the `SfTimePicker` object.
 
-* `EventArgs`: In the time picker, `EventArgs` is used for this event.
+* `EventArgs`: In the Time Picker, `EventArgs` is used for this event.
 
 {% tabs %}
 
@@ -193,11 +193,11 @@ private void OnTimePickerOkButtonClicked(object sender, EventArgs e)
 
 ### CancelButtonClicked event
 
- The [CancelButtonClicked](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_CancelButtonClicked) event occurs when the cancel button is clicked in the [time picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html) footer view. This event is not applicable when the footer view is not visible.
+ The [CancelButtonClicked](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_CancelButtonClicked) event occurs when the cancel Button is clicked in the [Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html) footer view. This event is not applicable when the footer view is not visible.
 
 * `Sender`: This contains the `SfTimePicker` object.
 
-* `EventArgs`: In the time picker, `EventArgs` is used for this event.
+* `EventArgs`: In the Time Picker, `EventArgs` is used for this event.
 
 {% tabs %}
 
@@ -226,7 +226,7 @@ private void OnTimePickerCancelButtonClicked(object sender, EventArgs e)
 
 ### SelectionChangedCommand
 
-The time picker includes a built-in event called `SelectionChanged` that is triggered whenever the selection index in the time picker changes. This event can be invoked through the [SelectionChangedCommand](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_SelectionChangedCommand), which passes the `TimePickerSelectionChangedEventArgs` as a parameter.
+The Time Picker includes a built-in event called `SelectionChanged` that is triggered whenever the selection index in the Time Picker changes. This event can be invoked through the [SelectionChangedCommand](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_SelectionChangedCommand), which passes the `TimePickerSelectionChangedEventArgs` as a parameter.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
@@ -259,7 +259,7 @@ public class ViewModel
 
 ### AcceptCommand
 
-The time picker includes a built-in event called `OkButtonClicked`, which is triggered when the confirm button is tapped on the time picker. This event can be invoked through the [AcceptCommand](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_AcceptCommand).
+The Time Picker includes a built-in event called `OkButtonClicked`, which is triggered when the confirm Button is tapped on the Time Picker. This event can be invoked through the [AcceptCommand](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_AcceptCommand).
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
@@ -292,7 +292,7 @@ public class ViewModel
 
 ### DeclineCommand
 
-The time picker includes a built-in event called `CancelButtonClicked`, which is triggered when the cancel button is tapped on the time picker. This event can be invoked through the [DeclineCommand](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_DeclineCommand).
+The Time Picker includes a built-in event called `CancelButtonClicked`, which is triggered when the cancel Button is tapped on the Time Picker. This event can be invoked through the [DeclineCommand](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_DeclineCommand).
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}

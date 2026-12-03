@@ -7,11 +7,11 @@ control: SfCircularProgressBar
 documentation: ug
 ---
 
-# Custom content in .NET MAUI circular progress bar
+# Custom content in .NET MAUI Circular Progress Bar
 
-In the circular progress bar, add any view to the center using the [`Content`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_Toolkit_ProgressBar_SfCircularProgressBar_Content) property. 
+In the Circular Progress Bar, add any view to the center using the [`Content`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_Toolkit_ProgressBar_SfCircularProgressBar_Content) property. 
 
-For example, include add, start, or pause button to control the progress. Also add an image that indicates the actual task in progress or add custom text that conveys how far the task is completed. 
+For example, include add, start, or pause Button to control the progress. Also add an image that indicates the actual task in progress or add custom text that conveys how far the task is completed. 
 
 The following code sample demonstrates how to add custom text content.
 

@@ -8,7 +8,7 @@ documentation: ug
 
 ---
 
-# Events in .NET MAUI button
+# Events in .NET MAUI Button
 
 ## Clicked event
 

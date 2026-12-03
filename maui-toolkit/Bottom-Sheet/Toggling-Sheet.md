@@ -7,7 +7,7 @@ control: SfBottomSheet
 documentation: UG
 ---
 
-# Toggle methods in .NET MAUI bottom sheet
+# Toggle methods in .NET MAUI Bottom Sheet
 
 The Bottom Sheet can be toggled using
 

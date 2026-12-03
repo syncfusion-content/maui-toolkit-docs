@@ -7,7 +7,7 @@ control: SfInteractiveViewer
 documentation: ug
 ---
 
-# Zoom and pan in .NET MAUI interactive viewer
+# Zoom and pan in .NET MAUI Interactive Viewer
 
 The [`.NET MAUI Interactive Viewer`](https://www.syncfusion.com/maui-controls/maui-interactive-viewer) provides intuitive zoom and pan support, allowing users to explore content in greater detail and navigate seamlessly across large or complex views.
 

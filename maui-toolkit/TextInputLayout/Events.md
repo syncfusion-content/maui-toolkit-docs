@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui text input layout, syncfusion text input layout, text input layout maui.
 ---
 
-# Events in .NET MAUI text input layout 
+# Events in .NET MAUI Text Input Layout 
 
 ## PasswordVisibilityToggled event
 

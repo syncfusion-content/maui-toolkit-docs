@@ -7,13 +7,13 @@ control: SfAccordion
 documentation: ug
 ---
 
-# Appearance in MAUI accordion
+# Appearance in MAUI Accordion
 
 The .NET MAUI Accordion comes with built-in support for customizing the appearance of the header.
 
 ## Header icon position 
  
-The `SfAccordion` allows you to customize the position of the header icon in each accordion item using the `HeaderIconPosition` property. By default, the header icon position is set to `End`.
+The `SfAccordion` allows you to customize the position of the header icon in each Accordion item using the `HeaderIconPosition` property. By default, the header icon position is set to `End`.
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}
@@ -222,7 +222,7 @@ public partial class MainPage : ContentPage
 
 ## Header background color customization
 
-The `SfAccordion` allows you to customize the background color of the expander header by using the `HeaderBackground` property of the `AccordionItem`.
+The `SfAccordion` allows you to customize the background color of the Expander header by using the `HeaderBackground` property of the `AccordionItem`.
 
 {% tabs %}
 {% highlight xaml hl_lines="3" %}
@@ -425,7 +425,7 @@ public partial class MainPage : ContentPage
 
 ## Icon color customization
 
-The `SfAccordion` allows you to customize the color of the expander icon by using the `HeaderIconColor` property.
+The `SfAccordion` allows you to customize the color of the Expander icon by using the `HeaderIconColor` property.
 
 {% tabs %}
 {% highlight xaml hl_lines="3" %}

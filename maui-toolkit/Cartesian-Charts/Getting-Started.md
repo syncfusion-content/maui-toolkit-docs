@@ -8,9 +8,9 @@ documentation: ug
 keywords: .net maui cartesian chart, .net maui charting, cartesian chart maui, syncfusion cartesian chart maui, maui chart control, .net maui data visualization, cartesian chart example maui.
 ---
 
-# Getting started with .NET MAUI Cartesian chart
+# Getting started with .NET MAUI Cartesian Chart
 
-This section explains how to populate the Cartesian chart with data, a title, data labels, a legend, and tooltips, as well as the essential aspects for getting started with the chart.
+This section explains how to populate the Cartesian Chart with data, a title, data labels, a legend, and tooltips, as well as the essential aspects for getting started with the chart.
 
 To get started quickly with the [.NET MAUI Cartesian Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfCartesianChart.html), you can check the following video.
 
@@ -179,7 +179,7 @@ public class PersonViewModel
 
 {% endtabs %} 
 
-## Step 5: Import the Cartesian chart namespace
+## Step 5: Import the Cartesian Chart namespace
 
 Add the following namespace in your XAML or C#.
 
@@ -196,7 +196,7 @@ using Syncfusion.Maui.Toolkit.Charts;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 6: Add the Cartesian chart component
+## Step 6: Add the Cartesian Chart component
 
 Create an instance for the Cartesian Chart control. Set the `PersonViewModel` instance as the `BindingContext` of your page to bind `PersonViewModel` properties to the chart. 
  
@@ -206,7 +206,7 @@ N> Add namespace of `PersonViewModel` class to your XAML Page, if you prefer to 
 
 As we are going to visualize the comparison of heights in the data model, add [ColumnSeries](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ColumnSeries.html) to [Series](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfCartesianChart.html#Syncfusion_Maui_Toolkit_Charts_SfCartesianChart_Series) property of chart, and then bind the `Data` property of the above `PersonViewModel` to the `ColumnSeries.ItemsSource` as follows.
 
-N> The Cartesian chart has [Series](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfCartesianChart.html#Syncfusion_Maui_Toolkit_Charts_SfCartesianChart_Series) as its default content.
+N> The Cartesian Chart has [Series](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfCartesianChart.html#Syncfusion_Maui_Toolkit_Charts_SfCartesianChart_Series) as its default content.
 
 N> You need to set [XBindingPath](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartSeries.html#Syncfusion_Maui_Toolkit_Charts_ChartSeries_XBindingPath) and [YBindingPath](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.XYDataSeries.html#Syncfusion_Maui_Toolkit_Charts_XYDataSeries_YBindingPath)
  properties so that chart will fetch values from the respective properties in the data model to plot the series. 

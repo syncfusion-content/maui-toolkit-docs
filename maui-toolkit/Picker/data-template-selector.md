@@ -7,7 +7,7 @@ control: SfPicker
 documentation: ug
 ---
 
-# DataTemplateSelector in .NET MAUI picker control
+# DataTemplateSelector in .NET MAUI Picker control
 
 The DataTemplateSelector feature of `SfPicker` allows you to select a DataTemplate based on the data object.
 

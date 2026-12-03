@@ -7,13 +7,13 @@ control: SfCircularProgressBar
 documentation: ug
 ---
 
-# Appearance in .NET MAUI circular progress bar
+# Appearance in .NET MAUI Circular Progress Bar
 
 ## Angle
 
-The appearance of the circular progress bar can be customized to semi-circle, arc, and more. The start and end angles can be customized using the [`StartAngle`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_Toolkit_ProgressBar_SfCircularProgressBar_StartAngle) and [`EndAngle`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_Toolkit_ProgressBar_SfCircularProgressBar_EndAngle) properties respectively.
+The appearance of the Circular Progress Bar can be customized to semi-circle, arc, and more. The start and end angles can be customized using the [`StartAngle`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_Toolkit_ProgressBar_SfCircularProgressBar_StartAngle) and [`EndAngle`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_Toolkit_ProgressBar_SfCircularProgressBar_EndAngle) properties respectively.
 
-The following code sample demonstrates how to change the appearance of the circular progress bar to semi-circle.
+The following code sample demonstrates how to change the appearance of the Circular Progress Bar to semi-circle.
 
 {% tabs %} 
 
@@ -50,7 +50,7 @@ The following properties in the [`GradientStops`](https://help.syncfusion.com/cr
 * [`Color:`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.ProgressGradientStop.html#Syncfusion_Maui_Toolkit_ProgressBar_ProgressGradientStop_Color) Represents the color to the specified range.
 * [`Value:`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.ProgressGradientStop.html#Syncfusion_Maui_Toolkit_ProgressBar_ProgressGradientStop_Value) Represents the start or end value for the specified color.
 
-The following code sample demonstrates how to map the solid color range in the circular progress bar.
+The following code sample demonstrates how to map the solid color range in the Circular Progress Bar.
 
 {% tabs %} 
 
@@ -91,7 +91,7 @@ this.Content = circularProgressBar;
 
 ![.NET MAUI Circular Progress Bar with range colors](images/appearance/range-colors.png)
 
-The following code sample demonstrates how to apply gradient transition effect to the range colors in the circular progress bar.
+The following code sample demonstrates how to apply gradient transition effect to the range colors in the Circular Progress Bar.
 
 {% tabs %} 
 
@@ -126,7 +126,7 @@ this.Content = circularProgressBar;
 
 ## Thickness
 
-The following properties are used to customize the appearance of the circular progress bar:
+The following properties are used to customize the appearance of the Circular Progress Bar:
 
 * [`ProgressRadiusFactor:`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_Toolkit_ProgressBar_SfCircularProgressBar_ProgressRadiusFactor) Defines the outer radius of the progress indicator.
 * [`ProgressThickness:`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_Toolkit_ProgressBar_SfCircularProgressBar_ProgressThickness) Defines the thickness of the progress indicator.
@@ -136,7 +136,7 @@ The following properties are used to customize the appearance of the circular pr
 
 The [`ProgressThickness`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_Toolkit_ProgressBar_SfCircularProgressBar_ProgressThickness) or [`TrackThickness`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_Toolkit_ProgressBar_SfCircularProgressBar_TrackThickness) of the progress bar can be specified either in pixel or factor. If the [`ThicknessUnit`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_Toolkit_ProgressBar_SfCircularProgressBar_ThicknessUnit) is specified as [`Pixel`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.SizeUnit.html#Syncfusion_Maui_Toolkit_ProgressBar_SizeUnit_Pixel), the range will be rendered based on the provided pixel value. If the [`ThicknessUnit`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_Toolkit_ProgressBar_SfCircularProgressBar_ThicknessUnit) is set as [`Factor`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.SizeUnit.html#Syncfusion_Maui_Toolkit_ProgressBar_SizeUnit_Factor), the provided factor value will be multiplied by the outer radius. For example, if the thickness width is set as 0.1, then 10% of outer radius is considered as thickness.
 
-The following code sample demonstrates how to customize the appearance of the circular progress bar.
+The following code sample demonstrates how to customize the appearance of the Circular Progress Bar.
 
 {% tabs %} 
 
@@ -170,7 +170,7 @@ this.Content = circularProgressBar;
 
 ## Corner style customization
 
-The [`ProgressCornerStyle`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_Toolkit_ProgressBar_SfCircularProgressBar_ProgressCornerStyle) and [`TrackCornerStyle`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_Toolkit_ProgressBar_SfCircularProgressBar_TrackCornerStyle) property of the circular progress bar specifies the corner type for the progress and track. The corners can be customized using the [`BothFlat`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.CornerStyle.html#Syncfusion_Maui_Toolkit_ProgressBar_CornerStyle_BothFlat), [`BothCurve`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.CornerStyle.html#Syncfusion_Maui_Toolkit_ProgressBar_CornerStyle_BothCurve), [`StartCurve`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.CornerStyle.html#Syncfusion_Maui_Toolkit_ProgressBar_CornerStyle_StartCurve), and [`EndCurve`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.CornerStyle.html#Syncfusion_Maui_Toolkit_ProgressBar_CornerStyle_EndCurve) options. The default value of this property is [`BothFlat`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.CornerStyle.html#Syncfusion_Maui_Toolkit_ProgressBar_CornerStyle_BothFlat).
+The [`ProgressCornerStyle`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_Toolkit_ProgressBar_SfCircularProgressBar_ProgressCornerStyle) and [`TrackCornerStyle`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.SfCircularProgressBar.html#Syncfusion_Maui_Toolkit_ProgressBar_SfCircularProgressBar_TrackCornerStyle) property of the Circular Progress Bar specifies the corner type for the progress and track. The corners can be customized using the [`BothFlat`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.CornerStyle.html#Syncfusion_Maui_Toolkit_ProgressBar_CornerStyle_BothFlat), [`BothCurve`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.CornerStyle.html#Syncfusion_Maui_Toolkit_ProgressBar_CornerStyle_BothCurve), [`StartCurve`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.CornerStyle.html#Syncfusion_Maui_Toolkit_ProgressBar_CornerStyle_StartCurve), and [`EndCurve`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.CornerStyle.html#Syncfusion_Maui_Toolkit_ProgressBar_CornerStyle_EndCurve) options. The default value of this property is [`BothFlat`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.CornerStyle.html#Syncfusion_Maui_Toolkit_ProgressBar_CornerStyle_BothFlat).
 
 The following code sample demonstrates the corner style customization in progress and track indicator.
 
@@ -204,7 +204,7 @@ this.Content = circularProgressBar;
 
 ## Color customization
 
-The following properties are used to customize the color in the circular progress bar.
+The following properties are used to customize the color in the Circular Progress Bar.
 
 * [`ProgressFill:`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.ProgressBarBase.html#Syncfusion_Maui_Toolkit_ProgressBar_ProgressBarBase_ProgressFill) Represents the color of the progress indicator.
 * [`TrackFill:`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.ProgressBarBase.html#Syncfusion_Maui_Toolkit_ProgressBar_ProgressBarBase_TrackFill) Represents the color of the track indicator.

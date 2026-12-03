@@ -7,9 +7,9 @@ control: SfCircularChart
 documentation: ug
 ---
 
-# Getting started with .NET MAUI circular chart
+# Getting started with .NET MAUI Circular Chart
 
-This section explains how to populate the circular chart with data, a title, data labels, a legend, and tooltips, as well as the essential aspects for getting started with the circular chart.
+This section explains how to populate the Circular Chart with data, a title, data labels, a legend, and tooltips, as well as the essential aspects for getting started with the Circular Chart.
 
 To get started quickly with our [.NET MAUI Circular Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfCircularChart.html), you can check the below video.
 
@@ -180,7 +180,7 @@ public class SalesViewModel
 {% endhighlight %} 
 {% endtabs %} 
 
-## Step 5: Import the circular chart namespace
+## Step 5: Import the Circular Chart namespace
 
 Add the following namespace in your XAML or C#.
 
@@ -197,7 +197,7 @@ using Syncfusion.Maui.Toolkit.Charts;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 6: Add the circular chart component
+## Step 6: Add the Circular Chart component
 
 Create an instance of the Circular Chart control. Then create a `SalesViewModel` instance and set it as the chart's `BindingContext`. This enables property binding from the `SalesViewModel` class.
 
@@ -252,7 +252,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-N> The circular chart has [Series](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfCircularChart.html#Syncfusion_Maui_Toolkit_Charts_SfCircularChart_Series) as its default content.
+N> The Circular Chart has [Series](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfCircularChart.html#Syncfusion_Maui_Toolkit_Charts_SfCircularChart_Series) as its default content.
 
 N> To plot the series, the [XBindingPath](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartSeries.html#Syncfusion_Maui_Toolkit_Charts_ChartSeries_XBindingPath) and [YBindingPath](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.CircularSeries.html#Syncfusion_Maui_Toolkit_Charts_CircularSeries_YBindingPath) properties must be configured so that the chart can read values from the respective properties in the data model.
 

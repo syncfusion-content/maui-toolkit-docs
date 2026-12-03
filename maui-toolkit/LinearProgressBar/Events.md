@@ -7,7 +7,7 @@ control: SfLinearProgressBar
 documentation: ug
 ---
 
-# Events in .NET MAUI linear progress bar
+# Events in .NET MAUI Linear Progress Bar
 
 ## ProgressChanged
 

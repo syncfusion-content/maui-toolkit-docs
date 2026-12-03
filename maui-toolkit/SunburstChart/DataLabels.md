@@ -7,9 +7,9 @@ control: SfSunburstChart
 documentation: ug
 ---
 
-# Data labels in .NET MAUI sunburst chart
+# Data labels in .NET MAUI Sunburst Chart
 
-Data labels are used to display information about segments of the sunburst chart.
+Data labels are used to display information about segments of the Sunburst Chart.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Sunburst Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/sunburstchart/getting-started)** guide.
 

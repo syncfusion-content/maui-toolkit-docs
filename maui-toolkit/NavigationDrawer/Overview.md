@@ -7,7 +7,7 @@ control: SfNavigationDrawer
 documentation: UG
 ---
 
-# About Syncfusion® .NET MAUI navigation drawer control
+# About Syncfusion® .NET MAUI Navigation Drawer control
 
 The Syncfusion® [.NET MAUI Navigation Drawer](https://www.syncfusion.com/maui-controls/maui-navigationdrawer) is a simpler component for creating a navigation pane in your application. It consists of a content area and a sliding pane that extends from the edge of the page. The pane can be opened either by swiping from the screen edges or programmatically.
 
@@ -24,7 +24,7 @@ The Syncfusion® [.NET MAUI Navigation Drawer](https://www.syncfusion.com/maui-c
 
 - **Flexible pane positioning** allows displaying the navigation pane from left, right, top, or bottom edges.  
 - **Animated transition** allows opening and closing the pane using effects such as SlideOnTop, Push, and Reveal.  
-- **Gesture and programmatic control** allows opening and closing the navigation drawer through swipe interactions or API calls.  
+- **Gesture and programmatic control** allows opening and closing the Navigation Drawer through swipe interactions or API calls.  
 - **Content and navigation separation** allows maintaining a clear layout between the main content area and the navigation pane.  
 
 ## Globalization

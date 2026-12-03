@@ -7,7 +7,7 @@ control: Chips
 documentation: ug
 ---
 
-# Getting started with .NET MAUI chips
+# Getting started with .NET MAUI Chips
 
 This section provides instructions for setting up and configuring Chips control [Chips](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.html) in your .NET MAUI application. Follow the steps below to integrate a basic Chips component into your project.
 
@@ -161,7 +161,7 @@ public class ViewModel : INotifyPropertyChanged
 {% endhighlight %}
 {% endtabs %}
 
-## Step 6: Import chips namespace
+## Step 6: Import Chips namespace
 
 Add the following namespace in your XAML or C#.
 {% tabs %}
@@ -177,7 +177,7 @@ using Syncfusion.Maui.Toolkit.Chips;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 7: Add the chips component
+## Step 7: Add the Chips component
 
 Create an instance of ViewModel class,and then set it as the `BindingContext`. Bind the `ItemsSource` property with a collection, and then set the `DisplayMemberPath` property:
 

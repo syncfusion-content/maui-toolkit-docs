@@ -8,11 +8,11 @@ documentation: ug
 keywords: .net maui chart localization, sfCartesianchart localization in .net maui, .net maui chart localization support, .net maui chart language settings, maui chart language support.
 ---
 
-# Localization in .NET MAUI Cartesian chart
+# Localization in .NET MAUI Cartesian Chart
 
 Localization is the process of translating the application resources into different languages for the specific cultures. The .NET MAUI Cartesian Chart can be localized by adding `resource` file. 
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Cartesian chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Cartesian Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started)** guide.
 
 ## Setting CurrentUICulture to the application
 

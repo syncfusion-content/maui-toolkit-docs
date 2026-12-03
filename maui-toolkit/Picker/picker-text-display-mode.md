@@ -7,13 +7,13 @@ control: SfPicker
 documentation: ug
 ---
 
-# Text display mode in .NET MAUI picker control
+# Text display mode in .NET MAUI Picker control
 
-The picker text display mode is specified in the picker property enumeration, which is used to display the picker items based on the modes. It offers four modes: [Default](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTextDisplayMode.html#Syncfusion_Maui_Toolkit_Picker_PickerTextDisplayMode_Default), [Fade](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTextDisplayMode.html#Syncfusion_Maui_Toolkit_Picker_PickerTextDisplayMode_Fade), [Shrink](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTextDisplayMode.html#Syncfusion_Maui_Toolkit_Picker_PickerTextDisplayMode_Shrink) and [FadeAndShrink](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTextDisplayMode.html#Syncfusion_Maui_Toolkit_Picker_PickerTextDisplayMode_FadeAndShrink). The default picker text display mode is [Default](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTextDisplayMode.html#Syncfusion_Maui_Toolkit_Picker_PickerTextDisplayMode_Default) in the [picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html).
+The Picker text display mode is specified in the Picker property enumeration, which is used to display the Picker items based on the modes. It offers four modes: [Default](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTextDisplayMode.html#Syncfusion_Maui_Toolkit_Picker_PickerTextDisplayMode_Default), [Fade](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTextDisplayMode.html#Syncfusion_Maui_Toolkit_Picker_PickerTextDisplayMode_Fade), [Shrink](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTextDisplayMode.html#Syncfusion_Maui_Toolkit_Picker_PickerTextDisplayMode_Shrink) and [FadeAndShrink](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTextDisplayMode.html#Syncfusion_Maui_Toolkit_Picker_PickerTextDisplayMode_FadeAndShrink). The default Picker text display mode is [Default](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTextDisplayMode.html#Syncfusion_Maui_Toolkit_Picker_PickerTextDisplayMode_Default) in the [Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html).
 
 ## Fade mode
 
-The fade mode in the picker gradually decreases the visibility of unselected items relative to the selected item. This effect is achieved by setting the [TextDisplayMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_TextDisplayMode) property to [Fade](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTextDisplayMode.html#Syncfusion_Maui_Toolkit_Picker_PickerTextDisplayMode_Fade) in [picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html).
+The fade mode in the Picker gradually decreases the visibility of unselected items relative to the selected item. This effect is achieved by setting the [TextDisplayMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_TextDisplayMode) property to [Fade](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTextDisplayMode.html#Syncfusion_Maui_Toolkit_Picker_PickerTextDisplayMode_Fade) in [Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html).
 
 {% tabs %}
 
@@ -41,7 +41,7 @@ this.Content = picker;
 
 ## Shrink mode
 
-The shrink mode is used to display the font size of picker items decreased from the selected item by setting the [TextDisplayMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_TextDisplayMode) property to [Shrink](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTextDisplayMode.html#Syncfusion_Maui_Toolkit_Picker_PickerTextDisplayMode_Shrink) in [picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html).
+The shrink mode is used to display the font size of Picker items decreased from the selected item by setting the [TextDisplayMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_TextDisplayMode) property to [Shrink](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTextDisplayMode.html#Syncfusion_Maui_Toolkit_Picker_PickerTextDisplayMode_Shrink) in [Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html).
 
 {% tabs %}
 
@@ -69,7 +69,7 @@ this.Content = picker;
 
 ## FadeAndShrink mode
 
-The fade and shrink mode are used to decrease the opacity and font size of picker items from the selected item by setting the [TextDisplayMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_TextDisplayMode) property to [FadeAndShrink](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTextDisplayMode.html#Syncfusion_Maui_Toolkit_Picker_PickerTextDisplayMode_FadeAndShrink) in [picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html).
+The fade and shrink mode are used to decrease the opacity and font size of Picker items from the selected item by setting the [TextDisplayMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_TextDisplayMode) property to [FadeAndShrink](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTextDisplayMode.html#Syncfusion_Maui_Toolkit_Picker_PickerTextDisplayMode_FadeAndShrink) in [Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html).
 
 {% tabs %}
 

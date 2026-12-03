@@ -11,7 +11,7 @@ documentation: ug
 
 Enhance .NET MAUI Cartesian Charts' accessibility with user-friendly design, ensuring inclusive features for seamless navigation and usability for all users.
 
-## Cartesian chart elements and announcements
+## Cartesian Chart elements and announcements
 
 <table>
 <tr>

@@ -8,9 +8,9 @@ documentation: ug
 keywords: .net maui text input layout, syncfusion text input layout, text input layout maui.
 ---
 
-# Supported input views in .NET MAUI text input layout
+# Supported input views in .NET MAUI Text Input Layout
 
-Input views can be added to the text input layout control by setting the [Content](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SfContentView.html#Syncfusion_Maui_Toolkit_SfContentView_Content) property.
+Input views can be added to the Text Input Layout control by setting the [Content](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SfContentView.html#Syncfusion_Maui_Toolkit_SfContentView_Content) property.
 
 ## Entry
 
@@ -113,7 +113,7 @@ inputLayout.Content = picker;
 
 ![Picker in .NET MAUI Text Input Layout.](images/SupportedInputViews/Picker.jpg)
 
-N> Windows platform will not support `.NET MAUI Picker` as input view of the text input layout.
+N> Windows platform will not support `.NET MAUI Picker` as input view of the Text Input Layout.
 
 ## TimePicker
 
@@ -144,7 +144,7 @@ inputLayout.Content = new TimePicker();
 
 ![TimePicker in .NET MAUI Text Input Layout.](images/SupportedInputViews/TimePicker.jpg)
 
-N> Windows platform will not support `.NET MAUI TimePicker` as input view of the text input layout.
+N> Windows platform will not support `.NET MAUI TimePicker` as input view of the Text Input Layout.
 
 ## DatePicker
 
@@ -175,5 +175,5 @@ inputLayout.Content = new DatePicker();
 
 ![DatePicker in .NET MAUI Text Input Layout.](images/SupportedInputViews/DatePicker.jpg)
 
-N> Windows platform will not support `.NET MAUI DatePicker` as input view of the text input layout.
+N> Windows platform will not support `.NET MAUI DatePicker` as input view of the Text Input Layout.
 

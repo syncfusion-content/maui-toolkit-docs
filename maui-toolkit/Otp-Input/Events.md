@@ -7,7 +7,7 @@ control: SfOtpInput
 documentation: UG
 ---
 
-# Events in .NET MAUI OTP input
+# Events in .NET MAUI OTP Input
 
 Events in the OTP Input control allow developers to effectively respond to user interactions and input changes.
 

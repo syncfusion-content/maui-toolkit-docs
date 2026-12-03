@@ -6,11 +6,11 @@ description: Learn here about overall key features in Toolkit for .NET MAUI SfAc
 control: SfAccrodion
 ---
 
-# Overview of .NET MAUI accordion
+# Overview of .NET MAUI Accordion
 
 The **[.NET MAUI Accordion](https://www.syncfusion.com/maui-controls/maui-accordion)** offers a vertically collapsible panel with stacked headers, allowing the expansion or collapse of one or multiple items simultaneously.
 
-![.NET MAUI accordion overview ](Images/overview_images/accordion_overview.png)
+![.NET MAUI Accordion overview ](Images/overview_images/accordion_overview.png)
 
 ## Business use cases
 

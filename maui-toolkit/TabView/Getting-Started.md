@@ -7,7 +7,7 @@ control: SfTabView
 documentation: UG
 ---
 
-# Getting started with .NET MAUI tab view
+# Getting started with .NET MAUI Tab View
 
 This section guides you through setting up and configuring a [Tab View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html) in your .NET MAUI application. Follow the steps below to add a basic Tab View to your project.
 
@@ -102,7 +102,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Import tab view namespace
+## Step 4: Import Tab View namespace
 
 Add the following namespace in your XAML or C#.
 {% tabs %}
@@ -118,7 +118,7 @@ using Syncfusion.Maui.Toolkit.TabView;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Add the tab view component
+## Step 5: Add the Tab View component
 
 Tab items can be added to the control using the [Items](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_Items) property of [Tab View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html).
 

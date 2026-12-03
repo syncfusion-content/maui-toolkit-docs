@@ -7,7 +7,7 @@ control: SfCalendar
 documentation: ug
 ---
 
-# Footer in .NET MAUI calendar control
+# Footer in .NET MAUI Calendar control
 You can customize all the properties of the Footer view using [FooterView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_FooterView). By using this property, you can customize the [Background](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarFooterView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarFooterView_Background), [Height](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarFooterView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarFooterView_Height), [DividerColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarFooterView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarFooterView_DividerColor), [TextStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarFooterView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarFooterView_TextStyle), [ShowActionButtons](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarFooterView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarFooterView_ShowActionButtons) and [ShowTodayButton](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarFooterView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarFooterView_ShowTodayButton) of the Calendar.
 
 ## Customize the header height
@@ -35,7 +35,7 @@ this.calendar.FooterView.Height = 70;
 
 ## Action buttons
 
-You can display action buttons at the footer of the calendar by using the [ShowActionButtons](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarFooterView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarFooterView_ShowActionButtons) property of the [calendar](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html). It allows you to confirm or cancel the selected date, dates, and range of dates in calendar views of the [calendar](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html).
+You can display action buttons at the footer of the Calendar by using the [ShowActionButtons](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarFooterView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarFooterView_ShowActionButtons) property of the [Calendar](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html). It allows you to confirm or cancel the selected date, dates, and range of dates in Calendar views of the [Calendar](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html).
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -55,11 +55,11 @@ this.calendar.FooterView.ShowActionButtons = true;
 {% endhighlight %}
 {% endtabs %}
 
-![Show Action button in .NET MAUI Calendar.](images/footer/calendar-action-button.png)
+![Show Action Button in .NET MAUI Calendar.](images/footer/calendar-action-button.png)
 
-## Today button
+## Today Button
 
-The today button can be displayed at the footer of the calendar using the [ShowTodayButton](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarFooterView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarFooterView_ShowTodayButton) property of the [calendar](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html), allowing you to quickly navigate from current view to the today view.
+The today Button can be displayed at the footer of the Calendar using the [ShowTodayButton](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarFooterView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarFooterView_ShowTodayButton) property of the [Calendar](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html), allowing you to quickly navigate from current view to the today view.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -79,7 +79,7 @@ this.calendar.FooterView.ShowTodayButton = true;
 {% endhighlight %}
 {% endtabs %}
 
-![Show Today button in .NET MAUI Calendar.](images/footer/calendar-today-button.png)
+![Show Today Button in .NET MAUI Calendar.](images/footer/calendar-today-button.png)
 
 ## Set the divider color
 

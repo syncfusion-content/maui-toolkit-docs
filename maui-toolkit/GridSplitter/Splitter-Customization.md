@@ -7,7 +7,7 @@ control: SfGridSplitter
 documentation: UG
 ---
 
-# Splitter customization in .NET MAUI grid splitter
+# Splitter customization in .NET MAUI Grid Splitter
 
 The [.NET MAUI Grid Splitter](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SfGridSplitter.html) control provides several customization options that allow you to modify the layout behavior and appearance of splitter separators. You can control pane arrangement, separator thickness, colors, resize icons, and right-to-left layout behavior.
 

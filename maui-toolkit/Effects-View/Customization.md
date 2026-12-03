@@ -7,7 +7,7 @@ control: SfEffectsView
 documentation: UG
 ---
 
-# Customization in .NET MAUI effects view
+# Customization in .NET MAUI Effects View
 
 The [Effects View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.EffectsView.SfEffects.html) control provides support to customize animation duration, color, and more. This section explains how to customize the Effects View control.
 

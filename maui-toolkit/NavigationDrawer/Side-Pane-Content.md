@@ -7,7 +7,7 @@ control: SfNavigationDrawer
 documentation: UG
 ---
 
-# Set sliding panel content in .NET MAUI navigation drawer
+# Set sliding panel content in .NET MAUI Navigation Drawer
 
 The drawer pane content is only viewable when the drawer is in the open state. Its content can be set as:
 

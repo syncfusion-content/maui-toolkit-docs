@@ -7,7 +7,7 @@ control: SfEffectsView
 documentation: UG
 ---
 
-# Features in .NET MAUI effects view
+# Features in .NET MAUI Effects View
 
 The [Effects View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.EffectsView.SfEffectsView.html) control provides the following additional features to enhance the effects:
 

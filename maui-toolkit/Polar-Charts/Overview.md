@@ -7,11 +7,11 @@ control: SfPolarChart
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI polar chart control
+# About Syncfusion® .NET MAUI Polar Chart control
 
 The Syncfusion® [.NET MAUI Polar Chart](https://www.syncfusion.com/maui-controls/maui-polar-charts) allows for the creation of visually stunning polar series for data visualization in high-quality applications. This chart type, commonly known as a radar or spider chart, effectively represents data in terms of values and angles.
 
-![.NET MAUI polar chart overview ](Overview_Images/polar_chart_overview.png)
+![.NET MAUI Polar Chart overview ](Overview_Images/polar_chart_overview.png)
 
 ## Business use cases
 
@@ -90,7 +90,7 @@ The following table summarizes the globalization support available in this contr
 ## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/polar-charts/getting-started) shows a step‑by‑step guide to begin using the Polar Chart control.  
-- [Chart Types](https://help.syncfusion.com/maui-toolkit/polar-charts/polararea) explores different polar chart types.  
+- [Chart Types](https://help.syncfusion.com/maui-toolkit/polar-charts/polararea) explores different Polar Chart types.  
 - [Customization](https://help.syncfusion.com/maui-toolkit/polar-charts/appearance) explains how to customize appearance and interaction settings.  
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.
 

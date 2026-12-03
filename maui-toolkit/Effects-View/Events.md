@@ -7,7 +7,7 @@ control: SfEffectsView
 documentation: UG
 ---
 
-# Events in .NET MAUI effects view
+# Events in .NET MAUI Effects View
 
 ## AnimationCompleted event
 

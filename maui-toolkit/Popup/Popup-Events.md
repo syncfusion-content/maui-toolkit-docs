@@ -7,9 +7,9 @@ control: SfPopup
 documentation: ug
 --- 
 
-# Popup events and commands in .NET MAUI popup
+# Popup events and commands in .NET MAUI Popup
 
-There are four built-in events in the popup control namely:
+There are four built-in events in the Popup control namely:
 
 * Opening
 * Opened
@@ -18,7 +18,7 @@ There are four built-in events in the popup control namely:
 
 ## Opening event
 
-The `Opening` event will be fired whenever opening the Popup in the application. It can cancel popup opening with `CancelEventArgs` that contains the following property:
+The `Opening` event will be fired whenever opening the Popup in the application. It can cancel Popup opening with `CancelEventArgs` that contains the following property:
 
 * `Cancel`: Popup opening is based on this value.
 
@@ -45,7 +45,7 @@ private void Popup_Opening(object sender, System.ComponentModel.CancelEventArgs 
 
 The `Opened` event will be fired whenever displaying the Popup in the application.
 
-You can execute your own set of codes once the popup is opened, and visible in the application in its respective event handler.
+You can execute your own set of codes once the Popup is opened, and visible in the application in its respective event handler.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -68,7 +68,7 @@ private void Popup_Opened(object sender, EventArgs e)
 
 ## Closing event
 
-The `Closing` event will be fired whenever closing the Popup in the application. It can cancel the popup closing with `CancelEventArgs` that contains the following property:
+The `Closing` event will be fired whenever closing the Popup in the application. It can cancel the Popup closing with `CancelEventArgs` that contains the following property:
 
 * `Cancel`: Popup closing is based on this value.
 
@@ -95,7 +95,7 @@ private void Popup_Closing(object sender, System.ComponentModel.CancelEventArgs 
 
 The `Closed` event will be fired whenever dismissing the Popup from the view.
 
-You can execute your own set of codes once the popup is completely closed in its respective event handler.
+You can execute your own set of codes once the Popup is completely closed in its respective event handler.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -118,12 +118,12 @@ private void Popup_Closed(object sender, EventArgs e)
 
 ## Accept command
 
-The `AcceptCommand` will be fired when clicking the Accept button in the popup footer.
+The `AcceptCommand` will be fired when clicking the Accept Button in the Popup footer.
 
-To handle the Accept button,
+To handle the Accept Button,
 
 * Derive a class from the `ICommand`, and implement its interface.
-* To prevent the popup from closing, return false in the `CanExecute()` override method and the `Execute()` override method will not be fired.
+* To prevent the Popup from closing, return false in the `CanExecute()` override method and the `Execute()` override method will not be fired.
 * Else return true in the `CanExecute()` override method and do the required operations in the `Execute()` method.
 * Now, create a property of your custom command type in the view model class and initialize it.
 * Bind the property in the view model to the `AcceptCommand` in XAML.
@@ -199,12 +199,12 @@ class PopupViewModel : INotifyPropertyChanged
 
 ## Decline command
 
-The `DeclineCommand` will be fired when clicking the Decline button in the popup footer. 
+The `DeclineCommand` will be fired when clicking the Decline Button in the Popup footer. 
 
-To handle the Decline button,
+To handle the Decline Button,
 
 * Derive a class from the ICommand, and implement its interface.
-* To prevent the popup from closing, return false in the `CanExecute()` override method and the `Execute()` override method will not be fired.
+* To prevent the Popup from closing, return false in the `CanExecute()` override method and the `Execute()` override method will not be fired.
 * Else return true in the `CanExecute()` override method and do the required operations in the `Execute()` method.
 * Now, create a property of your custom command type in the view model class and initialize it.
 * Bind the property in the view model to the `DeclineCommand` in XAML.

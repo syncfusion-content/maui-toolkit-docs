@@ -7,9 +7,9 @@ control: SfCircularProgressBar
 documentation: ug
 ---
 
-# Animation in .NET MAUI circular progress bar
+# Animation in .NET MAUI Circular Progress Bar
 
-The circular progress bar provides animation support to visualize the progress value changes in an interactive way. 
+The Circular Progress Bar provides animation support to visualize the progress value changes in an interactive way. 
 
 The following properties are used to define the duration of animation for the specific states.
 
@@ -20,7 +20,7 @@ The following properties are used to define the duration of animation for the sp
 
 The [`AnimationEasing`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.ProgressBarBase.html#Syncfusion_Maui_Toolkit_ProgressBar_ProgressBarBase_AnimationEasing) property allows you specify the transfer function that controls animation speed when they run. 
 
-The following code sample demonstrates the `CubicInOut` easing function of the circular progress bar.
+The following code sample demonstrates the `CubicInOut` easing function of the Circular Progress Bar.
 
 {% tabs %} 
 
@@ -59,7 +59,7 @@ N> The animation duration and easing effect parameters will not affect the confi
 
 The [`IndeterminateAnimationEasing`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ProgressBar.ProgressBarBase.html#Syncfusion_Maui_Toolkit_ProgressBar_ProgressBarBase_IndeterminateAnimationEasing) property allows you to specify a transfer function for indeterminate state, which controls animation speed when they run.
 
-The following code sample demonstrates the `BounceIn` easing function of the circular progress bar.
+The following code sample demonstrates the `BounceIn` easing function of the Circular Progress Bar.
 
 {% tabs %} 
 

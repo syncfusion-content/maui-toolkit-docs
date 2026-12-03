@@ -7,7 +7,7 @@ control: SfBottomSheet
 documentation: UG
 ---
 
-# About Syncfusion® .NET MAUI bottom sheet control
+# About Syncfusion® .NET MAUI Bottom Sheet control
 
 The Syncfusion<sup>&reg;</sup> [.NET MAUI Bottom Sheet](https://www.syncfusion.com/maui-controls/maui-bottomsheet) control is used to present additional content or actions in a sliding panel from the bottom of the screen. It provides an interactive and space-efficient way to display contextual information without navigating away from the current view, making it suitable for modern mobile and desktop applications.
 
@@ -24,9 +24,9 @@ The Syncfusion<sup>&reg;</sup> [.NET MAUI Bottom Sheet](https://www.syncfusion.c
 
 - **State management support** allows configuring different panel states such as expanded, half-expanded, collapsed, and hidden.  
 - **Allowed state control support** allows restricting and managing which states are available for user interaction.  
-- **Modal behavior support** allows displaying the bottom sheet as a dialog that blocks interaction with the underlying UI when required.  
+- **Modal behavior support** allows displaying the Bottom Sheet as a dialog that blocks interaction with the underlying UI when required.  
 - **Smooth transition support** allows providing seamless animations between different states for better user experience.  
-- **Flexible layout support** allows embedding custom UI content within the bottom sheet.  
+- **Flexible layout support** allows embedding custom UI content within the Bottom Sheet.  
 
 ## Globalization
 

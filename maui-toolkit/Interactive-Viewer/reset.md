@@ -7,7 +7,7 @@ control: SfInteractiveViewer
 documentation: ug
 ---
 
-# Reset in .NET MAUI interactive viewer
+# Reset in .NET MAUI Interactive Viewer
 
 The [`.NET MAUI Interactive Viewer`](https://www.syncfusion.com/maui-controls/maui-interactive-viewer) provides a built-in reset capability that allows users to quickly restore the content view to its original state after performing zoom and pan operations.
 

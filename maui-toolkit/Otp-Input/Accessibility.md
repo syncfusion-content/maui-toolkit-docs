@@ -7,7 +7,7 @@ control: SfOtpInput
 documentation: UG
 ---
 
-# Accessibility in .NET MAUI OTP input
+# Accessibility in .NET MAUI OTP Input
 
 The OTP Input Control is designed to work effectively with OTP Input elements, providing voice descriptions for OTP Input items to enhance accessibility.
 

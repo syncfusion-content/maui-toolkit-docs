@@ -7,7 +7,7 @@ control: SfDatePicker
 documentation: ug
 ---
 
-# Localization in .NET MAUI date picker control
+# Localization in .NET MAUI Date Picker control
 
 Localization is the process of translating the application resources into different language for the specific cultures. The `SfDatePicker` can be localized by adding `resource` file. In `SfDatePicker`, provides the support to localize the below strings
 
@@ -46,7 +46,7 @@ public partial class App : Application
 {% endhighlight %}
 {% endtabs %}
 
-   ![Date picker localization in .NET MAUI Date Picker.](images/localization/maui-date-picker-localization.png)
+   ![Date Picker localization in .NET MAUI Date Picker.](images/localization/maui-date-picker-localization.png)
 
 N>
 The required `resx` files with `Build Action` as `EmbeddedResource` (File name should contain culture code) into the `Resources` folder.

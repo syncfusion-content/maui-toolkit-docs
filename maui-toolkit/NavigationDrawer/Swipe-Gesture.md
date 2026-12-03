@@ -6,7 +6,7 @@ platform: maui-toolkit
 control: SfNavigationDrawer
 documentation: UG
 ---
-# Swipe gesture in .NET MAUI navigation drawer
+# Swipe gesture in .NET MAUI Navigation Drawer
 
 The Navigation Drawer supports the swipe gesture for both opening and closing the drawer. 
 

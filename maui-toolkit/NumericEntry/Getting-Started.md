@@ -7,7 +7,7 @@ control: SfNumericEntry
 documentation: ug
 ---
 
-# Getting started with .NET MAUI numeric entry
+# Getting started with .NET MAUI Numeric Entry
 
 This section guides you through setting up and configuring a [Numeric Entry](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html) in your .NET MAUI application. Follow the steps below to add a basic Numeric Entry to your project.
 
@@ -118,7 +118,7 @@ using Syncfusion.Maui.Toolkit.NumericEntry;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Add the numeric entry component
+## Step 5: Add the Numeric Entry component
 
 The [Numeric Entry](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html) control enables numeric input and automatically blocks any alphabetic characters.
 

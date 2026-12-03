@@ -7,7 +7,7 @@ control: SfCircularProgressBar
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI circular progress bar control
+# About Syncfusion® .NET MAUI Circular Progress Bar control
 
 The [.NET MAUI Circular Progress Bar](https://www.syncfusion.com/maui-controls/maui-progressbar) shows the progress of a task with customizable visuals. It displaying the progress of a process in circular shapes, determinate and indeterminate states, segments, smooth animation, and with customizable content. You can also define ranges with different colors.
 

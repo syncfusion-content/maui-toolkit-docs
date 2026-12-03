@@ -7,7 +7,7 @@ control: SfDatePicker
 documentation: ug
 ---
 
-# Date interval in .NET MAUI date picker control
+# Date interval in .NET MAUI Date Picker control
 
 The `SfDatePicker` provides three intervals in [.NET MAUI Date Picker](https://www.syncfusion.com/maui-controls/maui-datepicker).
 
@@ -17,7 +17,7 @@ The `SfDatePicker` provides three intervals in [.NET MAUI Date Picker](https://w
 
 ## Day interval
 
-Date Picker provides an option to give an interval between days using the [DayInterval](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDatePicker_DayInterval) property of [date picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html).
+Date Picker provides an option to give an interval between days using the [DayInterval](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDatePicker_DayInterval) property of [Date Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html).
 
 {% tabs %}
 
@@ -41,11 +41,11 @@ this.Content = datePicker;
 
 {% endtabs %}
 
-![Day interval in .NET MAUI Date picker.](images/intervals/maui-date-picker-day-interval.png)
+![Day interval in .NET MAUI Date Picker.](images/intervals/maui-date-picker-day-interval.png)
 
 ## Month interval
 
-Date Picker provides an option to give an interval between months using the [MonthInterval](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDatePicker_MonthInterval) property of [date picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html).
+Date Picker provides an option to give an interval between months using the [MonthInterval](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDatePicker_MonthInterval) property of [Date Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html).
 
 {% tabs %}
 
@@ -69,11 +69,11 @@ this.Content = datePicker;
 
 {% endtabs %}
 
-![Month interval in .NET MAUI Date picker.](images/intervals/maui-date-picker-month-interval.png)
+![Month interval in .NET MAUI Date Picker.](images/intervals/maui-date-picker-month-interval.png)
 
 ## Year interval
 
-Date Picker provides an option to give an interval between years using the [YearInterval](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDatePicker_YearInterval) property of [date picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html).
+Date Picker provides an option to give an interval between years using the [YearInterval](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDatePicker_YearInterval) property of [Date Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html).
 
 {% tabs %}
 
@@ -97,4 +97,4 @@ this.Content = datePicker;
 
 {% endtabs %}
 
-![Year interval in .NET MAUI Date picker.](images/intervals/maui-date-picker-year-interval.png)
+![Year interval in .NET MAUI Date Picker.](images/intervals/maui-date-picker-year-interval.png)

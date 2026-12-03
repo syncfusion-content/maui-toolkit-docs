@@ -7,7 +7,7 @@ control: SfCard
 documentation: ug
 ---
 
-# Getting started with .NET MAUI cards
+# Getting started with .NET MAUI Cards
 This section details the process of integrating the [Cards](https://www.syncfusion.com/maui-controls/maui-cards) control and focuses solely on the fundamental features required for initiating your exploration of Syncfusion<sup>&reg;</sup> Card. Follow the steps below to add a basic Cards to your project.
 
 {% tabcontents %}
@@ -101,7 +101,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Import cards namespace
+## Step 4: Import Cards namespace
 
 Add the following namespace in your XAML or C#.
 {% tabs %}
@@ -117,7 +117,7 @@ using Syncfusion.Maui.Toolkit.Cards;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Add the cards component
+## Step 5: Add the Cards component
 
 Create an instance for the Card control, and add it as content.
 
@@ -145,9 +145,9 @@ Create an instance for the Card control, and add it as content.
 
 The following screenshot illustrates the result of the above code.
 
-![MAUI card view image](images/maui-card-initial.png)
+![MAUI Card View image](images/maui-card-initial.png)
 
-### Define the card layout
+### Define the Card Layout
 
 Initialize a Card layout with a Card view using the provided code sample below.
 
@@ -187,6 +187,6 @@ Initialize a Card layout with a Card view using the provided code sample below.
 
 The following screenshot illustrates the result of the above code.
 
-![MAUI card view image](images/maui-card-cardlayout.gif)
+![MAUI Card View image](images/maui-card-cardlayout.gif)
 
 You can download the Cards Getting Started sample from [here](https://github.com/syncfusion/maui-demos/tree/master/MAUI/Cards).

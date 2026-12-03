@@ -7,7 +7,7 @@ control: SfOtpInput
 documentation: UG
 ---
 
-# Input types in .NET MAUI OTP input
+# Input types in .NET MAUI OTP Input
 
 ## Types
 

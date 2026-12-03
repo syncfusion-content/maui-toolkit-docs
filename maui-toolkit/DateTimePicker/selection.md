@@ -7,11 +7,11 @@ control: SfDateTimePicker
 documentation: ug
 ---
 
-# Selection in .NET MAUI date time picker control
+# Selection in .NET MAUI date Time Picker control
 
-## Set selected date and selected time to the date time picker
+## Set selected date and selected time to the date Time Picker
 
-The date-time picker control allows you to select the date and time by using the [SelectedDate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDateTimePicker_SelectedDate) property in the [date-time picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html). The default value of the `SelectedDate` is the current date and time.
+The Date-Time Picker control allows you to select the date and time by using the [SelectedDate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDateTimePicker_SelectedDate) property in the [Date-Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html). The default value of the `SelectedDate` is the current date and time.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="2" %}
@@ -33,7 +33,7 @@ this.Content = dateTimePicker;
 {% endhighlight %}  
 {% endtabs %}
 
-   ![Set selected date in .NET MAUI Date Time picker.](images/getting-started/maui-date-time-picker-set-selected-date.png)
+   ![Set selected date in .NET MAUI Date Time Picker.](images/getting-started/maui-date-time-picker-set-selected-date.png)
 
 ## Clear selection
 

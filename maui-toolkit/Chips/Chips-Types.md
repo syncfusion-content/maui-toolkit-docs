@@ -7,13 +7,13 @@ control: Chips
 documentation: ug
 ---
 
-# Chips types in .NET MAUI chips 
+# Chips types in .NET MAUI Chips 
 
 ## Input
 
-Organizes the [.NET MAUI Chips](https://www.syncfusion.com/maui-controls/maui-chips) within a layout, enabling a close button for each chip. This close button allows for the removal of chips from both the layout and its children. Additionally, the layout includes an option at the end, enabling users to retrieve the chip text for creating new chips dynamically at runtime.
+Organizes the [.NET MAUI Chips](https://www.syncfusion.com/maui-controls/maui-chips) within a layout, enabling a close Button for each Chip. This close Button allows for the removal of Chips from both the layout and its children. Additionally, the layout includes an option at the end, enabling users to retrieve the Chip text for creating new Chips dynamically at runtime.
 
-The following code demonstrates how to obtain an input-type chip.
+The following code demonstrates how to obtain an input-type Chip.
 
 {% tabs %}
 
@@ -101,7 +101,7 @@ public class EmployeeViewModel : INotifyPropertyChanged
 ![Input type in .NET MAUI Chip Group](images/items/Input.png)
 
 ## Choice
-Allows users to select a single chip from a group of items. Selecting a chip will automatically deselect the previously selected chips. 
+Allows users to select a single Chip from a group of items. Selecting a Chip will automatically deselect the previously selected Chips. 
 
 Here, Add visual states to set ChipType to Choice.
 The following code illustrates how to get choice typed ChipGroup.
@@ -250,7 +250,7 @@ this.Content = grid;
 
 ## Filter
 
-Allows users to select more than one chip in a group of chips. The selected chips are indicated by selection indicator in this type. The selection indicator can be customized using the [SelectionIndicatorColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_SelectionIndicatorColor) property. Use the [SelectedItem](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_SelectedItem) property to get the list of selected chips.
+Allows users to select more than one Chip in a group of Chips. The selected Chips are indicated by selection indicator in this type. The selection indicator can be customized using the [SelectionIndicatorColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_SelectionIndicatorColor) property. Use the [SelectedItem](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_SelectedItem) property to get the list of selected Chips.
 
 This selection changes are notified by using [SelectionChanging](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_SelectionChanging) and [SelectionChanged](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_SelectionChanged) events.
 
@@ -369,11 +369,11 @@ public class EmployeeViewModel : INotifyPropertyChanged
 
 {% endhighlight %}
 
-![Filter type chip group in .NET MAUI](images/items/Filter.png)
+![Filter type Chip Group in .NET MAUI](images/items/Filter.png)
 
 ## Action
 
-Action type of [Chip Group](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html) executes the [Command](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_Command) when clicking the chip in `Chip Group`. On its `Command` action, you can do our desired action.
+Action type of [Chip Group](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html) executes the [Command](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_Command) when clicking the Chip in `Chip Group`. On its `Command` action, you can do our desired action.
 
 The `Command` will execute only for action typed `Chip Group`.
 

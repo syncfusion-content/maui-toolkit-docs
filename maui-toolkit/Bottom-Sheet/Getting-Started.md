@@ -7,7 +7,7 @@ control: SfBottomSheet
 documentation: UG
 ---
 
-# Getting started with .NET MAUI bottom sheet
+# Getting started with .NET MAUI Bottom Sheet
 
 This section provides a comprehensive overview of how to get started with the [Bottom Sheet](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html) for .NET MAUI and illustrates how to configure the .NET MAUI Bottom Sheet in a real-time scenario. Follow the steps below to add the .NET MAUI Bottom Sheet to your project.
 
@@ -201,7 +201,7 @@ using Syncfusion.Maui.Toolkit.BottomSheet;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 7: Add the bottom sheet component
+## Step 7: Add the Bottom Sheet component
 
 Initialize the `Bottom Sheet` component with properties and events.
 

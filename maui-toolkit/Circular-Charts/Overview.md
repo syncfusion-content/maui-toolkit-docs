@@ -7,11 +7,11 @@ control: SfCircularChart
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI circular chart control
+# About Syncfusion® .NET MAUI Circular Chart control
 
 Syncfusion® [.NET MAUI Circular Chart](https://www.syncfusion.com/maui-controls/maui-circular-charts) is used to create the chart with beautiful and enhanced UI visualization of data that are used in high-quality .NET MAUI applications.
 
-![.NET MAUI circular chart overview ](OverView_Images/circular-chart_overview.png)
+![.NET MAUI Circular Chart overview ](OverView_Images/circular-chart_overview.png)
 
 ## Business use cases
 

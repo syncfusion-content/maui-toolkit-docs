@@ -7,7 +7,7 @@ control: SfTimePicker
 documentation: ug
 ---
 
-# Time interval in .NET MAUI time picker
+# Time interval in .NET MAUI Time Picker
 
 The `SfTimePicker` provides three intervals in [.NET MAUI Time Picker](https://www.syncfusion.com/maui-controls/maui-timepicker).
 
@@ -18,7 +18,7 @@ The `SfTimePicker` provides three intervals in [.NET MAUI Time Picker](https://w
 
 ## Hour interval
 
-Time Picker provides an option to give an interval between hours using the [HourInterval](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_HourInterval) property of [time picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html).
+Time Picker provides an option to give an interval between hours using the [HourInterval](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_HourInterval) property of [Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html).
 
 {% tabs %}
 
@@ -42,11 +42,11 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Hour interval in .NET MAUI Date picker.](images/intervals/maui-time-picker-hour-interval.png)
+![Hour interval in .NET MAUI Date Picker.](images/intervals/maui-time-picker-hour-interval.png)
 
 ## Minute interval
 
-Time Picker provides an option to give an interval between minutes using the [MinuteInterval](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_MinuteInterval) property of [time picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html).
+Time Picker provides an option to give an interval between minutes using the [MinuteInterval](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_MinuteInterval) property of [Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html).
 
 {% tabs %}
 
@@ -70,11 +70,11 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Minute interval in .NET MAUI Date picker.](images/intervals/maui-time-picker-minute-interval.png)
+![Minute interval in .NET MAUI Date Picker.](images/intervals/maui-time-picker-minute-interval.png)
 
 ## Second interval
 
-Time Picker provides an option to give an interval between seconds using the [SecondInterval](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_SecondInterval) property of [time picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html).
+Time Picker provides an option to give an interval between seconds using the [SecondInterval](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_SecondInterval) property of [Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html).
 
 {% tabs %}
 
@@ -98,11 +98,11 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Second interval in .NET MAUI Date picker.](images/intervals/maui-time-picker-second-interval.png)
+![Second interval in .NET MAUI Date Picker.](images/intervals/maui-time-picker-second-interval.png)
 
 ## MilliSecond interval
 
-Time Picker provides an option to give an interval between milliseconds using the [MilliSecondInterval](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_MilliSecondInterval) property of [time picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html).
+Time Picker provides an option to give an interval between milliseconds using the [MilliSecondInterval](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_MilliSecondInterval) property of [Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html).
 
 {% tabs %}
 
@@ -126,4 +126,4 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![MilliSecond interval in .NET MAUI Date picker.](images/intervals/maui-time-picker-millisecond-interval.png)
+![MilliSecond interval in .NET MAUI Date Picker.](images/intervals/maui-time-picker-millisecond-interval.png)

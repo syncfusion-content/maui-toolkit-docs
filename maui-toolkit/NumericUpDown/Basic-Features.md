@@ -55,11 +55,11 @@ sfNumericUpDown.PlaceholderColor = Colors.Red;
 {% endhighlight %}
 {% endtabs %}
 
-## Clear button visibility 
+## Clear Button visibility 
 
-The [ShowClearButton](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ShowClearButton) property is used to show or hide the clear button in the `Numeric UpDown`. By default, visibility of the clear button is enabled.
+The [ShowClearButton](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ShowClearButton) property is used to show or hide the clear Button in the `Numeric UpDown`. By default, visibility of the clear Button is enabled.
 
-N> The clear button appears only when the text box is focused and the `IsEditable` property value is set to **true**.
+N> The clear Button appears only when the text box is focused and the `IsEditable` property value is set to **true**.
 {% tabs %}
 {% highlight xaml %}
 
@@ -88,9 +88,9 @@ If IsEditable is false
 
 ![.NET MAUI Numeric UpDown without Clear Button](GettingStarted_images/clearbutton_collapsed.png)
 
-## Clear button color
+## Clear Button color
 
-The [ClearButtonColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ClearButtonColor) property is used to customize the color of the clear button in the `Numeric UpDown`. By default, the clear button uses the control's default tint.
+The [ClearButtonColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ClearButtonColor) property is used to customize the color of the clear Button in the `Numeric UpDown`. By default, the clear Button uses the control's default tint.
 
 {% tabs %}
 {% highlight xaml %}
@@ -362,7 +362,7 @@ sfNumericUpDown.SelectionLength = 3;
 
 ## ReturnType
 
-The [ReturnType](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ReturnType) property specifies the return button (e.g., Next, Done, Go) of the keyboard. It helps manage the flow between multiple input fields by defining what happens when the action button is pressed.
+The [ReturnType](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ReturnType) property specifies the return Button (e.g., Next, Done, Go) of the keyboard. It helps manage the flow between multiple input fields by defining what happens when the action Button is pressed.
 
 You can define the return key type of [Numeric UpDown](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html) by using the ReturnType property.
 
@@ -386,9 +386,9 @@ sfNumericUpDown.ReturnType = ReturnType.Next;
 
 ![.NET MAUI Numeric UpDown ReturnType](GettingStarted_images/returntype.png)
 
-## Clear button customization
+## Clear Button customization
 
-The `ClearButtonPath` property allows users to set the path for customizing the appearance of the [Numeric UpDown](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html) clear button.
+The `ClearButtonPath` property allows users to set the path for customizing the appearance of the [Numeric UpDown](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html) clear Button.
 
 {% tabs %}
 {% highlight xaml %}

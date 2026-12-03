@@ -6,7 +6,7 @@ platform: maui-toolkit
 control: SfExpander
 documentation: ug
 ---
-# Customization in .NET MAUI expander
+# Customization in .NET MAUI Expander
 
 ## Animation duration
 
@@ -52,32 +52,32 @@ expander.IsExpanded = true;
 
 ## Events 
 
-There are four built-in events in the expander control namely:
+There are four built-in events in the Expander control namely:
 
 * `Expanding`
 * `Expanded`
 * `Collapsing`
 * `Collapsed`
 
-The events are fired in sequence when the expander state changes:
+The events are fired in sequence when the Expander state changes:
 
 ### Expand sequence
 
-1. `Expanding` is triggered before the expander starts expanding.
+1. `Expanding` is triggered before the Expander starts expanding.
 2. If the action is not canceled, the expand animation runs.
-3. `Expanded` is triggered after the expander is fully expanded.
+3. `Expanded` is triggered after the Expander is fully expanded.
 
 ### Collapse sequence
 
-1. `Collapsing` is triggered before the expander starts collapsing.
+1. `Collapsing` is triggered before the Expander starts collapsing.
 2. If the action is not canceled, the collapse animation runs.
-3. `Collapsed` is triggered after the expander is fully collapsed.
+3. `Collapsed` is triggered after the Expander is fully collapsed.
 
 These events can be used together to validate user actions, prevent state changes, log activity, update UI elements, or execute custom business logic during the expand and collapse life cycle.
 
 ### Expanding event
 
-The `Expanding` event will be triggered when the expander control is being expanded.Expansion can be canceled using the `ExpandingAndCollapsingEventArgs`, which includes the following property:
+The `Expanding` event will be triggered when the Expander control is being expanded.Expansion can be canceled using the `ExpandingAndCollapsingEventArgs`, which includes the following property:
 
 * `Cancel`: Indicates that the expansion or collapse action should be canceled.
 
@@ -96,7 +96,7 @@ private void SfExpander_Expanding(object sender, ExpandingAndCollapsingEventArgs
 
 ### Expanded event
 
-The `Expanded` event is triggered when the expander is fully expanded. You can execute your own code when this event occurs.
+The `Expanded` event is triggered when the Expander is fully expanded. You can execute your own code when this event occurs.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -113,7 +113,7 @@ private void SfExpander_Expanded(object sender, ExpandedAndCollapsedEventArgs e)
 
 ### Collapsing event
 
-The `Collapsing` event will be triggered when the expander control is being collapsed.Collapsing can be canceled using the `ExpandingAndCollapsingEventArgs`, which includes the following property:
+The `Collapsing` event will be triggered when the Expander control is being collapsed.Collapsing can be canceled using the `ExpandingAndCollapsingEventArgs`, which includes the following property:
 
 * `Cancel`: Indicates that the expansion or collapse action should be canceled.
 
@@ -132,7 +132,7 @@ private void SfExpander_Collapsing(object sender, ExpandingAndCollapsingEventArg
 
 ### Collapsed event 
 
-The `Collapsed` event is triggered when the expander is collapsed. You can execute your own code when this event occurs.
+The `Collapsed` event is triggered when the Expander is collapsed. You can execute your own code when this event occurs.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}

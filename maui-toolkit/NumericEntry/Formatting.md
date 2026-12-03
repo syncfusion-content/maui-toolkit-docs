@@ -7,7 +7,7 @@ control: SfNumericEntry
 documentation: ug
 ---
 
-# Value formatting in .NET MAUI numeric entry
+# Value formatting in .NET MAUI Numeric Entry
 
 This section explains how to change the value format of the [Numeric Entry](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html) control using the `CustomFormat` properties.
 

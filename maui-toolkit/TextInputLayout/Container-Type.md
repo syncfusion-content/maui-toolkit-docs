@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui text input layout, syncfusion text input layout, text input layout maui.
 ---
 
-# Container type in .NET MAUI text input layout 
+# Container type in .NET MAUI Text Input Layout 
 
 Containers improve the discoverability of input view by creating a contrast between the input view and assistive elements.
 

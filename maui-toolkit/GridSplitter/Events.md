@@ -7,7 +7,7 @@ control: SfGridSplitter
 documentation: UG
 ---
 
-# Events in .NET MAUI grid splitter
+# Events in .NET MAUI Grid Splitter
 
 The [.NET MAUI Grid Splitter](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SfGridSplitter.html) control provides several events that allow you to monitor and respond to pane resizing, collapsing, and expanding operations.
 

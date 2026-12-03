@@ -7,7 +7,7 @@ control: SfAccordion
 documentation: ug
 ---
 
-# Getting started with MAUI accordion
+# Getting started with MAUI Accordion
 
 This section guides you through setting up and configuring a `Accordion` in your .NET MAUI application. Follow the steps below to add a basic Accordion to your project.
 
@@ -102,7 +102,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
  
-## Step 4: Import accordion namespace
+## Step 4: Import Accordion namespace
 
 Add the following namespace in your XAML or C#.
 {% tabs %}
@@ -118,11 +118,11 @@ using Syncfusion.Maui.Toolkit.Accordion;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Add an accordion component
+## Step 5: Add an Accordion component
 
-Create an `AccordionItem` instance containing a `header` and `content`, and then add it to the `Items` collection of accordion.
+Create an `AccordionItem` instance containing a `header` and `content`, and then add it to the `Items` collection of Accordion.
 
-In this example, a Grid is loaded in both the header and content of accordion items.
+In this example, a Grid is loaded in both the header and content of Accordion items.
 
 N> When loading Label as direct children of `Header` or `Content` of `AccordionItem`, then it will lead to an exception. So, load `Label` inside `Grid` to overcome the crash.
 

@@ -7,15 +7,15 @@ control: SfTabView
 documentation: UG
 ---
 
-# Tab item customization in .NET MAUI tab view 
+# Tab item customization in .NET MAUI Tab View 
 
-A tab item consists of several elements that can be customized to enhance its appearance and functionality. This guide will walk you through the various customization options available for tab items in [Tab View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html).
+A Tab Item consists of several elements that can be customized to enhance its appearance and functionality. This guide will walk you through the various customization options available for tab items in [Tab View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html).
 
-## Customizable elements of a tab item
+## Customizable elements of a Tab Item
 
 ### Header
 
-The [Header](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_Header) holds the text of the tab item that is displayed in the tab bar. The `Header` property can be set in both XAML and C# code as shown in the examples below.
+The [Header](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_Header) holds the text of the Tab Item that is displayed in the tab bar. The `Header` property can be set in both XAML and C# code as shown in the examples below.
 
 {% tabs %}
 
@@ -46,13 +46,13 @@ tabView.Items = tabItems;
 
 {% endtabs %}
 
-The following image shows a tab item with the header text:
+The following image shows a Tab Item with the header text:
 
 ![Header](images/Tab-Width-Mode-Default.png) 
 
 ### Image source 
 
-You can add an image to a tab item to enhance its visual appeal. The [ImageSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_ImageSource) specifies the image to be displayed in the tab item. You can set the `ImageSource` property in both XAML and C# code as shown in the examples below.
+You can add an image to a Tab Item to enhance its visual appeal. The [ImageSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_ImageSource) specifies the image to be displayed in the Tab Item. You can set the `ImageSource` property in both XAML and C# code as shown in the examples below.
 
 {% tabs %}
 
@@ -85,7 +85,7 @@ tabView.Items = tabItems;
 
 {% endtabs %}
 
-The following image shows a tab item with an image source:
+The following image shows a Tab Item with an image source:
 
 ![ImageSource](images/Image-Position-Left.png) 
 
@@ -133,13 +133,13 @@ tabView.Items = tabItems;
 
 {% endtabs %}
 
-The following image shows a tab item with its content:
+The following image shows a Tab Item with its content:
 
 ![Content](images/TabItem_Content.png) 
 
 ### Customizing tab header content
 
-The `HeaderContent` property allows you to define a custom view for the tab header. When built-in view is not needed, it can be overridden by adding custom views to the header in tabs. The tab view header can be customized by adding different views such as image, button, and label inside the header content. The following code sample demonstrates how to customize the header content as needed.
+The `HeaderContent` property allows you to define a custom view for the tab header. When built-in view is not needed, it can be overridden by adding custom views to the header in tabs. The Tab View header can be customized by adding different views such as image, Button, and label inside the header content. The following code sample demonstrates how to customize the header content as needed.
 
 {% tabs %} 
 
@@ -216,7 +216,7 @@ tabView.Items = tabItems;
 
 {% endtabs %}
 
-The following image shows a tab item with custom header content:
+The following image shows a Tab Item with custom header content:
 
 ![HeaderContent](images/HeaderContent.png)
 
@@ -224,9 +224,9 @@ N> Ensure consistent sizing and alignment to achieve a visually balanced layout 
 
 ## Image position options 
 
-The .NET MAUI Tab View provides four options that determine how the image in the tab aligns relative to the text. The options are left, top, right, and bottom. You can set this alignment using the [ImagePosition](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_ImagePosition) property of the [tab item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html) class.
+The .NET MAUI Tab View provides four options that determine how the image in the tab aligns relative to the text. The options are left, top, right, and bottom. You can set this alignment using the [ImagePosition](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_ImagePosition) property of the [Tab Item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html) class.
 
-N> Each tab item can have a different image position. You can use the Visual State Manager to apply the same image position to all tabs.
+N> Each Tab Item can have a different image position. You can use the Visual State Manager to apply the same image position to all tabs.
 
 ### Top
 
@@ -261,7 +261,7 @@ tabView.Items = tabItems;
 
 {% endtabs %}
 
-The following image shows the tab item with the image positioned to the top of the text:
+The following image shows the Tab Item with the image positioned to the top of the text:
 
 ![Top](images/Image-Position-Top.png) 
 
@@ -298,7 +298,7 @@ tabView.Items = tabItems;
 
 {% endtabs %}
 
-The following image shows the tab item with the image positioned to the bottom of the text:
+The following image shows the Tab Item with the image positioned to the bottom of the text:
 
 ![Bottom](images/Image-Position-Bottom.png) 
 
@@ -335,7 +335,7 @@ tabView.Items = tabItems;
 
 {% endtabs %}
 
-The following image shows the tab item with the image positioned to the left of the text:
+The following image shows the Tab Item with the image positioned to the left of the text:
 
 ![Left](images/Image-Position-Left.png) 
 
@@ -372,13 +372,13 @@ tabView.Items = tabItems;
 
 {% endtabs %}
 
-The following image shows the tab item with the image positioned to the right of the text:
+The following image shows the Tab Item with the image positioned to the right of the text:
 
 ![Right](images/Image-Position-Right.png) 
 
 ## Image text spacing
 
-The [ImageTextSpacing](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_ImageTextSpacing) property in [tab item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html) allows you to set the spacing between the image and the text of the tab item. This property is particularly useful when you want to fine-tune the layout of tab items that contain both an image and text.
+The [ImageTextSpacing](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_ImageTextSpacing) property in [Tab Item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html) allows you to set the spacing between the image and the text of the Tab Item. This property is particularly useful when you want to fine-tune the layout of tab items that contain both an image and text.
 
 {% tabs %}
 
@@ -409,13 +409,13 @@ tabView.Items = tabItems;
 
 {% endtabs %}
 
-The following image shows a tab item with the specified image text spacing:
+The following image shows a Tab Item with the specified image text spacing:
 
 ![ImageTextSpacing](images/Image-Text-Spacing.png)
 
 ## Text color customization
 
-The [TextColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_TextColor) property allows you to customize the color of the text displayed in the tab item. Below are examples demonstrating how to set the `TextColor` property in both XAML and C#.
+The [TextColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_TextColor) property allows you to customize the color of the text displayed in the Tab Item. Below are examples demonstrating how to set the `TextColor` property in both XAML and C#.
 
 {% tabs %}
 
@@ -446,7 +446,7 @@ tabView.Items = tabItems;
 
 {% endtabs %}
 
-The following image shows a tab item with the specified text color:
+The following image shows a Tab Item with the specified text color:
 
 ![TextColor](images/TextColor.png) 
 
@@ -456,7 +456,7 @@ Font customization allows you to modify the appearance of the text in tab items.
 
 ### Font family
 
-The [FontFamily](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_FontFamily) property sets the font family of the tab item text. Below are examples demonstrating how to set the `FontFamily` property in both XAML and C#.
+The [FontFamily](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_FontFamily) property sets the font family of the Tab Item text. Below are examples demonstrating how to set the `FontFamily` property in both XAML and C#.
 
 {% tabs %}
 
@@ -487,13 +487,13 @@ tabView.Items = tabItems;
 
 {% endtabs %}
 
-The following image shows a tab item with the specified font family:
+The following image shows a Tab Item with the specified font family:
 
 ![FontFamily](images/FontFamily.png) 
 
 ### Font attributes
 
-The [FontAttributes](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_FontAttributes) defines the font style (e.g., bold, italic) of the tab item text. Below are examples demonstrating how to set the `FontAttributes` property in both XAML and C#.
+The [FontAttributes](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_FontAttributes) defines the font style (e.g., bold, italic) of the Tab Item text. Below are examples demonstrating how to set the `FontAttributes` property in both XAML and C#.
 
 {% tabs %}
 
@@ -524,13 +524,13 @@ tabView.Items = tabItems;
 
 {% endtabs %}
 
-The following image shows a tab item with the specified font attributes:
+The following image shows a Tab Item with the specified font attributes:
 
 ![FontAttribute](images/FontAttributes.png) 
 
 ### Font size
 
-The [FontSize](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_FontSize) property specifies the size of the text in the tab item. Below are examples demonstrating how to set the `FontSize` property in both XAML and C#.
+The [FontSize](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_FontSize) property specifies the size of the text in the Tab Item. Below are examples demonstrating how to set the `FontSize` property in both XAML and C#.
 
 {% tabs %}
 
@@ -561,7 +561,7 @@ tabView.Items = tabItems;
 
 {% endtabs %}
 
-The following image shows a tab item with the specified font size:
+The following image shows a Tab Item with the specified font size:
 
 ![FontSize](images/FontSize.png)
 
@@ -597,7 +597,7 @@ tabView.TabHeaderPadding = new Thickness(5, 10, 5, 10);
 
 {% endtabs %}
 
-The following image shows a tab item with the specified header padding:
+The following image shows a Tab Item with the specified header padding:
 
 ![TabHeaderPadding](images/TabViewHeaderItem_Padding.png)
 
@@ -627,13 +627,13 @@ tabView.IsScrollButtonEnabled = true;
 
 {% endtabs %}
 
-The following image shows the tab view with scroll buttons enabled:
+The following image shows the Tab View with scroll buttons enabled:
 
 ![Scroll mode](images/TabViewScroll.gif) 
 
-### Scroll button customization
+### Scroll Button customization
 
-The [ScrollButtonBackground](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_ScrollButtonBackground) and [ScrollButtonColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_ScrollButtonColor) properties of [Tab View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html) allows users to customize the background color and foreground color of the scroll button.
+The [ScrollButtonBackground](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_ScrollButtonBackground) and [ScrollButtonColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_ScrollButtonColor) properties of [Tab View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html) allows users to customize the background color and foreground color of the scroll Button.
 
 {% tabs %}
 
@@ -808,7 +808,7 @@ tabView.EnableRippleAnimation = false;
 
 ## How to
 
-### Disable hover effect on tab item
+### Disable hover effect on Tab Item
 
 To disable the hover effect when the mouse pointer is over a [TabItem](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html) header, set color value `Transparent` to the built-in key `SfTabViewHoverBackground`.
 

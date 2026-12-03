@@ -8,9 +8,9 @@ control: SfPyramidChart
 documentation: ug
 ---
 
-# Getting started with .NET MAUI pyramid chart
+# Getting started with .NET MAUI Pyramid Chart
 
-This section explains how to populate the pyramid chart with data, a title, data labels, a legend, and tooltips, as well as the essential aspects for getting started with the pyramid chart.
+This section explains how to populate the Pyramid Chart with data, a title, data labels, a legend, and tooltips, as well as the essential aspects for getting started with the Pyramid Chart.
 
 To get started quickly with the [.NET MAUI Pyramid Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfPyramidChart.html), you can check the following video.
 
@@ -177,7 +177,7 @@ Create a `PyramidViewModel` instance and set it as the chart's `BindingContext`.
 
 N> Add the namespace of the `PyramidViewModel` class to your XAML Page if you prefer to set `BindingContext` in XAML.
 
-## Step 5: Import the pyramid chart namespace
+## Step 5: Import the Pyramid Chart namespace
 
 Add the following namespace in your XAML or C#:
 
@@ -196,7 +196,7 @@ using Syncfusion.Maui.Toolkit.Charts;
 
 ## Step 6: Populate chart with data
 
-Initialize the [pyramid chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfPyramidChart.html#constructors) and bind the `Data` to it by using the [ItemsSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfPyramidChart.html#Syncfusion_Maui_Toolkit_Charts_SfPyramidChart_ItemsSource) property. The data can be provided through the BindingContext, enabling you to create a customized pyramid chart with your own data.
+Initialize the [Pyramid Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfPyramidChart.html#constructors) and bind the `Data` to it by using the [ItemsSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfPyramidChart.html#Syncfusion_Maui_Toolkit_Charts_SfPyramidChart_ItemsSource) property. The data can be provided through the BindingContext, enabling you to create a customized Pyramid Chart with your own data.
 
 {% tabs %} 
 

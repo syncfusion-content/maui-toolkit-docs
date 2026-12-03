@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui text input layout, syncfusion text input layout, text input layout maui, .net maui error label, .net maui hint label.
 ---
 
-# Font customization in .NET MAUI text input layout
+# Font customization in .NET MAUI Text Input Layout
 
 You can customize the appearance (size, attributes, and family) of the font by setting the [FontFamily](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.LabelStyle.html#Syncfusion_Maui_Toolkit_TextInputLayout_LabelStyle_FontFamily), [FontSize](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.LabelStyle.html#Syncfusion_Maui_Toolkit_TextInputLayout_LabelStyle_FontSize), and [FontAttributes](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.LabelStyle.html#Syncfusion_Maui_Toolkit_TextInputLayout_LabelStyle_FontAttributes) properties of the [LabelStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.LabelStyle.html) property.
 

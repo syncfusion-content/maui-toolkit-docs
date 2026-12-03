@@ -8,9 +8,9 @@ documentation: ug
 keywords: .net maui text input layout, syncfusion text input layout, text input layout maui, .net maui leading icon entry.
 ---
 
-# Custom icons in .NET MAUI text input layout
+# Custom icons in .NET MAUI Text Input Layout
 
-Any custom icons can be added to the leading edge or the trailing edge of the input view in the text input layout control. The events and commands related to the custom icons should be handled at the application level.
+Any custom icons can be added to the leading edge or the trailing edge of the input view in the Text Input Layout control. The events and commands related to the custom icons should be handled at the application level.
 
 Unicode or font icons for the labels can be displayed as icons.
 

@@ -7,11 +7,11 @@ control: Segmented Control
 documentation: ug
 ---
  
-# Appearance customization in .NET MAUI segmented control
+# Appearance customization in .NET MAUI Segmented Control
 The .NET MAUI Segmented Control allows you to customize the background, text color, selection style, and more.
 
 ## Customize the border color
-You can use the [Stroke](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_Stroke) property of [segmented control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to customize the border color of the Segmented Control.
+You can use the [Stroke](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_Stroke) property of [Segmented Control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to customize the border color of the Segmented Control.
 
 {% tabs %}
 {% highlight XAML %}
@@ -54,7 +54,7 @@ public partial class MainPage : ContentPage
 
 ## Customize the border thickness
 
-You can use the [StrokeThickness](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_StrokeThickness) property of [segmented control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to customize the border thickness of the Segmented Control.
+You can use the [StrokeThickness](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_StrokeThickness) property of [Segmented Control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to customize the border thickness of the Segmented Control.
 
 {% tabs %}
 {% highlight XAML %}
@@ -97,7 +97,7 @@ public partial class MainPage : ContentPage
 
 ## Customize the border corner radius
 
-Use the [CornerRadius](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_CornerRadius) property of [segmented control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to customize the corner radius of the Segmented Control.
+Use the [CornerRadius](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_CornerRadius) property of [Segmented Control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to customize the corner radius of the Segmented Control.
 
 {% tabs %}
 {% highlight XAML %}
@@ -142,7 +142,7 @@ N> The `CornerRadius` property will be applicable only for the first and last se
 
 ## Customize the segment corner radius
 
-Use the [SegmentCornerRadius](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_SegmentCornerRadius) property of [segmented control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to customize the segment corner radius of the Segmented Control.
+Use the [SegmentCornerRadius](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_SegmentCornerRadius) property of [Segmented Control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to customize the segment corner radius of the Segmented Control.
 
 {% tabs %}
 {% highlight XAML %}
@@ -184,10 +184,10 @@ public partial class MainPage : ContentPage
 ![Segment corner radius customization in .NET MAUI Segmented Control.](images/customization/segment-corner-radius.png)
 
 ## Customize the text style
-You can customize the text style of the Segmented Control and each segment item.
+You can customize the text style of the Segmented Control and each Segment Item.
 
-### Customize the text style of segmented control
-Use the [TextStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_TextStyle) property of [segmented control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to customize the text style of the Segmented Control.
+### Customize the text style of Segmented Control
+Use the [TextStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_TextStyle) property of [Segmented Control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to customize the text style of the Segmented Control.
 
 {% tabs %}
 {% highlight XAML %}
@@ -236,9 +236,9 @@ public partial class MainPage : ContentPage
 
 ![Text style customization in .NET MAUI Segmented Control.](images/customization/segment-text-style.png)
 
-### Customize the text style of each segment item
+### Customize the text style of each Segment Item
 
-Customize the text style of each segment item using the [TextStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentItem_TextStyle) property of [segment item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html).
+Customize the text style of each Segment Item using the [TextStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentItem_TextStyle) property of [Segment Item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html).
 
 {% tabs %}
 {% highlight C# tabtitle="MainPage.xaml.cs" %}
@@ -270,10 +270,10 @@ public partial class MainPage : ContentPage
 ![Segment item text style customization in .NET MAUI Segmented Control.](images/customization/segment-item-text-style.png)
 
 ## Customize the segment background
-You can customize the segmented background of the Segmented Control and each segment item.
+You can customize the segmented background of the Segmented Control and each Segment Item.
 
-### Customize the segment background of segmented control
-Use the [SegmentBackground](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_SegmentBackground) property of [segmented control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to customize the segmented background of the Segmented Control.
+### Customize the segment background of Segmented Control
+Use the [SegmentBackground](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_SegmentBackground) property of [Segmented Control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to customize the segmented background of the Segmented Control.
 
 {% tabs %}
 {% highlight XAML %}
@@ -314,9 +314,9 @@ public partial class MainPage : ContentPage
 
 ![Background customization in .NET MAUI Segmented Control.](images/customization/segment-background.png)
 
-### Customize the segment background of each segment item
+### Customize the segment background of each Segment Item
 
-Customize the background of each segment item using the [Background](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentItem_Background) property of [segment item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html).
+Customize the background of each Segment Item using the [Background](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentItem_Background) property of [Segment Item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html).
 
 {% tabs %}
 {% highlight C# tabtitle="MainPage.xaml.cs" %}
@@ -349,7 +349,7 @@ public partial class MainPage : ContentPage
 
 ## Customize segment items appearance using DataTemplate
 
-Use the [SegmentTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_SegmentTemplate) property of [segmented control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to create custom Segmented Control. The following example code shows how to create a custom Segmented Control using a data template.
+Use the [SegmentTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_SegmentTemplate) property of [Segmented Control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to create custom Segmented Control. The following example code shows how to create a custom Segmented Control using a data template.
 
 {% tabs %}
 {% highlight XAML %}
@@ -382,9 +382,9 @@ Use the [SegmentTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion
 
 ![Appearance customization using DataTemplate in .NET MAUI Segmented Control.](images/customization/segment-template.png)
 
-## Customize selected segment item appearance using DataTemplate
+## Customize selected Segment Item appearance using DataTemplate
 
-Use the [IsSelected](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentItem_IsSelected) property of [segment item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html) to customize the selected segment item appearance. The following example code shows how to create a custom Segmented Control using a data template.
+Use the [IsSelected](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentItem_IsSelected) property of [Segment Item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html) to customize the selected Segment Item appearance. The following example code shows how to create a custom Segmented Control using a data template.
 
 {% tabs %}
 {% highlight XAML %}
@@ -466,6 +466,6 @@ public class TextColorConverter : IValueConverter
 {% endtabs %}
 
 N>
-* The BindingContext of the [SegmentTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_SegmentTemplate) is the [segment item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html).
+* The BindingContext of the [SegmentTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_SegmentTemplate) is the [Segment Item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html).
 
-![Customization for the selected segment item in .NET MAUI Segmented Control.](images/customization/selected-segment.png)
+![Customization for the selected Segment Item in .NET MAUI Segmented Control.](images/customization/selected-segment.png)

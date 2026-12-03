@@ -7,7 +7,7 @@ control: SfTimePicker
 documentation: ug
 ---
 
-# Formatting in .NET MAUI time picker
+# Formatting in .NET MAUI Time Picker
 
 Format is a way to represent the time in a different string format. You can customize the time format using the [Format](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_Format) property in [PickerTimeFormat](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTimeFormat.html). The default format is `HH_mm_ss`.
 
@@ -68,4 +68,4 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Formatting in .NET MAUI Time picker.](images/formatting/maui-time-picker-formatting.png)
+![Formatting in .NET MAUI Time Picker.](images/formatting/maui-time-picker-formatting.png)

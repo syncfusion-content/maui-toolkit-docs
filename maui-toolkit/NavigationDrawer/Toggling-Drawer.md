@@ -7,9 +7,9 @@ control: SfNavigationDrawer
 documentation: UG
 ---
 
-# Toggle methods in .NET MAUI navigation drawer
+# Toggle methods in .NET MAUI Navigation Drawer
 
-The drawer in the navigation drawer can be toggled using the following methods:
+The drawer in the Navigation Drawer can be toggled using the following methods:
 
 * IsOpen property
 * ToggleDrawer method

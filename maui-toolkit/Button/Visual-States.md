@@ -8,9 +8,9 @@ documentation: ug
 
 ---
 
-# Visual states in .NET MAUI button
+# Visual states in .NET MAUI Button
 
-The visual of the Button can be customized using `VisualStates`. The [button](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html) control contains the following five visual states:
+The visual of the Button can be customized using `VisualStates`. The [Button](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html) control contains the following five visual states:
 
 * Normal
 * Hovered
@@ -18,7 +18,7 @@ The visual of the Button can be customized using `VisualStates`. The [button](ht
 * Checked
 * Disabled
 
-N> The visual states [Checked](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html#Syncfusion_Maui_Toolkit_Buttons_SfButton_IsChecked) and Unchecked are only updated when enabling the [IsCheckable](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html#Syncfusion_Maui_Toolkit_Buttons_SfButton_IsCheckable) property in the button.
+N> The visual states [Checked](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html#Syncfusion_Maui_Toolkit_Buttons_SfButton_IsChecked) and Unchecked are only updated when enabling the [IsCheckable](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html#Syncfusion_Maui_Toolkit_Buttons_SfButton_IsCheckable) property in the Button.
 
 {% tabs %}
 {% highlight xaml %}
@@ -123,4 +123,4 @@ N> The visual states [Checked](https://help.syncfusion.com/cr/maui-toolkit/Syncf
 {% endhighlight %}
 {% endtabs %}
 
-![Visual State image of button](Images/visual-states/VisualStates.png)
+![Visual State image of Button](Images/visual-states/VisualStates.png)

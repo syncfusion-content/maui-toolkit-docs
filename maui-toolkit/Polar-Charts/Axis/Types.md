@@ -7,7 +7,7 @@ control: SfPolarChart
 documentation: ug
 ---
 
-# Types of axis in .NET MAUI polar chart
+# Types of axis in .NET MAUI Polar Chart
 
 Polar chart supports the following types of chart axis:
 
@@ -16,7 +16,7 @@ Polar chart supports the following types of chart axis:
 * DateTimeAxis
 * DateTimeCategoryAxis
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **polar chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/polar-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Polar Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/polar-charts/getting-started)** guide.
 
 ## Numerical axis
 

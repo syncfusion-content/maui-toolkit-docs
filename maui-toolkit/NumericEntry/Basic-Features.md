@@ -7,7 +7,7 @@ control: SfNumericEntry
 documentation: ug
 ---
 
-# Basic features in .NET MAUI numeric entry
+# Basic features in .NET MAUI Numeric Entry
 
 ## Setting placeholder text
 
@@ -53,11 +53,11 @@ sfNumericEntry.PlaceholderColor = Colors.Gray;
 {% endhighlight %}
 {% endtabs %}
 
-## Clear button visibility 
+## Clear Button visibility 
 
-The [ShowClearButton](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ShowClearButton) property is used to show or hide the clear button in the `NumericEntry`. By default, visibility of the clear button is enabled.
+The [ShowClearButton](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ShowClearButton) property is used to show or hide the clear Button in the `NumericEntry`. By default, visibility of the clear Button is enabled.
 
-N> The clear button appears only when the text box is focused and the `IsEditable` property value is set to **true**.
+N> The clear Button appears only when the text box is focused and the `IsEditable` property value is set to **true**.
 {% tabs %}
 {% highlight xaml %}
 
@@ -86,9 +86,9 @@ If IsEditable is false
 
 ![.NET MAUI Numeric Entry without Clear Button](GettingStarted_images/clearbutton_collapsed.png)
 
-## Clear button color
+## Clear Button color
 
-The [ClearButtonColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ClearButtonColor) property is used to customize the color of the clear button in the `NumericEntry`. By default, the clear button uses the control's default tint.
+The [ClearButtonColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ClearButtonColor) property is used to customize the color of the clear Button in the `NumericEntry`. By default, the clear Button uses the control's default tint.
 
 {% tabs %}
 {% highlight xaml %}
@@ -360,7 +360,7 @@ sfNumericEntry.FontAttributes = FontAttributes.Bold;
 
 ## ReturnType
 
-The `ReturnType` property specifies the return button (e.g., Next, Done, Go) of the keyboard. It helps manage the flow between multiple input fields by defining what happens when the action button is pressed.
+The `ReturnType` property specifies the return Button (e.g., Next, Done, Go) of the keyboard. It helps manage the flow between multiple input fields by defining what happens when the action Button is pressed.
 
 You can define the return key type of [Numeric Entry](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html) by using the ReturnType property.
 
@@ -426,9 +426,9 @@ sfNumericEntry.SelectionLength = 3;
 {% endhighlight %}
 {% endtabs %}
 
-## Clear button customization
+## Clear Button customization
 
-The [ClearButtonPath](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ClearButtonPath) property allows users to set the path for customizing the appearance of the [Numeric Entry](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html) clear button.
+The [ClearButtonPath](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ClearButtonPath) property allows users to set the path for customizing the appearance of the [Numeric Entry](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html) clear Button.
 
 {% tabs %}
 {% highlight xaml %}
