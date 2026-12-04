@@ -23,9 +23,9 @@ The [SelectionChanged](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Ma
  * [AddedItem] - Get the selected Chip from `Chip Group`.
  * [RemovedItem] - Get the previous selected or deselected Chip from `Chip Group`.
 
-N>  Currently, [Choice](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipsType.html#Syncfusion_Maui_Toolkit_Chips_SfChipsType_Choice) and [Filter](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipsType.html#Syncfusion_Maui_Toolkit_Chips_SfChipsType_Filter) types are only supported for `SelectionChanging` and `SelectionChanged` events.
+N> Currently, [Choice](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipsType.html#Syncfusion_Maui_Toolkit_Chips_SfChipsType_Choice) and [Filter](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipsType.html#Syncfusion_Maui_Toolkit_Chips_SfChipsType_Filter) types are only supported for `SelectionChanging` and `SelectionChanged` events.
 
-##  ChipClicked
+## ChipClicked
 
 The [ChipClicked](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_ChipClicked) event is triggered when a Chip clicked in the [Chip Group]. The event argument is type of `EventArgs`.
 
@@ -37,7 +37,7 @@ The [ItemRemoved](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.To
 
 N> The [ItemRemoved] event is supported only in the `Input` type.
 
-##  CloseButtonClicked
+## CloseButtonClicked
 
 The `CloseButtonClicked` event is triggered when the closed Button is clicked. The event argument is type of `EventArgs`.
 

@@ -42,8 +42,8 @@ T> Change the file extension (.jpg, .jpeg, or .png) to export in a different ima
 
 The exported image will be saved in different locations across platforms:
 
-* **Windows and Android** - The image is saved in the Pictures directory.
-* **macOS and iOS** - The image is saved in the Photos/Album directory.
+* **Windows and Android**: The image is saved in the Pictures directory.
+* **macOS and iOS**: The image is saved in the Photos/Album directory.
 
 ### Platform-specific permissions
 

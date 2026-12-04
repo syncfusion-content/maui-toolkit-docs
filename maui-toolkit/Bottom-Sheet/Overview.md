@@ -78,8 +78,8 @@ The following table summarizes the globalization support available in this contr
 ## Related controls
 
 - [Popup](https://help.syncfusion.com/maui-toolkit/popup/overview) for displaying overlay dialogs with customizable layouts.  
-- [NavigationDrawer](https://help.syncfusion.com/maui-toolkit/navigationdrawer/overview) for presenting content in sliding side panels.  
-- [TabView](https://help.syncfusion.com/maui-toolkit/tabview/overview) for organizing content into tabbed views with easy navigation.
+- [Navigation Drawer](https://help.syncfusion.com/maui-toolkit/navigationdrawer/overview) for presenting content in sliding side panels.  
+- [Tab View](https://help.syncfusion.com/maui-toolkit/tabview/overview) for organizing content into tabbed views with easy navigation.
 
 ## See also
 

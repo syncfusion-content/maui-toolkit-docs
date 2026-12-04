@@ -102,7 +102,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Import NumericUpDown namespace
+## Step 4: Import Numeric UpDown namespace
 
 Add the following namespace in your XAML or C#.
 {% tabs %}
@@ -118,7 +118,7 @@ using Syncfusion.Maui.Toolkit.NumericUpDown;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Add the NumericUpDown component
+## Step 5: Add the Numeric UpDown component
 
 The [Numeric UpDown](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html) control enables numeric input and automatically blocks any alphabetic characters.
 

@@ -9,7 +9,7 @@ documentation: ug
 
 # About Syncfusion .NET MAUI Time Picker control
 
-Syncfusion<sup>&reg;</sup> .NET MAUI Time Picker ([TimePicker](https://www.syncfusion.com/maui-controls/maui-timepicker)) control allows you to select the time and visualize its items inside a Popup or a drop-down UI element. The Time Picker also enables you to set time formats and customize its dialog appearance by configuring its header, footer, and more.
+Syncfusion<sup>&reg;</sup> .NET MAUI Time Picker ([Time Picker](https://www.syncfusion.com/maui-controls/maui-timepicker)) control allows you to select the time and visualize its items inside a Popup or a drop-down UI element. The Time Picker also enables you to set time formats and customize its dialog appearance by configuring its header, footer, and more.
 
 ![Interactions in .NET MAUI Time Picker.](images/overview/maui-time-picker-interactions.gif)
 
@@ -85,7 +85,7 @@ The following table summarizes the globalization support available in this contr
 ## Related controls
 
 - [Date Picker](https://help.syncfusion.com/maui-toolkit/datepicker/overview) for selecting Calendar dates.
-- [DateTime Picker](https://help.syncfusion.com/maui-toolkit/datetimepicker/overview) for combined date and time selection.
+- [Date Time Picker](https://help.syncfusion.com/maui-toolkit/datetimepicker/overview) for combined date and time selection.
 - [Calendar](https://help.syncfusion.com/maui-toolkit/calendar/overview) for browsing and selecting dates in month view.  
 
 ## See also

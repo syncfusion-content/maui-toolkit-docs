@@ -11,7 +11,7 @@ documentation: ug
 
 ## Set selected date and selected time to the date Time Picker
 
-The Date-Time Picker control allows you to select the date and time by using the [SelectedDate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDateTimePicker_SelectedDate) property in the [Date-Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html). The default value of the `SelectedDate` is the current date and time.
+The Date Time Picker control allows you to select the date and time by using the [SelectedDate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDateTimePicker_SelectedDate) property in the [Date Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html). The default value of the `SelectedDate` is the current date and time.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="2" %}
@@ -37,7 +37,7 @@ this.Content = dateTimePicker;
 
 ## Clear selection
 
-The .NET MAUI DateTimePicker provides clear selection support, allowing you to clear the selected date and time by setting the `SelectedDate` property to `null`.
+The .NET MAUI Date Time Picker provides clear selection support, allowing you to clear the selected date and time by setting the `SelectedDate` property to `null`.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}

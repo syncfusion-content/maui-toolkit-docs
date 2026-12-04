@@ -10,7 +10,7 @@ keywords: .net maui text input layout, syncfusion text input layout, text input 
 
 # Getting started with .NET MAUI Text Input Layout
 
-This section guides you through setting up and configuring a [Text Input Layout](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html) in your .NET MAUI application. Follow the steps below to add a basic TextInputLayout to your project.
+This section guides you through setting up and configuring a [Text Input Layout](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html) in your .NET MAUI application. Follow the steps below to add a basic Text Input Layout to your project.
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}
@@ -103,7 +103,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Import TextInputLayout namespace
+## Step 4: Import Text Input Layout namespace
 
 Add the following namespace in your XAML or C#.
 {% tabs %}
@@ -119,7 +119,7 @@ using Syncfusion.Maui.Toolkit.TextInputLayout;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Add the TextInputLayout component
+## Step 5: Add the Text Input Layout component
 
 ### Adding the .NET MAUI Text Input Layout control
 

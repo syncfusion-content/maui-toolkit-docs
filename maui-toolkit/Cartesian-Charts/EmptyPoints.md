@@ -45,9 +45,9 @@ The [EmptyPointMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui
 
 This property provides the following options:
 
-* **None** - Empty points are not rendered. This is the default behavior.
-* **Zero** - Empty points will be replaced with zero.
-* **Average** - Empty points will be replaced with the average value of the surrounding data points.
+* **None**: Empty points are not rendered. This is the default behavior.
+* **Zero**: Empty points will be replaced with zero.
+* **Average**: Empty points will be replaced with the average value of the surrounding data points.
 
 The following code example shows the [EmptyPointMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.EmptyPointMode.html) as [Zero](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.EmptyPointMode.html#Syncfusion_Maui_Toolkit_Charts_EmptyPointMode_Zero).
 

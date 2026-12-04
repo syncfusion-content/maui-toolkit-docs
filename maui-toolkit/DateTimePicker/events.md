@@ -11,11 +11,11 @@ documentation: ug
 
 ## Selection changed event
 
-The [SelectionChanged](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html#Syncfusion_Maui_Toolkit_Picker_SfPicker_SelectionChanged) event is used to notify when the date time selection is changed onto the view in the [Date-Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html).
+The [SelectionChanged](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html#Syncfusion_Maui_Toolkit_Picker_SfPicker_SelectionChanged) event is used to notify when the date time selection is changed onto the view in the [Date Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html).
 
 * `Sender`: This contains the `Date-Time Picker` object.
 
-* `EventArgs`: In the Date-Time Picker, the [DateTimePickerSelectionChangedEventArgs](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionChangedEventArgs.html) is used for this event, which holds the data of NewValue and OldValue.
+* `EventArgs`: In the Date Time Picker, the [DateTimePickerSelectionChangedEventArgs](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionChangedEventArgs.html) is used for this event, which holds the data of NewValue and OldValue.
 
     * [NewValue](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DatePickerSelectionChangedEventArgs.html#Syncfusion_Maui_Toolkit_Picker_DatePickerSelectionChangedEventArgs_NewValue) : Returns the new selected date and time.
     * [OldValue](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.DatePickerSelectionChangedEventArgs.html#Syncfusion_Maui_Toolkit_Picker_DatePickerSelectionChangedEventArgs_OldValue) : Returns the old selected date and time.
@@ -54,11 +54,11 @@ In `Date-Time Picker`, three events are used while the date Time Picker is in Di
 
 ### Opened event
 
-The [Opened](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_Opened) event occurs when the Picker Popup is opened in the [Date-Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html).
+The [Opened](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_Opened) event occurs when the Picker Popup is opened in the [Date Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html).
 
 * `Sender`: This contains the `Date-Time Picker` object.
 
-* `EventArgs`: In Date-Time Picker, `EventArgs` is used for this event.
+* `EventArgs`: In Date Time Picker, `EventArgs` is used for this event.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
@@ -83,11 +83,11 @@ private void OnDateTimePickerPopUpOpened(object sender, EventArgs e)
 
 ### Closing event
 
-The [Closing](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_Closing) event occurs when the Picker Popup is closing in the [Date-Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html).
+The [Closing](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_Closing) event occurs when the Picker Popup is closing in the [Date Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html).
 
 * `Sender`: This contains the `Date-Time Picker` object.
 
-* `EventArgs`: In Date-Time Picker, `CancelEventArgs` is used to describe the cancel event which holds the bool value.
+* `EventArgs`: In Date Time Picker, `CancelEventArgs` is used to describe the cancel event which holds the bool value.
 
     * `Cancel` : Indicating whether we should cancel the operation or not.
 
@@ -114,11 +114,11 @@ private void OnDateTimePickerPopUpClosing(object sender, CancelEventArgs e)
 
 ### Closed event
 
-The [Closed](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_Closed) event occurs when the Picker Popup is closed in the [Date-Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html).
+The [Closed](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_Closed) event occurs when the Picker Popup is closed in the [Date Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html).
 
 * `Sender`: This contains the `Date-Time Picker` object.
 
-* `EventArgs`: In Date-Time Picker, `EventArgs` is used for this event.
+* `EventArgs`: In Date Time Picker, `EventArgs` is used for this event.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
@@ -154,7 +154,7 @@ The `Date-Time Picker` footer view provides two events. These events are not app
 
 * `Sender`: This contains the `Date-Time Picker` object.
 
-* `EventArgs`: In Date-Time Picker, `EventArgs` is used for this event.
+* `EventArgs`: In Date Time Picker, `EventArgs` is used for this event.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
@@ -178,11 +178,11 @@ private void OnDateTimePickerOkButtonClicked(object sender, EventArgs e)
 
 ### CancelButtonClicked event
 
- The [CancelButtonClicked](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_CancelButtonClicked) event occurs when the cancel Button is clicked in the  Date Time Picker footer view. This event is not applicable when the footer view is not visible.
+ The [CancelButtonClicked](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_CancelButtonClicked) event occurs when the cancel Button is clicked in the Date Time Picker footer view. This event is not applicable when the footer view is not visible.
 
 * `Sender`: This contains the `Date-Time Picker` object.
 
-* `EventArgs`: In Date-Time Picker, `EventArgs` is used for this event.
+* `EventArgs`: In Date Time Picker, `EventArgs` is used for this event.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
@@ -208,7 +208,7 @@ private void OnDateTimePickerCancelButtonClicked(object sender, EventArgs e)
 
 ### SelectionChangedCommand
 
-The Date-Time Picker includes a built-in event called `SelectionChanged` that is triggered whenever the selection index in the Picker changes. This event can be invoked through the [SelectionChangedCommand](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDateTimePicker_SelectionChangedCommand), which passes the `DateTimePickerSelectionChangedEventArgs` as a parameter.
+The Date Time Picker includes a built-in event called `SelectionChanged` that is triggered whenever the selection index in the Picker changes. This event can be invoked through the [SelectionChangedCommand](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDateTimePicker_SelectionChangedCommand), which passes the `DateTimePickerSelectionChangedEventArgs` as a parameter.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
@@ -241,7 +241,7 @@ public class ViewModel
 
 ### AcceptCommand
 
-The Date-Time Picker includes a built-in event called `OkButtonClicked`, which is triggered when the confirm Button is tapped on the date Time Picker. This event can be invoked through the [AcceptCommand](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_AcceptCommand).
+The Date Time Picker includes a built-in event called `OkButtonClicked`, which is triggered when the confirm Button is tapped on the date Time Picker. This event can be invoked through the [AcceptCommand](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_AcceptCommand).
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
@@ -274,7 +274,7 @@ public class ViewModel
 
 ### DeclineCommand
 
-The Date-Time Picker includes a built-in event called `CancelButtonClicked`, which is triggered when the cancel Button is tapped on the date Time Picker. This event can be invoked through the [DeclineCommand](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_DeclineCommand).
+The Date Time Picker includes a built-in event called `CancelButtonClicked`, which is triggered when the cancel Button is tapped on the date Time Picker. This event can be invoked through the [DeclineCommand](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_DeclineCommand).
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}

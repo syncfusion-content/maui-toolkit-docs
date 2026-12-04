@@ -54,11 +54,11 @@ Follow the below instructions to use the dotnet CLI command to install the Syncf
 
       ![MAUI Package Entry ](images/packageentry.png)
 
-4. Run  [dotnet restore](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-restore?tabs=netcore2x) to install all dependencies and ensure that your project is ready.
+4. Run [dotnet restore](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-restore?tabs=netcore2x) to install all dependencies and ensure that your project is ready.
 
 ## Installation using package manager console
 
-The **Package Manager Console**  provides an efficient way to install the **Syncfusion.Maui.Toolkit NuGet package**. Follow these steps:
+The **Package Manager Console** provides an efficient way to install the **Syncfusion.Maui.Toolkit NuGet package**. Follow these steps:
 
 1. In Visual Studio, navigate to **Tools -> NuGet Package Manager -> Package Manager Console**.
 

@@ -196,7 +196,7 @@ public partial class MainPage : ContentPage
 
 ## Stroke
 
-The NumericEntry border color can be changed by using the [Stroke]() property. The default `Stroke` color is **Black**.
+The Numeric Entry border color can be changed by using the [Stroke]() property. The default `Stroke` color is **Black**.
 
 {% tabs %}
 {% highlight xaml %}

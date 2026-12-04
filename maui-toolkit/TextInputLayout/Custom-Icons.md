@@ -52,7 +52,7 @@ inputLayout.Content = new Entry();
 
 ![.NET MAUI Text Input Layout with Leading view.](images/CustomIcons/LeadingView.png)
 
-## Trailing  view
+## Trailing view
 
 A label can be added as a trailing icon for the input view by setting the [TrailingView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_TrailingView) property. It can be positioned either inside or outside the container of the input view by setting the [TrailingViewPosition](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_TrailingViewPosition) property. By default, it is positioned as [Inside](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.ViewPosition.html#Syncfusion_Maui_Toolkit_TextInputLayout_ViewPosition_Inside).
 
@@ -89,7 +89,7 @@ inputLayout.Content = new Entry();
 
 ## Leading and trailing view visibility customization
 
-The [ShowLeadingView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_ShowLeadingView) and [ShowTrailingView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_ShowTrailingView) properties in the TextInputLayout can be used to control the visibility of the leading and trailing views, respectively.
+The [ShowLeadingView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_ShowLeadingView) and [ShowTrailingView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_ShowTrailingView) properties in the Text Input Layout can be used to control the visibility of the leading and trailing views, respectively.
 
 {% tabs %}
 
@@ -129,4 +129,4 @@ inputLayout.ShowTrailingView = false;
 
 {% endtabs %}
 
-![Leading view and Trailing view in TextInputLayout.](images/CustomIcons/LeadTrailCust.png)
+![Leading view and Trailing view in Text Input Layout.](images/CustomIcons/LeadTrailCust.png)

@@ -78,7 +78,7 @@ vertical-align: top;
     font-weight: 500 !important;
     border: 0 !important;
     line-height: 20px;
-    margin-top:  7px;
+    margin-top: 7px;
     margin-bottom: 5px;
 }
 .category {

@@ -179,7 +179,7 @@ this.calendar.NavigationDirection = CalendarNavigationDirection.Horizontal;
 ![Month view Horizontal navigation direction in .NET MAUI Calendar.](images/date-navigation/maui-month-view-horizontal-direction.png)
 
 ## Show navigation arrows
-By using the `ShowNavigationArrows` property of the `Calendar`, you can navigate to the next or previous view of the Calendar without swiping.  By default, the value of [ShowNavigationArrows](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarHeaderView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarHeaderView_ShowNavigationArrows) is `true`.
+By using the `ShowNavigationArrows` property of the `Calendar`, you can navigate to the next or previous view of the Calendar without swiping. By default, the value of [ShowNavigationArrows](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarHeaderView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarHeaderView_ShowNavigationArrows) is `true`.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}

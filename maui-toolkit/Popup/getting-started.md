@@ -102,7 +102,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Import PullToRefresh namespace
+## Step 4: Import Pull-to-Refresh namespace
 
 Add the following namespace in your XAML or C#.
 {% tabs %}

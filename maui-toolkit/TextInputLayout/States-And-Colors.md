@@ -195,7 +195,7 @@ inputLayout.Content = new Entry();
 
 {% endtabs %}
 
-![Outlined container background in TextInputLayout](images/StatesAndColors/OutlinedContainerBackground.png)
+![Outlined container background in Text Input Layout](images/StatesAndColors/OutlinedContainerBackground.png)
 
 
 ## Customizing the text color of label

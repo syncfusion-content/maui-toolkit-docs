@@ -532,7 +532,7 @@ private void OnDataGridCellTapped(object sender, Syncfusion.Maui.DataGrid.DataGr
 
 ![.NET MAUI Popup with DataGrid ](Images/popup-positioning/show-maui-popup-when-grid-cell-tap.png)
 
-### Open Popup in ItemTapped event of List View
+### Open Popup in ItemTapped event of ListView
 
 The `Popup` allows opening it in the `ItemTapped` event of the `List View`.
 

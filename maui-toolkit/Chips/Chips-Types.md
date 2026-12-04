@@ -104,7 +104,7 @@ public class EmployeeViewModel : INotifyPropertyChanged
 Allows users to select a single Chip from a group of items. Selecting a Chip will automatically deselect the previously selected Chips. 
 
 Here, Add visual states to set ChipType to Choice.
-The following code illustrates how to get choice typed ChipGroup.
+The following code illustrates how to get choice typed Chip Group.
 
 {% tabs %}
 {% highlight xaml %}
@@ -255,7 +255,7 @@ Allows users to select more than one Chip in a group of Chips. The selected Chip
 This selection changes are notified by using [SelectionChanging](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_SelectionChanging) and [SelectionChanged](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_SelectionChanged) events.
 
 Here, Add visual states to set the ChipType to Filter.
-The following code illustrates how to get filter typed ChipGroup.
+The following code illustrates how to get filter typed Chip Group.
 
 {% tabs %}
 
@@ -377,7 +377,7 @@ Action type of [Chip Group](https://help.syncfusion.com/cr/maui-toolkit/Syncfusi
 
 The `Command` will execute only for action typed `Chip Group`.
 
-The following code illustrates how to get action typed ChipGroup.
+The following code illustrates how to get action typed Chip Group.
 
 {% tabs %}
 

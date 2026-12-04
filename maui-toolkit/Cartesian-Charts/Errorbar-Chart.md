@@ -212,9 +212,9 @@ The [HorizontalDirection](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion
 
 [ErrorBarDirection](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ErrorBarDirection.html) contains the following values:
 
-* `Both` -  It indicates the actual data point value along with a specific amount of positive and negative error values.
-* `Plus` -  It indicates the actual data point value along with a specific amount of positive error value.
-* `Minus` -  It indicates the actual data point value along with a specific amount of negative error value.
+* `Both` - It indicates the actual data point value along with a specific amount of positive and negative error values.
+* `Plus` - It indicates the actual data point value along with a specific amount of positive error value.
+* `Minus` - It indicates the actual data point value along with a specific amount of negative error value.
 
 The following code illustrates how to set the [HorizontalDirection](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ErrorBarSeries.html#Syncfusion_Maui_Toolkit_Charts_ErrorBarSeries_HorizontalDirection) and the [VerticalDirection](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ErrorBarSeries.html#Syncfusion_Maui_Toolkit_Charts_ErrorBarSeries_VerticalDirection) values to error bar chart.
 

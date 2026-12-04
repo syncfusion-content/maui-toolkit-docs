@@ -114,7 +114,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Import GridSplitter namespace
+## Step 4: Import Grid Splitter namespace
 
 Add the following namespace in your XAML or C# file.
 

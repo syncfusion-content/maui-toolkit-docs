@@ -23,9 +23,9 @@ Before installing Syncfusion® .NET MAUI Toolkit Agent Skills, ensure the follow
 
 ## Key benefits
 
-1. **Component Usage & API Knowledge** - Curated, Skill-based guidance that captures how to add, configure, and compose Syncfusion® .NET MAUI Toolkit components, including key properties, events, required NuGet packages, and common integration patterns.
-2. **Patterns & Best Practices** - Practical recommendations for API structures, MVVM data-binding approaches, and feature configuration workflows (for example sorting, and filtering for data components). All guidance is authored directly within the Skill file rather than being fetched from documentation.
-3. **Design-System Guidance** - Includes information related to themes, dark/light variants, and icon usage patterns across Syncfusion®.NET MAUI Toolkit components.
+1. **Component Usage & API Knowledge**: Curated, Skill-based guidance that captures how to add, configure, and compose Syncfusion® .NET MAUI Toolkit components, including key properties, events, required NuGet packages, and common integration patterns.
+2. **Patterns & Best Practices**: Practical recommendations for API structures, MVVM data-binding approaches, and feature configuration workflows (for example sorting, and filtering for data components). All guidance is authored directly within the Skill file rather than being fetched from documentation.
+3. **Design-System Guidance**: Includes information related to themes, dark/light variants, and icon usage patterns across Syncfusion®.NET MAUI Toolkit components.
 
 ## Installation
 
@@ -128,7 +128,7 @@ To learn more about the Skills CLI, refer [here](https://skills.sh/docs).
 Once skills are installed, the assistant can be used to generate and update Syncfusion® .NET MAUI Toolkit code for tasks such as:
 
 - "Add a Chips control with data binding, item templates, and selection handling."
-- "Create a date selection interface using DatePicker."
+- "Create a date selection interface using Date Picker."
 - "Apply the Material Dark theme to all Syncfusion® toolkit components."
 
 ## Skills CLI commands

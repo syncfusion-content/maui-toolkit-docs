@@ -1210,7 +1210,7 @@ This page lists the keys for each control and the element to which it is mapped 
     </tr>
 </table>
 
-## Pull-to-refresh
+## Pull-to-Refresh
 
 <table>
     <tr>

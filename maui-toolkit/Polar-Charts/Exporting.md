@@ -36,9 +36,9 @@ T> We can change the image formats in the above code by changing their extension
 
 The exported image will be saved in different locations across platforms:
 
-- **Windows and Android** – The image will be saved in the device's Pictures directory.
-- **iOS** – The image will be saved in the Photos/Album directory.
-- **macOS** – The image will be saved in the designated Pictures folder.
+- **Windows and Android**: The image will be saved in the device's Pictures directory.
+- **iOS**: The image will be saved in the Photos/Album directory.
+- **macOS**: The image will be saved in the designated Pictures folder.
 
 To save images on Android and Windows devices, enable file writing permissions in the device storage.
 

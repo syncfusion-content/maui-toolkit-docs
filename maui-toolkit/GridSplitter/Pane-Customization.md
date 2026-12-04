@@ -631,7 +631,7 @@ Content = gridSplitter;
 
 ### Collapse and expand panes programmatically
 
-You can collapse or expand panes using the GridSplitter methods.
+You can collapse or expand panes using the Grid Splitter methods.
 
 {% tabs %}
 {% highlight xaml %}
