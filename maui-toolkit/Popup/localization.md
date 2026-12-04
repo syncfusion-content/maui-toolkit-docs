@@ -7,9 +7,9 @@ control: SfPopup
 documentation: ug
 ---
 
-# Localization in .NET MAUI Popup (SfPopup)
+# Localization in .NET MAUI Popup
 
-Localization is the process of translating the application resources into different languages for specific cultures. The `SfPopup` can be localized by adding a `resource` file.
+Localization is the process of translating the application resources into different languages for specific cultures. The `Popup` can be localized by adding a `resource` file.
 
 ## Setting CurrentUICulture to the application
 

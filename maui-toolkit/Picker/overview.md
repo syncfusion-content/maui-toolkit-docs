@@ -7,22 +7,22 @@ control: SfPicker
 documentation: ug
 ---
 
-# About Syncfusion .NET MAUI Picker Control
+# About Syncfusion .NET MAUI Picker control
 
-Syncfusion® [.NET MAUI Picker](https://www.syncfusion.com/maui-controls/maui-picker) control allows you to select an item and visualize its items inside a popup or a drop-down UI element. It supports multiple-column layout, header, footer, and selection view customizations. It provides customization as a date picker, time picker, date-time picker, country picker, color picker, and more.
+Syncfusion® [.NET MAUI Picker](https://www.syncfusion.com/maui-controls/maui-picker) control allows you to select an item and visualize its items inside a Popup or a drop-down UI element. It supports multiple-column layout, header, footer, and selection view customizations. It provides customization as a Date Picker, Time Picker, Date-Time Picker, country Picker, color Picker, and more.
 
 ![Header view in .NET MAUI Picker.](images/overview/maui-header-view.png)
 
 ## Business use cases
 
 - Form-based applications that require selecting values such as country, category, or options from predefined lists.  
-- Scheduling and booking systems that use custom picker configurations for date, time, or combined inputs.  
+- Scheduling and booking systems that use custom Picker configurations for date, time, or combined inputs.  
 - Business applications that require multi-column selection for hierarchical or grouped data.  
 - Mobile applications that need user-friendly and customizable selection UI for various input scenarios. 
 
 ## Key features
 
-- **Header view** allows adding and customizing header text to provide context for the picker. 
+- **Header view** allows adding and customizing header text to provide context for the Picker. 
 
 - **Column header view** allows separating multiple columns with distinct headers for better clarity.
 
@@ -30,11 +30,11 @@ Syncfusion® [.NET MAUI Picker](https://www.syncfusion.com/maui-controls/maui-pi
 
 - **Selection view** allows showing the selected item in a configurable display area.  
 
-- **Picker mode** allows displaying the picker in popup or dialog mode with flexible positioning.
+- **Picker mode** allows displaying the Picker in Popup or dialog mode with flexible positioning.
 
 - **User interaction** allows selecting items through tap and scroll gestures.  
 
-- **Item template support** allows customizing how items are displayed within the picker. 
+- **Item template support** allows customizing how items are displayed within the Picker. 
  
 
 ## Globalization
@@ -90,7 +90,7 @@ The following table summarizes the globalization support available in this contr
 - [Time Picker](https://help.syncfusion.com/maui-toolkit/timepicker/overview) for time selection.
 - [DateTime Picker](https://help.syncfusion.com/maui-toolkit/datetimepicker/overview) for combined date/time input.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/picker/getting-started) shows a step‑by‑step guide to begin using the Picker control.  
 - [Mode](https://help.syncfusion.com/maui-toolkit/picker/picker-mode) explains how to choose between default, dialog, or custom display styles.  

@@ -7,7 +7,7 @@ control: General
 documentation: UG
 ---
 
-# Applying Themes in MAUI Toolkit Controls
+# Applying themes in MAUI Toolkit controls
 
 Syncfusion<sup>®</sup> themes enable a uniform look and feel across all Syncfusion<sup>®</sup> controls. This guide provides information on how to apply and customize themes in your applications.
 

@@ -7,13 +7,13 @@ control: SfTabView
 documentation: UG
 ---
 
-# Center Button Customization in .NET MAUI Tab View
+# Center Button customization in .NET MAUI Tab View
 
-This section explains how to enable and customize the center button in .NET MAUI [Tab View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html).
+This section explains how to enable and customize the center Button in .NET MAUI [Tab View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html).
 
-## Enable the center button 
+## Enable the center Button 
 
-You can enable the center button in Tab View by setting the [IsCenterButtonEnabled](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_IsCenterButtonEnabled) property to `True.`
+You can enable the center Button in Tab View by setting the [IsCenterButtonEnabled](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_IsCenterButtonEnabled) property to `True.`
 
 {% tabs %}
 
@@ -37,9 +37,9 @@ public MainPage()
 
 {% endtabs %}
 
-## Customize the center button
+## Customize the center Button
 
-You can customize the center button using the properties of [CenterButtonSettings](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html). The following properties are used to customize the view of the center button: [Background](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_Background), [Stroke](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_Stroke), [StrokeThickness](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_StrokeThickness), [CornerRadius](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_CornerRadius), [TextColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_TextColor), [Height](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_Height), [Title](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_Title), [FontAttributes](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_FontAttributes), [FontFamily](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_FontFamily), [FontSize](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_FontSize), [Width](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_Width), [ImageSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_ImageSource), [ImageSize](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_ImageSize), and [DisplayMode.](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_DisplayMode)
+You can customize the center Button using the properties of [CenterButtonSettings](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html). The following properties are used to customize the view of the center Button: [Background](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_Background), [Stroke](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_Stroke), [StrokeThickness](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_StrokeThickness), [CornerRadius](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_CornerRadius), [TextColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_TextColor), [Height](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_Height), [Title](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_Title), [FontAttributes](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_FontAttributes), [FontFamily](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_FontFamily), [FontSize](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_FontSize), [Width](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_Width), [ImageSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_ImageSource), [ImageSize](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_ImageSize), and [DisplayMode.](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.CenterButtonSettings.html#Syncfusion_Maui_Toolkit_TabView_CenterButtonSettings_DisplayMode)
 
 {% tabs %}
 
@@ -81,11 +81,11 @@ public MainPage()
 
 {% endtabs %}
 
-![Customize the center button](images/CenterButton-Customizaton.jpg) 
+![Customize the center Button](images/CenterButton-Customizaton.jpg) 
 
 ## CenterButtonTapped event
 
-When the center button is tapped, the [CenterButtonTapped](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_CenterButtonTapped) event occurs. Using this event, we can set alert messages.
+When the center Button is tapped, the [CenterButtonTapped](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_CenterButtonTapped) event occurs. Using this event, we can set alert messages.
 
 {% tabs %}
 

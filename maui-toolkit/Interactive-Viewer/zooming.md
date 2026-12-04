@@ -7,7 +7,7 @@ control: SfInteractiveViewer
 documentation: ug
 ---
 
-# Zoom and Pan in .NET MAUI Interactive Viewer
+# Zoom and pan in .NET MAUI Interactive Viewer
 
 The [`.NET MAUI Interactive Viewer`](https://www.syncfusion.com/maui-controls/maui-interactive-viewer) provides intuitive zoom and pan support, allowing users to explore content in greater detail and navigate seamlessly across large or complex views.
 
@@ -136,7 +136,7 @@ this.Content = interactiveViewer;
 {% endtabs %}
 
 
-## Enable Pan
+## Enable pan
 
 Use the [`IsPanEnabled`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.InteractiveViewer.SfInteractiveViewer.html#Syncfusion_Maui_Toolkit_InteractiveViewer_SfInteractiveViewer_IsPanEnabled) property to enable or disable panning in the Interactive Viewer. By default, the `IsPanEnabled` property is set to `true`.
 

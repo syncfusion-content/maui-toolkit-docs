@@ -7,11 +7,11 @@ control: SfDatePicker
 documentation: ug
 ---
 
-# About Syncfusion .NET MAUI Date Picker Control
+# About Syncfusion .NET MAUI Date Picker control
 
-Syncfusion<sup>&reg;</sup> .NET MAUI Date Picker ([SfDatePicker](https://www.syncfusion.com/maui-controls/maui-datepicker)) control allows you to select a date and visualize its items inside a popup or a drop-down UI element. The Date Picker also enables you to set date ranges and formats and customize its dialog appearance by configuring its header, footer, and more.
+Syncfusion<sup>&reg;</sup> .NET MAUI Date Picker ([DatePicker](https://www.syncfusion.com/maui-controls/maui-datepicker)) control allows you to select a date and visualize its items inside a Popup or a drop-down UI element. The Date Picker also enables you to set date ranges and formats and customize its dialog appearance by configuring its header, footer, and more.
 
-![Picker interactions in .NET MAUI Date picker.](images/overview/maui-date-picker-interactions.gif) 
+![Picker interactions in .NET MAUI Date Picker.](images/overview/maui-date-picker-interactions.gif) 
 
 ## Business use cases
 
@@ -22,7 +22,7 @@ Syncfusion<sup>&reg;</sup> .NET MAUI Date Picker ([SfDatePicker](https://www.syn
 
 ## Key features
 
-- **Header view support** allows displaying and customizing header text to provide context in the date picker dialog.  
+- **Header view support** allows displaying and customizing header text to provide context in the Date Picker dialog.  
 
 
 - **Column header view support** allows showing predefined or custom column headers for better readability of date elements. 
@@ -33,7 +33,7 @@ Syncfusion<sup>&reg;</sup> .NET MAUI Date Picker ([SfDatePicker](https://www.syn
 
 - **Date format support** allows representing selected dates using predefined string formats.  
 
-- **Picker mode options** allow displaying the picker in popup or dialog mode with flexible positioning. 
+- **Picker mode options** allow displaying the Picker in Popup or dialog mode with flexible positioning. 
 
 - **Date restriction support** allows limiting selection within minimum and maximum date ranges.  
 
@@ -90,7 +90,7 @@ The following table summarizes the globalization support available in this contr
 - [DateTime Picker](https://help.syncfusion.com/maui-toolkit/datetimepicker/overview) for combined date and time selection.
 - [Time Picker](https://help.syncfusion.com/maui-toolkit/timepicker/overview) for selecting specific times.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/datepicker/getting-started) shows a step‑by‑step guide to begin using the Date Picker control.  
 - [Formatting](https://help.syncfusion.com/maui-toolkit/datepicker/formatting) explains how to configure how date values are displayed.  

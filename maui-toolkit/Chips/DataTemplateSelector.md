@@ -9,11 +9,11 @@ documentation: ug
 
 # DataTemplateSelector in .NET MAUI Chips
 
-You can customize the appearance of each chip with different templates based on specific constraints using the `DataTemplateSelector`.
+You can customize the appearance of each Chip with different templates based on specific constraints using the `DataTemplateSelector`.
 
 ## Create and initialize business models 
 
-Define a simple model class ChipModel with fields Text, CanSelect, ImageSource, and populate chip model in ViewModel.
+Define a simple model class ChipModel with fields Text, CanSelect, ImageSource, and populate Chip model in ViewModel.
 
 {% tabs %}
 
@@ -52,7 +52,7 @@ public class ChipModel
 
 ### Create a data template selector
 
-Create a custom class by inheriting `DataTemplateSelector`, and override the `OnSelectTemplate` method to return the `DataTemplate` for that item. At runtime, the SfChipGroup invokes the `OnSelectTemplate` method for each item and passes the data object as parameter.
+Create a custom class by inheriting `DataTemplateSelector`, and override the `OnSelectTemplate` method to return the `DataTemplate` for that item. At runtime, the Chip Group invokes the `OnSelectTemplate` method for each item and passes the data object as parameter.
 
 {% tabs %}
 {% highlight c# %}
@@ -73,7 +73,7 @@ public class ChipDataTemplateSelector : DataTemplateSelector
 
 ### Applying the data template selector
 
-Assign the already defined `DataTemplateSelector` to the [ItemTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_ItemTemplate) of the SfChipGroup in either XAML or C#.
+Assign the already defined `DataTemplateSelector` to the [ItemTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_ItemTemplate) of the Chip Group in either XAML or C#.
 
 {% tabs %}
 {% highlight xaml %}
@@ -136,4 +136,4 @@ this.Content = chipGroup;
 {% endhighlight %}
 {% endtabs %}
 
-![DataTemplateSelector support for SfChipGroup in .NET MAUI](images\customization-images/datatemplateselector.png)
+![DataTemplateSelector support for Chip Group in .NET MAUI](images\customization-images/datatemplateselector.png)

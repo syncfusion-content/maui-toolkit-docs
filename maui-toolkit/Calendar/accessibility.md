@@ -11,7 +11,7 @@ documentation: ug
 
 Enhance .NET MAUI Calendar's accessibility with a user-friendly design, ensuring inclusive features for seamless navigation and usability for all users. Please find the table of elements along with their formats and examples.
 
-## Month View
+## Month view
 
 <table>
 <tr>
@@ -40,17 +40,17 @@ Enhance .NET MAUI Calendar's accessibility with a user-friendly design, ensuring
 <td>Forward</td>
 </tr>
 <tr>
-<td>Today button</td>
+<td>Today Button</td>
 <td>string</td>
 <td>Today</td>
 </tr>
 <tr>
-<td>OK button</td>
+<td>OK Button</td>
 <td>string</td>
 <td>OK</td>
 </tr>
 <tr>
-<td>Cancel button</td>
+<td>Cancel Button</td>
 <td>string</td>
 <td>Cancel</td>
 </tr>
@@ -88,7 +88,7 @@ Enhance .NET MAUI Calendar's accessibility with a user-friendly design, ensuring
 
 ![Month view accessibility in .NET MAUI Calendar.](images/accessibility/maui-month-view-accessibility.png)
 
-## Year View
+## Year view
 
 <table>
 <tr>
@@ -115,7 +115,7 @@ Enhance .NET MAUI Calendar's accessibility with a user-friendly design, ensuring
 
 ![Year view accessibility in .NET MAUI Calendar.](images/accessibility/maui-year-view-accessibility.png)
 
-## Decade View
+## Decade view
 
 <table>
 <tr>
@@ -142,7 +142,7 @@ Enhance .NET MAUI Calendar's accessibility with a user-friendly design, ensuring
 
 ![Decade view accessibility in .NET MAUI Calendar.](images/accessibility/maui-decade-view-accessibility.png)
 
-## Century View
+## Century view
 
 <table>
 <tr>

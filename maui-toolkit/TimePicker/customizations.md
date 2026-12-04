@@ -11,13 +11,13 @@ documentation: ug
 
 The [.NET MAUI Time Picker](https://www.syncfusion.com/maui-controls/maui-timepicker) header, column header, footer, and selection views can be customized.
 
-## Header Customization
+## Header customization
 
-Customize the time picker header by using the `HeaderView` property of the `SfTimePicker`.
+Customize the Time Picker header by using the `HeaderView` property of the `Time Picker`.
 
 ### Set the header text
 
-The SfTimePicker control allows you to add the header text by setting the [Text](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html#Syncfusion_Maui_Toolkit_Picker_PickerHeaderView_Text) property in the [PickerHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html). To enable the header view, set the [Height](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html#Syncfusion_Maui_Toolkit_Picker_PickerHeaderView_Height) property of the [PickerHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html) to a value greater than 0. The default value of the `Height` property is 0.
+The Time Picker control allows you to add the header text by setting the [Text](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html#Syncfusion_Maui_Toolkit_Picker_PickerHeaderView_Text) property in the [PickerHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html). To enable the header view, set the [Height](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html#Syncfusion_Maui_Toolkit_Picker_PickerHeaderView_Height) property of the [PickerHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html) to a value greater than 0. The default value of the `Height` property is 0.
 
 {% tabs %}
 
@@ -46,11 +46,11 @@ this.Content = TimePicker;
 
 {% endtabs %}
 
-![Set header text in .NET MAUI Time picker.](images/customizations/maui-time-picker-set-header-text.png)
+![Set header text in .NET MAUI Time Picker.](images/customizations/maui-time-picker-set-header-text.png)
 
 ### Set the divider color
 
-The SfTimePicker control allows you to customize the header divider color by setting the [DividerColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html#Syncfusion_Maui_Toolkit_Picker_PickerHeaderView_DividerColor) property of the [PickerHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html).
+The Time Picker control allows you to customize the header divider color by setting the [DividerColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html#Syncfusion_Maui_Toolkit_Picker_PickerHeaderView_DividerColor) property of the [PickerHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html).
 
 {% tabs %}
 
@@ -78,7 +78,7 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Set header divider color in .NET MAUI Time picker.](images/customizations/maui-time-picker-set-header-divider-color.png)
+![Set header divider color in .NET MAUI Time Picker.](images/customizations/maui-time-picker-set-header-divider-color.png)
 
 ### Customization of the header
 
@@ -119,15 +119,15 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Custom header in .NET MAUI Time picker.](images/customizations/maui-time-picker-custom-header.png)
+![Custom header in .NET MAUI Time Picker.](images/customizations/maui-time-picker-custom-header.png)
 
-## Column Header Customization
+## Column header customization
 
-Customize the time picker column header by using the `ColumnHeaderView` property of the `SfTimePicker`.
+Customize the Time Picker column header by using the `ColumnHeaderView` property of the `Time Picker`.
 
 ### Set the custom column header
 
-The [SfTimePicker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html) provides a custom text to its column header by setting the [ColumnHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_ColumnHeaderView) property of the [SfTimePicker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html). It contains [HourHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_HourHeaderText), [MinuteHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_MinuteHeaderText), [SecondHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_SecondHeaderText), [MilliSecondHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_MilliSecondHeaderText), and [MeridiemHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_MeridiemHeaderText) properties of the [TimePickerColumnHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html). The default value of the [HourHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_HourHeaderText) property is "Hour", [MinuteHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_MinuteHeaderText) is "Minute", [SecondHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_SecondHeaderText) is "Second", [MilliSecondHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_MilliSecondHeaderText) is "MilliSecond", and [MerdiemHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_MeridiemHeaderText) is "string.Empty".
+The [Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html) provides a custom text to its column header by setting the [ColumnHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_ColumnHeaderView) property of the [Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html). It contains [HourHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_HourHeaderText), [MinuteHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_MinuteHeaderText), [SecondHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_SecondHeaderText), [MilliSecondHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_MilliSecondHeaderText), and [MeridiemHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_MeridiemHeaderText) properties of the [TimePickerColumnHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html). The default value of the [HourHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_HourHeaderText) property is "Hour", [MinuteHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_MinuteHeaderText) is "Minute", [SecondHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_SecondHeaderText) is "Second", [MilliSecondHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_MilliSecondHeaderText) is "MilliSecond", and [MerdiemHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_MeridiemHeaderText) is "string.Empty".
 
 {% tabs %}
 
@@ -163,11 +163,11 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Set Column header text in .NET MAUI Time picker.](images/customizations/maui-time-picker-set-column-header-text.png)
+![Set Column header text in .NET MAUI Time Picker.](images/customizations/maui-time-picker-set-column-header-text.png)
 
 ### Set the divider color
 
-The SfTimePicker control allows you to customize the column header divider color by setting the [DividerColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_DividerColor) property of the [TimePickerColumnHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html).
+The Time Picker control allows you to customize the column header divider color by setting the [DividerColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_DividerColor) property of the [TimePickerColumnHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html).
 
 {% tabs %}
 
@@ -195,7 +195,7 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Set column header divider in .NET MAUI Time picker.](images/customizations/maui-time-picker-set-column-header-divider-color.png)
+![Set column header divider in .NET MAUI Time Picker.](images/customizations/maui-time-picker-set-column-header-divider-color.png)
 
 ### Customization of the column header
 
@@ -236,15 +236,15 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Custom column header in .NET MAUI Time picker.](images/customizations/maui-time-picker-custom-column-header.png)
+![Custom column header in .NET MAUI Time Picker.](images/customizations/maui-time-picker-custom-column-header.png)
 
-## Footer Customization
+## Footer customization
 
-Customize the time picker footer view by using the `FooterView` property of the`SfTimePicker`.
+Customize the Time Picker footer view by using the `FooterView` property of the`Time Picker`.
 
-### Set the footer with Ok and Cancel button customizations
+### Set the footer with ok and cancel Button customizations
 
-In the SfTimePicker control, validation buttons (OK and Cancel) can be customized by setting the [OkButtonText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_OkButtonText) and [CancelButtonText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_CancelButtonText) properties of the [PickerFooterView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html). It allows you to confirm or cancel the selected time. The `OkButtonText` can be enabled using the [ShowOkButton](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_ShowOkButton) property in the [PickerFooterView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html).
+In the Time Picker control, validation buttons (OK and Cancel) can be customized by setting the [OkButtonText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_OkButtonText) and [CancelButtonText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_CancelButtonText) properties of the [PickerFooterView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html). It allows you to confirm or cancel the selected time. The `OkButtonText` can be enabled using the [ShowOkButton](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_ShowOkButton) property in the [PickerFooterView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html).
 The Default value of the [OkButtonText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_OkButtonText) property is "OK", and [CancelButtonText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_CancelButtonText) is "Cancel". To enable the footer view, set the [Height](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_Height) property of the [PickerFooterView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html) to a value greater than 0. The default value of the `Height` property is 0.
 
 {% tabs %}
@@ -276,11 +276,11 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Set footer text in .NET MAUI Time picker.](images/customizations/maui-time-picker-set-footer-text.png)
+![Set footer text in .NET MAUI Time Picker.](images/customizations/maui-time-picker-set-footer-text.png)
 
 ### Set the divider color
 
-The SfTimePicker control allows you to customize the footer divider color by setting the [DividerColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_DividerColor) property of the [PickerFooterView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html).
+The Time Picker control allows you to customize the footer divider color by setting the [DividerColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_DividerColor) property of the [PickerFooterView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html).
 
 {% tabs %}
 
@@ -308,7 +308,7 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Set divider color in .NET MAUI Time picker.](images/customizations/maui-time-picker-set-footer-divider-color.png)
+![Set divider color in .NET MAUI Time Picker.](images/customizations/maui-time-picker-set-footer-divider-color.png)
 
 ### Customization of the footer
 
@@ -349,15 +349,15 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Custom footer .NET MAUI Time picker.](images/customizations/maui-time-picker-custom-footer.png)
+![Custom footer .NET MAUI Time Picker.](images/customizations/maui-time-picker-custom-footer.png)
 
-## Selection View Customization
+## Selection view customization
 
-Customize the time picker selection view by using the `SelectionView` property of the `SfTimePicker`.
+Customize the Time Picker selection view by using the `SelectionView` property of the `Time Picker`.
 
 ### Set the selection view
 
-In the SfTimePicker control, the corner radius, stroke, and padding can be customized by setting the [CornerRadius](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionView.html#Syncfusion_Maui_Toolkit_Picker_PickerSelectionView_CornerRadius), [Stroke](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionView.html#Syncfusion_Maui_Toolkit_Picker_PickerSelectionView_Stroke), and [Padding](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionView.html#Syncfusion_Maui_Toolkit_Picker_PickerSelectionView_Padding) properties in the [PickerSelectionView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionView.html).
+In the Time Picker control, the corner radius, stroke, and padding can be customized by setting the [CornerRadius](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionView.html#Syncfusion_Maui_Toolkit_Picker_PickerSelectionView_CornerRadius), [Stroke](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionView.html#Syncfusion_Maui_Toolkit_Picker_PickerSelectionView_Stroke), and [Padding](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionView.html#Syncfusion_Maui_Toolkit_Picker_PickerSelectionView_Padding) properties in the [PickerSelectionView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerSelectionView.html).
 
 {% tabs %}
 
@@ -388,11 +388,11 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Custom selection shape in .NET MAUI Time picker.](images/customizations/maui-time-picker-custom-selection-shape.png)
+![Custom selection shape in .NET MAUI Time Picker.](images/customizations/maui-time-picker-custom-selection-shape.png)
 
 ### Customization of the selected item
 
-Customize the selected view text style of the `Time Picker` using the [SelectedTextStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_SelectedTextStyle) property of the [SfTimePicker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html).
+Customize the selected view text style of the `Time Picker` using the [SelectedTextStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_SelectedTextStyle) property of the [Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html).
 
 {% tabs %}
 
@@ -424,11 +424,11 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Custom Selection view in .NET MAUI Time picker.](images/customizations/maui-time-picker-custom-selection-view.png)
+![Custom Selection view in .NET MAUI Time Picker.](images/customizations/maui-time-picker-custom-selection-view.png)
 
 ### Set selected time to the Time Picker
 
-The SfTimePicker control allows you to select the time using the [SelectedTime](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_SelectedTime) property in the [SfTimePicker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html). The default value of the `SelectedTime` is the current time.
+The Time Picker control allows you to select the time using the [SelectedTime](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_SelectedTime) property in the [Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html). The default value of the `SelectedTime` is the current time.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="2" %}
@@ -450,7 +450,7 @@ this.Content = picker;
 {% endhighlight %}  
 {% endtabs %}
 
-   ![Set Selected time in .NET MAUI Time picker.](images/getting-started/maui-time-picker-set-selected-time.png)
+   ![Set Selected time in .NET MAUI Time Picker.](images/getting-started/maui-time-picker-set-selected-time.png)
 
 ### Clear selection
 
@@ -471,7 +471,7 @@ The .NET MAUI TimePicker provides clear selection support, allowing you to clear
 
 ## Column divider color
 
-Customize the column divider color using the [ColumnDividerColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_ColumnDividerColor) property in [SfPicker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html).
+Customize the column divider color using the [ColumnDividerColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_ColumnDividerColor) property in [Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html).
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}
@@ -490,4 +490,4 @@ this.Content = picker;
 {% endhighlight %}
 {% endtabs %}
 
-![Time picker coloumn divider color in .NET MAUI Time picker.](images/customizations/maui-time-picker-column-divider-color.png)
+![Time Picker coloumn divider color in .NET MAUI Time Picker.](images/customizations/maui-time-picker-column-divider-color.png)

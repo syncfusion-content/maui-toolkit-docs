@@ -8,13 +8,13 @@ documentation: ug
 keywords: .net maui cartesian chart tick lines, .net maui cartesian chart tick customization, .net maui cartesian chart tickline guide, syncfusion maui cartesian chart tick lines, cartesian chart tick lines maui, .net maui cartesian chart axis tick lines, customize tick lines .net maui cartesian chart.
 ---
 
-# Tick Lines in .NET MAUI Cartesian Chart
+# Tick lines in .NET MAUI Cartesian Chart
 
 Tick lines are the small lines which are drawn on the axis line representing the axis labels. Tick lines will be drawn outside of the axis by default.
 
 Minor tick lines can also be added to the axis by defining the [MinorTicksPerInterval](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.RangeAxisBase.html#Syncfusion_Maui_Toolkit_Charts_RangeAxisBase_MinorTicksPerInterval) property, of type `int` with a default value of `0`. This property is available on axes derived from [RangeAxisBase](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.RangeAxisBase.html) and will add the minor tick lines to every interval based on the value.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCartesianChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Cartesian Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started)** guide.
 
 N> For the category axis, minor tick lines are not applicable because it is rendered based on index positions.
 

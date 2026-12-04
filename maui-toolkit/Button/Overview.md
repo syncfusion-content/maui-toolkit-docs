@@ -7,11 +7,11 @@ control: SfButton
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Button Control
+# About Syncfusion® .NET MAUI Button control
 
-The Syncfusion<sup>&reg;</sup> [.NET MAUI Button](https://www.syncfusion.com/maui-controls/maui-button) is a custom button control with UI customization. Set icons, background images, and corner edge radii and customize the appearance for different visual states using the visual state manager.
+The Syncfusion<sup>&reg;</sup> [.NET MAUI Button](https://www.syncfusion.com/maui-controls/maui-button) is a custom Button control with UI customization. Set icons, background images, and corner edge radii and customize the appearance for different visual states using the visual state manager.
 
-   ![Overview image of SfButton](Images/overview/Overview.png)
+   ![Overview image of Button](Images/overview/Overview.png)
 
 ## Business use cases
 
@@ -22,9 +22,9 @@ The Syncfusion<sup>&reg;</sup> [.NET MAUI Button](https://www.syncfusion.com/mau
 
 ## Key features
 
-- **Multiple button styles** allow creating outline, flat, circle, and icon buttons based on UI requirements.  
-- **Background image support** enables displaying images as button backgrounds for enhanced visual design.  
-- **Custom content support** allows embedding text, images, or other UI elements inside the button.  
+- **Multiple Button styles** allow creating outline, flat, circle, and icon buttons based on UI requirements.  
+- **Background image support** enables displaying images as Button backgrounds for enhanced visual design.  
+- **Custom content support** allows embedding text, images, or other UI elements inside the Button.  
 - **Visual state customization** enables modifying appearance for different states such as normal, pressed, and disabled using the Visual State Manager.  
 
 ## Globalization
@@ -80,10 +80,10 @@ The following table summarizes the globalization support available in this contr
 - [Segmented Control](https://help.syncfusion.com/maui-toolkit/segmented-control/overview) for choosing one option from a set of grouped buttons.
 - [Text Input Layout](https://help.syncfusion.com/maui-toolkit/textinputlayout/overview) for structured form fields with labels and validation.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/button/getting-started) shows how to begin using the Button control step by step.  
-- [Customization](https://help.syncfusion.com/maui-toolkit/button/customization) shows how to customize button appearance and styles.  
+- [Customization](https://help.syncfusion.com/maui-toolkit/button/customization) shows how to customize Button appearance and styles.  
 - [Visual States](https://help.syncfusion.com/maui-toolkit/button/visual-states) explains how to configure visual states and interactions. 
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready-made UI examples.
 

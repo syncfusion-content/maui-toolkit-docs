@@ -7,13 +7,13 @@ control: SfExpander
 documentation: ug
 ---
 
-# Appearance in .NET MAUI Expander (SfExpander)
+# Appearance in .NET MAUI Expander
 
-The .NET MAUI SfExpander comes with built-in support for customizing the appearance of the header.
+The .NET MAUI Expander comes with built-in support for customizing the appearance of the header.
 
 ## Header icon position 
 
-The `SfExpander` allows you to customize the position of the header icon by using the `HeaderIconPosition` property. By default, the header icon position is `End`.
+The `Expander` allows you to customize the position of the header icon by using the `HeaderIconPosition` property. By default, the header icon position is `End`.
 
 {% tabs %}
 {% highlight xaml hl_lines="8 26 56 83" %}
@@ -356,7 +356,7 @@ public partial class MainPage : ContentPage
 
 ## Header background color customization
 
-The `SfExpander` allows you to customize the background color of the expander header by using the `HeaderBackground` property.
+The `Expander` allows you to customize the background color of the Expander header by using the `HeaderBackground` property.
 
 {% tabs %}
 {% highlight xaml hl_lines="8 81" %}
@@ -697,7 +697,7 @@ public partial class MainPage : ContentPage
 
 ## Icon color customization
 
-The `SfExpander` allows you to customize the color of the expander icon by using the `HeaderIconColor` property.
+The `Expander` allows you to customize the color of the Expander icon by using the `HeaderIconColor` property.
 
 {% tabs %}
 {% highlight xaml hl_lines="8 26 56 83" %}
@@ -1038,9 +1038,9 @@ public partial class MainPage : ContentPage
 
 ![Syncfusion .NET MAUI Expander Header Icon Color customization](Images/appearance/maui-expander-header-iconcolor.png) 
 
-## Visual State Manager
+## Visual state manager
 
-The appearance of the `SfExpander` can be customized using the following `VisualStates`:
+The appearance of the `Expander` can be customized using the following `VisualStates`:
 
 * Expanded
 * Collapsed

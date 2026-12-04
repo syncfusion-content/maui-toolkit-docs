@@ -9,7 +9,7 @@ documentation: ug
 
 # Localization in .NET MAUI Calendar control
 
-By default, the calendar control supports US English localizations. You can change to other languages by adding the `Globalization` namespace to your application.
+By default, the Calendar control supports US English localizations. You can change to other languages by adding the `Globalization` namespace to your application.
 
 ## Setting CurrentUICulture to the application
 

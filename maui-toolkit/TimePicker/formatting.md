@@ -68,4 +68,4 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Formatting in .NET MAUI Time picker.](images/formatting/maui-time-picker-formatting.png)
+![Formatting in .NET MAUI Time Picker.](images/formatting/maui-time-picker-formatting.png)

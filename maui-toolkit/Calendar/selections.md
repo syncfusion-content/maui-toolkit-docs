@@ -8,12 +8,12 @@ documentation: ug
 ---
 
 # Selections in .NET MAUI Calendar control
-The Selection mode is specified in the Calendar property enumeration. You can select the dates by tapping the cell in the calendar. `SfCalendar` provides three types of modes such as `Single`, `Multiple`, and `Range` Selection. The default [SelectionMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_SelectionMode) is Single, which allows the user to select only one date at a time.
+The Selection mode is specified in the Calendar property enumeration. You can select the dates by tapping the cell in the Calendar. `Calendar` provides three types of modes such as `Single`, `Multiple`, and `Range` Selection. The default [SelectionMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_SelectionMode) is Single, which allows the user to select only one date at a time.
 
->**NOTE** You can select the cells in the Year, Decade, and Century views in the calendar only when the `AllowViewNavigation` property is set to false.
+>**NOTE** You can select the cells in the Year, Decade, and Century views in the Calendar only when the `AllowViewNavigation` property is set to false.
 
 ## Single selection
-The `Single` selection can be performed in the Calendar by setting the `CalendarSelectionMode` property to `Single`. In this selection, you can select a single date at a time from the calendar.
+The `Single` selection can be performed in the Calendar by setting the `CalendarSelectionMode` property to `Single`. In this selection, you can select a single date at a time from the Calendar.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -43,7 +43,7 @@ Eg:
 
 
 ## Multiple selection
-The `Multiple` selection can be performed in the Calendar by setting the `CalendarSelectionMode` property to `Multiple`. In this selection, you can select multiple dates from the calendar. If you want to remove the selected cell, click the same cell again.
+The `Multiple` selection can be performed in the Calendar by setting the `CalendarSelectionMode` property to `Multiple`. In this selection, you can select multiple dates from the Calendar. If you want to remove the selected cell, click the same cell again.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -65,7 +65,7 @@ this.calendar.SelectionMode = CalendarSelectionMode.Multiple;
 
 
 ## Range selection
-The `Range` selection can be performed in the Calendar by setting the `CalendarSelectionMode` property to `Range`. In this Selection, you can able to select a range of dates from the calendar by interacting the cell either tap or swipe action. Swipe action can only performed by setting the [EnableSwipeSelection](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_EnableSwipeSelection) property to `true` in the calendar.
+The `Range` selection can be performed in the Calendar by setting the `CalendarSelectionMode` property to `Range`. In this Selection, you can able to select a range of dates from the Calendar by interacting the cell either tap or swipe action. Swipe action can only performed by setting the [EnableSwipeSelection](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_EnableSwipeSelection) property to `true` in the Calendar.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -94,7 +94,7 @@ Eg:
 * In the century view, when the range is selected as 2020-2029 to 2030-2039, then the range value will be 01-01-2020 to 31-12-2039.
 
 ### Range selection direction
-The Range Selection Direction is specified in the calendar property enumeration, which is used to select the range based on the direction. The `RangeSelectionDirection` provides five types of direction such as `Default`, `Forward`, `Backward`, `Both`, and `None`. The default [RangeSelectionDirection](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_RangeSelectionDirection) is `Default` in the SfCalendar.
+The Range Selection Direction is specified in the Calendar property enumeration, which is used to select the range based on the direction. The `RangeSelectionDirection` provides five types of direction such as `Default`, `Forward`, `Backward`, `Both`, and `None`. The default [RangeSelectionDirection](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_RangeSelectionDirection) is `Default` in the Calendar.
 
 #### Forward
 If you set the `RangeSelectionDirection` property to `Forward`, you can select only the dates after the selected range start date, while dates before the range start date are considered disabled. The start date will not be changed.
@@ -189,7 +189,7 @@ this.calendar.RangeSelectionDirection = CalendarRangeSelectionDirection.None;
 ![None range selection in .NET MAUI Calendar.](images/selection/maui-none-range-selection.png)
 
 ## Multiple range selection
-The `MultiRange` selection can be performed in the Calendar by setting the `CalendarSelectionMode` property to `MultiRange`. In this selection, select a multiple range of dates from the calendar by interacting with the cell, either tap or swipe action.
+The `MultiRange` selection can be performed in the Calendar by setting the `CalendarSelectionMode` property to `MultiRange`. In this selection, select a multiple range of dates from the Calendar by interacting with the cell, either tap or swipe action.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}

@@ -7,21 +7,21 @@ control: SfAccordion
 documentation: ug
 --- 
 
-# Accordion Events in .NET MAUI Accordion (SfAccordion)
+# Accordion events in .NET MAUI Accordion
 
-There are four built-in events in the SfAccordion control namely:
+There are four built-in events in the Accordion control namely:
 
 * `Expanding`
 * `Expanded`
 * `Collapsing`
 * `Collapsed`
 
-## Expanding Event
+## Expanding event
 
-The `Expanding` event will be triggered when the accordion item is being expanded. It can cancel the expansion using `ExpandingAndCollapsingEventArgs`, which contains the following property:
+The `Expanding` event will be triggered when the Accordion item is being expanded. It can cancel the expansion using `ExpandingAndCollapsingEventArgs`, which contains the following property:
 
 * `Cancel`: Indicates that the expansion or collapse action should be cancelled.
-* `Index`: Gets the index of the current expanding accordion item.
+* `Index`: Gets the index of the current expanding Accordion item.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
@@ -47,9 +47,9 @@ private void accordion_Expanding(object sender, Syncfusion.Maui.Toolkit.Accordio
 {% endhighlight %}
 {% endtabs %}
 
-## Expanded Event
+## Expanded event
 
-The `Expanded` event is triggered when an accordion item is fully expanded. You can execute your own code when this event occurs.
+The `Expanded` event is triggered when an Accordion item is fully expanded. You can execute your own code when this event occurs.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
@@ -73,12 +73,12 @@ private void accordion_Expanded(object sender, Syncfusion.Maui.Toolkit.Accordion
 {% endhighlight %}
 {% endtabs %}
 
-## Collapsing Event
+## Collapsing event
 
-The `Collapsing` event will be triggered when the expander control is being collapsed. You can cancel the collapsing using `ExpandingAndCollapsingEventArgs`, which contains the following property:
+The `Collapsing` event will be triggered when the Expander control is being collapsed. You can cancel the collapsing using `ExpandingAndCollapsingEventArgs`, which contains the following property:
 
 * `Cancel`: Indicates that the expansion or collapse action should be cancelled.
-* `Index`: Gets the index of the current collapsing accordion item.
+* `Index`: Gets the index of the current collapsing Accordion item.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
@@ -104,9 +104,9 @@ private void accordion_Collapsing(object sender, Syncfusion.Maui.Toolkit.Accordi
 {% endhighlight %}
 {% endtabs %}
 
-## Collapsed Event 
+## Collapsed event 
 
-The `Collapsed` event is triggered when an accordion item is collapsed. You can execute your own code when this event occurs.
+The `Collapsed` event is triggered when an Accordion item is collapsed. You can execute your own code when this event occurs.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}

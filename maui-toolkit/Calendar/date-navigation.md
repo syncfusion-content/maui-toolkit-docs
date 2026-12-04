@@ -7,10 +7,10 @@ control: SfCalendar
 documentation: ug
 ---
 
-# Date Navigation in .NET MAUI Calendar control
+# Date navigation in .NET MAUI Calendar control
 
 ## Programmatic date navigation
-It allows you to navigate using the Dates programmatically in the calendar control using the [DisplayDate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_DisplayDate) property of [SfCalendar](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html).
+It allows you to navigate using the Dates programmatically in the Calendar control using the [DisplayDate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_DisplayDate) property of [Calendar](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html).
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -30,7 +30,7 @@ this.calendar.DisplayDate = DateTime.Now.AddMonths(2).Date;
 ![Month view Display date in .NET MAUI Calendar.](images/date-navigation/maui-month-view-display-date.png)
 
 ## Programmatic view navigation
-It allows you to navigate using the views programmatically in the calendar control using the [View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_View) property of [SfCalendar](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html).
+It allows you to navigate using the views programmatically in the Calendar control using the [View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_View) property of [Calendar](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html).
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -70,8 +70,8 @@ this.calendar.AllowViewNavigation = true;
 {% endhighlight %}
 {% endtabs %}
 
-## Navigating Adjacent Months with Leading and Trailing Dates
-You can navigate to the next or previous month in the Calendar control by tapping on the leading or trailing dates. Tapping on a leading date moves the calendar to the previous month, while tapping on a trailing date moves it to the next month. In `SfCalendar`, this functionality can be enabled or disabled using the [NavigateToAdjacentMonth](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_NavigateToAdjacentMonth) property.
+## Navigating adjacent months with leading and trailing dates
+You can navigate to the next or previous month in the Calendar control by tapping on the leading or trailing dates. Tapping on a leading date moves the Calendar to the previous month, while tapping on a trailing date moves it to the next month. In `Calendar`, this functionality can be enabled or disabled using the [NavigateToAdjacentMonth](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_NavigateToAdjacentMonth) property.
 
 The following code shows the Navigation by using `NavigateToAdjacentMonth` property.
 
@@ -97,10 +97,10 @@ The `NavigateToAdjacentMonth` is only applicable for single selection mode.
 ![Month view navigation to adjacent months using leading/trailing dates in .NET MAUI Calendar.](images/date-navigation/maui-month-view-navigation-by-leading-trailing-month-dates.gif){:width="271" height="351"}
 
 ## Programmatically change to adjacent dates
-The next and previous views can be navigated by swiping the Calendar control from right to left and left to right. In the `SfCalendar`, view can be changed programmatically by using the [Forward](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_Forward) and [Backward](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_Backward) methods.
+The next and previous views can be navigated by swiping the Calendar control from right to left and left to right. In the `Calendar`, view can be changed programmatically by using the [Forward](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_Forward) and [Backward](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_Backward) methods.
 
 ### Forward
-The `Forward` navigation allows you to view the next immediate date of the calendar based on the CalendarViews.
+The `Forward` navigation allows you to view the next immediate date of the Calendar based on the CalendarViews.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -128,7 +128,7 @@ private void button_Clicked(object sender, EventArgs e)
 {% endtabs %}
 
 ### Backward
-The `Backward` navigation allows you to view the immediate previous date of the calendar based on the CalendarViews.
+The `Backward` navigation allows you to view the immediate previous date of the Calendar based on the CalendarViews.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -179,7 +179,7 @@ this.calendar.NavigationDirection = CalendarNavigationDirection.Horizontal;
 ![Month view Horizontal navigation direction in .NET MAUI Calendar.](images/date-navigation/maui-month-view-horizontal-direction.png)
 
 ## Show navigation arrows
-By using the `ShowNavigationArrows` property of the `Calendar`, you can navigate to the next or previous view of the calendar without swiping.  By default, the value of [ShowNavigationArrows](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarHeaderView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarHeaderView_ShowNavigationArrows) is `true`.
+By using the `ShowNavigationArrows` property of the `Calendar`, you can navigate to the next or previous view of the Calendar without swiping. By default, the value of [ShowNavigationArrows](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarHeaderView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarHeaderView_ShowNavigationArrows) is `true`.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}

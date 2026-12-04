@@ -7,15 +7,15 @@ control: SfSparkChart
 documentation: ug
 ---
 
-# Chart Types in .NET MAUI Spark Charts
+# Chart types in .NET MAUI spark charts
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Spark Charts** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/spark-charts/getting-started)** guide.
 
-The [SfSparkChart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkChart.html) control supports four chart types: line, area, column, and win-loss.
+The [Spark Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkChart.html) control supports four chart types: line, area, column, and win-loss.
 
 ## Line chart
 
-The [SfSparkLineChart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkLineChart.html) is used for identifying patterns and trends in the data, such as seasonal effects, large changes, and turning points over a period of time.
+The [Spark Line Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkLineChart.html) is used for identifying patterns and trends in the data, such as seasonal effects, large changes, and turning points over a period of time.
 
 {% tabs %}
 
@@ -46,7 +46,7 @@ this.Content = sparkchart;
 
 ## Area chart
 
-The [SfSparkAreaChart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkAreaChart.html) is used to emphasize a change in values. Use this to communicate the magnitude of a trend rather than individual data values.
+The [Spark Area Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkAreaChart.html) is used to emphasize a change in values. Use this to communicate the magnitude of a trend rather than individual data values.
 
 {% tabs %}
 
@@ -77,7 +77,7 @@ this.Content = sparkchart;
 
 ## Column chart
 
-The [SfSparkColumnChart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkColumnChart.html) uses vertical bars to compare values across data points.
+The [Spark Column Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkColumnChart.html) uses vertical bars to compare values across data points.
 
 {% tabs %}
 
@@ -108,7 +108,7 @@ this.Content = sparkchart;
 
 ## Win-loss chart
 
-The [SfSparkWinLossChart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkWinLossChart.html) is used to show whether each value is positive or negative, visualizing a win-loss scenario. Positive values are rendered as bars above the axis, negative values as bars below the axis, and zero values are not rendered.
+The [Spark Win-Loss Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkWinLossChart.html) is used to show whether each value is positive or negative, visualizing a win-loss scenario. Positive values are rendered as bars above the axis, negative values as bars below the axis, and zero values are not rendered.
 
 {% tabs %}
 

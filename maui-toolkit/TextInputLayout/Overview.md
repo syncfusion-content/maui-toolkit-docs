@@ -8,11 +8,11 @@ documentation: ug
 keywords: .net maui text input layout, syncfusion text input layout, text input layout maui, .net maui leading icon entry.
 ---
 
-# About Syncfusion® .NET MAUI Text Input Layout Control
+# About Syncfusion® .NET MAUI Text Input Layout control
 
-The Syncfusion® .NET MAUI text input layout ([SfTextInputLayout](https://www.syncfusion.com/maui-controls/maui-textinputlayout)) adds decorative elements like floating labels, icons, and assistive labels on top of input views such as [`Entry`](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/entry) and [`Editor`](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/editor) controls.
+The Syncfusion® .NET MAUI Text Input Layout ([Text Input Layout](https://www.syncfusion.com/maui-controls/maui-textinputlayout)) adds decorative elements like floating labels, icons, and assistive labels on top of input views such as [`Entry`](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/entry) and [`Editor`](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/editor) controls.
 
-![The customizable text input layout control for .NET MAUI](images/Overview/net_maui_text_input_layout.gif)
+![The customizable Text Input Layout control for .NET MAUI](images/Overview/net_maui_text_input_layout.gif)
 
 ## Business use cases
 
@@ -83,7 +83,7 @@ The following table summarizes the globalization support available in this contr
 - [Numeric UpDown](https://help.syncfusion.com/maui-toolkit/numericupdown/overview) for increment/decrement numeric input.
 - [OTP Input](https://help.syncfusion.com/maui-toolkit/otp-input/overview) for digit‑based entry scenarios. 
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/textinputlayout/getting-started) shows a step‑by‑step guide to begin using the Text Input Layout control.  
 - [Font Customization](https://help.syncfusion.com/maui-toolkit/textinputlayout/custom-font) explains how to adjust fonts to match the app’s style.  

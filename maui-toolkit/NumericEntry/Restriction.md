@@ -7,7 +7,7 @@ control:  SfNumericEntry
 documentation: ug
 ---
 
-# Value Change Restriction in .NET MAUI Numeric Entry
+# Value change restriction in .NET MAUI Numeric Entry
 
 This section describes how to restrict the change in the value of the [Numeric Entry](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html) properties.
 

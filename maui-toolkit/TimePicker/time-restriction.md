@@ -9,9 +9,9 @@ documentation: ug
 
 # Time restriction in .NET MAUI Time Picker
 
-## Minimum Time
+## Minimum time
 
-The time picker provides an option to restrict the selection of time items using the [MinimumTime](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_MinimumTime) property. This ensures that times beyond the specified minimum time range cannot be selected. The `MinimumTime` value must be less than the `MaximumTime` value. When setting the minimum time, only the hour and minute components are considered.
+The Time Picker provides an option to restrict the selection of time items using the [MinimumTime](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_MinimumTime) property. This ensures that times beyond the specified minimum time range cannot be selected. The `MinimumTime` value must be less than the `MaximumTime` value. When setting the minimum time, only the hour and minute components are considered.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="2" %}
@@ -30,11 +30,11 @@ this.Content = picker;
 {% endhighlight %}  
 {% endtabs %}
 
-![Minimum time in .NET MAUI Time picker.](images/time-restriction/maui-timepicker-timerestriction-minimumtime.png)
+![Minimum time in .NET MAUI Time Picker.](images/time-restriction/maui-timepicker-timerestriction-minimumtime.png)
 
-## Maximum Time
+## Maximum time
 
-The time picker provides an option to restrict the selection of time items using the [MaximumTime](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_MaximumTime) property. This ensures that times beyond the specified minimum time range cannot be selected. The `MaximumTime` value must be higher than the `MinimumTime` value. When setting the minimum time, only the hour and minute components are considered.
+The Time Picker provides an option to restrict the selection of time items using the [MaximumTime](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_MaximumTime) property. This ensures that times beyond the specified minimum time range cannot be selected. The `MaximumTime` value must be higher than the `MinimumTime` value. When setting the minimum time, only the hour and minute components are considered.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="2" %}
@@ -53,11 +53,11 @@ this.Content = picker;
 {% endhighlight %}  
 {% endtabs %}
 
-![Maximum time in .NET MAUI Time picker.](images/time-restriction/maui-timepicker-timerestriction-maximumtime.png)
+![Maximum time in .NET MAUI Time Picker.](images/time-restriction/maui-timepicker-timerestriction-maximumtime.png)
 
-## Blackout Times
+## Blackout times
 
-The [BlackoutTimes](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_BlackoutTimes) property in the [SfTimePicker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html) component enables you to limit the selection of certain times. You can specify a set of times to disable, preventing users from choosing those times. This feature is helpful for managing availability, such as excluding specific hours of the day.
+The [BlackoutTimes](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfTimePicker_BlackoutTimes) property in the [Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfTimePicker.html) component enables you to limit the selection of certain times. You can specify a set of times to disable, preventing users from choosing those times. This feature is helpful for managing availability, such as excluding specific hours of the day.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}
@@ -92,6 +92,6 @@ this.Content = picker;
 {% endhighlight %}  
 {% endtabs %}
 
-![Blackout times in .NET MAUI Time picker.](images/time-restriction/maui-timepicker-timerestriction-blackouttimes.png)
+![Blackout times in .NET MAUI Time Picker.](images/time-restriction/maui-timepicker-timerestriction-blackouttimes.png)
 
 N> The `Selection View` will not be applicable when setting `Blackout times`.
