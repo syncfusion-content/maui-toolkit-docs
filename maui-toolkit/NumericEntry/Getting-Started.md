@@ -102,7 +102,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Import Numeric Entry namespace
+## Step 4: Import NumericEntry namespace
 
 Add the following namespace in your XAML or C#.
 {% tabs %}
@@ -147,4 +147,4 @@ sfNumericEntry.CustomFormat = "0.000";
 
 ![.NET MAUI Numeric Entry value editing](GettingStarted_images/editing_value.gif)
 
-You can download the Numeric Entry Getting Started sample from [here](https://github.com/SyncfusionExamples/maui-numericentry-samples).
+You can download the NumericEntry Getting Started sample from [here](https://github.com/SyncfusionExamples/maui-numericentry-samples).

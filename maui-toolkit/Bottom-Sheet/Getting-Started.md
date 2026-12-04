@@ -185,7 +185,7 @@ public class BookViewModel
 {% endhighlight %}
 {% endtabs %}
 
-## Step 6: Import Bottom Sheet namespace
+## Step 6: Import BottomSheet namespace
 
 Add the following namespace in your XAML or C#.
 {% tabs %}

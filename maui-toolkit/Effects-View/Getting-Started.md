@@ -102,7 +102,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Import Effects View namespace
+## Step 4: Import EffectsView namespace
 
 Add the following namespace in your XAML or C#.
 {% tabs %}
@@ -118,7 +118,7 @@ using Syncfusion.Maui.Toolkit.EffectsView;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Add the Effects View component
+## Step 5: Add the EffectsView component
 
 Initialize the [Effects View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.EffectsView.SfEffectsView.html) and add the desired UI elements such as an image, label, or any custom view within it to apply visual effects.
 
@@ -231,4 +231,4 @@ var border = new Border
 
 ![Effects View initialization](Getting-Started_images/RippleEffect.gif)
 
-You can download the Effects View Getting Started sample from [here](https://github.com/SyncfusionExamples/Getting-Started-with-.NET-MAUI-EffectsView).
+You can download the EffectsView Getting Started sample from [here](https://github.com/SyncfusionExamples/Getting-Started-with-.NET-MAUI-EffectsView).

@@ -88,7 +88,7 @@ The following table summarizes the globalization support available in this contr
 ## Related controls
 
 - [Date Picker](https://help.syncfusion.com/maui-toolkit/datepicker/overview) for selecting and handling single date input scenarios.
-- [Date Time Picker](https://help.syncfusion.com/maui-toolkit/datetimepicker/overview) for selecting combined date and time values.
+- [DateTime Picker](https://help.syncfusion.com/maui-toolkit/datetimepicker/overview) for selecting combined date and time values.
 - [Time Picker](https://help.syncfusion.com/maui-toolkit/timepicker/overview) for choosing specific time inputs.
 
 ## See also

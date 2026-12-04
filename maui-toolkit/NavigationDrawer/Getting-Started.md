@@ -102,7 +102,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Import Navigation Drawer namespace
+## Step 4: Import NavigationDrawer namespace
 
 Add the following namespace in your XAML or C#.
 {% tabs %}

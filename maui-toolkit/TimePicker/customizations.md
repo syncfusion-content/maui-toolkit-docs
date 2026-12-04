@@ -454,7 +454,7 @@ this.Content = picker;
 
 ### Clear selection
 
-The .NET MAUI Time Picker provides clear selection support, allowing you to clear the selected time by setting the `SelectedTime` property to `null`.
+The .NET MAUI TimePicker provides clear selection support, allowing you to clear the selected time by setting the `SelectedTime` property to `null`.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}

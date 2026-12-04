@@ -221,7 +221,7 @@ this.Content = grid;
 
 The following screenshot illustrates the result of the above code.
 
-![Chip Group sample with display member path and itemsSource demo](images/getting-started/getting_started.png)
+![ChipGroup sample with display member path and itemsSource demo](images/getting-started/getting_started.png)
 
 N> When publishing in AOT mode on iOS, ensure `[Preserve(AllMembers = true)]` is added to the model class to maintain DisplayMemberPath binding
 

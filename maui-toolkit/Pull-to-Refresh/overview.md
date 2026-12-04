@@ -7,9 +7,9 @@ control: SfPullToRefresh
 documentation: ug
 --- 
 
-# Overview of .NET MAUI Pull-to-Refresh
+# Overview of .NET MAUI PullToRefresh
 
-Syncfusion® [.NET MAUI Pull-to-Refresh](https://www.syncfusion.com/maui-controls/maui-pull-to-refresh) is a refresh control that allows you to interact and refresh the view loaded in it. The Pull-to-Refresh control allows you to refresh the view upon performing the Pull-to-Refresh action. A progress indicator will be shown while starting the pulling. The application will be refreshed once you have pulled down a certain distance and released the touch.
+Syncfusion® [.NET MAUI PullToRefresh](https://www.syncfusion.com/maui-controls/maui-pull-to-refresh) is a refresh control that allows you to interact and refresh the view loaded in it. The PullToRefresh control allows you to refresh the view upon performing the Pull-to-Refresh action. A progress indicator will be shown while starting the pulling. The application will be refreshed once you have pulled down a certain distance and released the touch.
 
 ![.NET MAUI pull to refresh overview](Images/overview/pulltorefresh_overview.gif)
 
@@ -35,7 +35,7 @@ Syncfusion® [.NET MAUI Pull-to-Refresh](https://www.syncfusion.com/maui-control
 
 ## See also
 
-- [Getting Started](https://help.syncfusion.com/maui-toolkit/pull-to-refresh/getting-started) shows a step‑by‑step guide to begin using the Pull-to-Refresh control.  
+- [Getting Started](https://help.syncfusion.com/maui-toolkit/pull-to-refresh/getting-started) shows a step‑by‑step guide to begin using the PullToRefresh control.  
 - [Customization](https://help.syncfusion.com/maui-toolkit/pull-to-refresh/customization) explains how to customize appearance and interaction behavior.  
 - [MVVM](https://help.syncfusion.com/maui-toolkit/pull-to-refresh/mvvm) shows how to integrate cleanly with MVVM for data binding and commands.  
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready‑made UI examples.

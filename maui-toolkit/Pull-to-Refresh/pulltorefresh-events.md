@@ -9,7 +9,7 @@ documentation: ug
 
 # Events in .NET MAUI Pull-to-Refresh
 
-There are three built-in events in the Pull-to-Refresh control, namely:
+There are three built-in events in the PullToRefresh control, namely:
 
 1. [Pulling](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.PullToRefresh.SfPullToRefresh.html#Syncfusion_Maui_Toolkit_PullToRefresh_SfPullToRefresh_Pulling)
 2. [Refreshing](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.PullToRefresh.SfPullToRefresh.html#Syncfusion_Maui_Toolkit_PullToRefresh_SfPullToRefresh_Refreshing)

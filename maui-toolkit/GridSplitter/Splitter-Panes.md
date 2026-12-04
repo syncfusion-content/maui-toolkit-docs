@@ -17,7 +17,7 @@ Each pane can host any .NET MAUI view such as layouts, text controls, images, ch
 
 The [SplitterPanes](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.GridSplitter.SfGridSplitter.html#Syncfusion_Maui_Toolkit_GridSplitter_SfGridSplitter_SplitterPanes) collection allows you to define multiple panes within the Grid Splitter. A minimum of two panes is required to display a splitter separator.
 
-The following example creates a Grid Splitter with three panes.
+The following example creates a GridSplitter with three panes.
 
 {% tabs %}
 {% highlight xaml %}

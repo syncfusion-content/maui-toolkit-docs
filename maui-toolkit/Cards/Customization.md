@@ -290,7 +290,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}	
 
-## Customization in Card View
+## Customization in CardView
 
 Customization of the border color, thickness, and Card corner radius can be achieved by the following properties.
 

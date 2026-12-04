@@ -101,7 +101,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Import Date Picker namespace
+## Step 4: Import DatePicker namespace
 
 Add the following namespace in your XAML or C#.
 {% tabs %}
@@ -117,7 +117,7 @@ using Syncfusion.Maui.Toolkit.DatePicker;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Add the Date Picker component
+## Step 5: Add the DatePicker component
 
 Create an instance of Date Picker and add it to your page.
 
@@ -135,4 +135,4 @@ The following screenshot illustrates the result of the above code.
 
 ![Set Height and width in .NET MAUI Date Picker.](images/getting-started/maui-date-picker-set-height-and-width.png)
 
-You can download the Date Picker Getting Started sample from [here](https://github.com/SyncfusionExamples/dotnet-maui-datepicker-sample).
+You can download the DatePicker Getting Started sample from [here](https://github.com/SyncfusionExamples/dotnet-maui-datepicker-sample).

@@ -9,7 +9,7 @@ documentation: ug
 
 # About Syncfusion .NET MAUI Date Picker control
 
-Syncfusion<sup>&reg;</sup> .NET MAUI Date Picker ([Date Picker](https://www.syncfusion.com/maui-controls/maui-datepicker)) control allows you to select a date and visualize its items inside a Popup or a drop-down UI element. The Date Picker also enables you to set date ranges and formats and customize its dialog appearance by configuring its header, footer, and more.
+Syncfusion<sup>&reg;</sup> .NET MAUI Date Picker ([DatePicker](https://www.syncfusion.com/maui-controls/maui-datepicker)) control allows you to select a date and visualize its items inside a Popup or a drop-down UI element. The Date Picker also enables you to set date ranges and formats and customize its dialog appearance by configuring its header, footer, and more.
 
 ![Picker interactions in .NET MAUI Date Picker.](images/overview/maui-date-picker-interactions.gif) 
 
@@ -87,7 +87,7 @@ The following table summarizes the globalization support available in this contr
 ## Related controls
 
 - [Calendar](https://help.syncfusion.com/maui-toolkit/calendar/overview) for full month and date navigation.
-- [Date Time Picker](https://help.syncfusion.com/maui-toolkit/datetimepicker/overview) for combined date and time selection.
+- [DateTime Picker](https://help.syncfusion.com/maui-toolkit/datetimepicker/overview) for combined date and time selection.
 - [Time Picker](https://help.syncfusion.com/maui-toolkit/timepicker/overview) for selecting specific times.
 
 ## See also

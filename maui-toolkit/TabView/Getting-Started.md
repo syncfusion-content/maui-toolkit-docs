@@ -202,4 +202,4 @@ this.Content = tabView;
 
 ![Getting started with .NET MAUI Tab View.](images/tab-view-gettingstarted.png)
 
-You can download the Tab View Getting Started sample from [here](https://github.com/SyncfusionExamples/Getting-Started-with-.NET-MAUI-TabView/tree/master/TabViewGettingStarted).
+You can download the TabView Getting Started sample from [here](https://github.com/SyncfusionExamples/Getting-Started-with-.NET-MAUI-TabView/tree/master/TabViewGettingStarted).

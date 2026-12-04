@@ -7,13 +7,13 @@ control: SfPullToRefresh
 documentation: ug
 ---
 
-# Customization in .NET MAUI Pull-to-Refresh
+# Customization in .NET MAUI PullToRefresh
 
-The .NET MAUI Pull-to-Refresh control supports customization of various features, including TransitionMode, PullingThreshold, ProgressBackground, ProgressColor, and more. The control can be personalized using the following properties.
+The .NET MAUI PullToRefresh control supports customization of various features, including TransitionMode, PullingThreshold, ProgressBackground, ProgressColor, and more. The control can be personalized using the following properties.
 
 ## PullableContent
 
-The [PullableContent](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.PullToRefresh.SfPullToRefresh.html#Syncfusion_Maui_Toolkit_PullToRefresh_SfPullToRefresh_PullableContent) is the main view of the [Pull-to-Refresh](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.PullToRefresh.html) control on which the desired items can be placed.
+The [PullableContent](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.PullToRefresh.SfPullToRefresh.html#Syncfusion_Maui_Toolkit_PullToRefresh_SfPullToRefresh_PullableContent) is the main view of the [PullToRefresh](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.PullToRefresh.html) control on which the desired items can be placed.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="6 11" %}
@@ -57,9 +57,9 @@ pullToRefresh.TransitionMode = PullToRefreshTransitionType.SlideOnTop;
 {% endhighlight %}
 {% endtabs %}
 
-![.NET MAUI Pull-to-Refresh with slide on top transition mode.](Images/customization/net-maui-pulltorefresh-getting-started.png)
+![.NET MAUI PullToRefresh with slide on top transition mode.](Images/customization/net-maui-pulltorefresh-getting-started.png)
 
-The following code example shows how to set the `TransitionMode` as `Push` to Pull-to-Refresh. This transition moves the refresh content and main content simultaneously.
+The following code example shows how to set the `TransitionMode` as `Push` to PullToRefresh. This transition moves the refresh content and main content simultaneously.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="2" %}
@@ -75,7 +75,7 @@ pullToRefresh.TransitionMode = PullToRefreshTransitionType.Push;
 {% endhighlight %}
 {% endtabs %}
 
-![.NET MAUI Pull-to-Refresh with push transition mode.](Images/customization/net-maui-pulltorefresh-getting-started-push.png)
+![.NET MAUI PullToRefresh with push transition mode.](Images/customization/net-maui-pulltorefresh-getting-started-push.png)
 
 ## RefreshViewThreshold
 
@@ -366,7 +366,7 @@ namespace PullToRefreshTemplate
 
 If you run the above sample with the TransitionMode as Push, the output will look as follows.
 
-![Syncfusion .NET MAUI Pull-to-Refresh with DataGrid hosted with push transition mode.](Images/customization/net-maui-datagrid-push.gif)
+![Syncfusion .NET MAUI Pull to Refresh with DataGrid hosted with push transition mode.](Images/customization/net-maui-datagrid-push.gif)
 
 ## Host .NET MAUI ListView as pullable content
 
@@ -396,7 +396,7 @@ using Syncfusion.Maui.Toolkit.PullToRefresh;
     <li>	Customize the required properties of ListView and PullToRefresh based on your requirement.</li>
 </ol>
 
-This is how the final output will look like when hosting a ListView control as pullable content.
+This is how the final output will look like when hosting a List View control as pullable content.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="21 23 33 35" %}
@@ -481,7 +481,7 @@ namespace RefreshableListView
 
 If you run the above sample with the TransitionMode as Push, the output will look as follows.
 
-![Syncfusion .NET MAUI Pull-to-Refresh with ListView hosted with push transition mode.](Images/customization/net-maui-listview-push.gif)
+![Syncfusion .NET MAUI Pull to Refresh with ListView hosted with push transition mode.](Images/customization/net-maui-listview-push.gif)
 
 ## Pulling and refreshing template
 
@@ -633,6 +633,6 @@ Refer to the following code example in which a [Circular Progress Bar](https://h
 {% endhighlight %}
 {% endtabs %}
 
-![.NET MAUI Pull-to-Refresh view Template.](Images/customization/net-maui-template-slideontop.gif)
+![.NET MAUI PullToRefresh view Template.](Images/customization/net-maui-template-slideontop.gif)
 
 N> [View sample in GitHub](https://github.com/SyncfusionExamples/load-datagrid-as-pullable-content-of-.net-maui-pull-to-refresh).

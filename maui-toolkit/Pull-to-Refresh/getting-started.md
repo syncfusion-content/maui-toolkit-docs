@@ -7,9 +7,9 @@ control: SfPullToRefresh
 documentation: ug
 ---
 
-# Getting started with .NET MAUI Pull-to-Refresh control
+# Getting started with .NET MAUI PullToRefresh control
 
-This section provides instructions for setting up and configuring Pull-to-Refresh control in your .NET MAUI application. Follow the steps below to integrate a basic Pull-to-Refresh component into your project.
+This section provides instructions for setting up and configuring PullToRefresh control in your .NET MAUI application. Follow the steps below to integrate a basic PullToRefresh component into your project.
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}
@@ -102,7 +102,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Import Pull-to-Refresh namespace
+## Step 4: Import PullToRefresh namespace
 
 Add the following namespace in your XAML or C#.
 {% tabs %}
@@ -118,7 +118,7 @@ using Syncfusion.Maui.Toolkit.PullToRefresh;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Add the Pull-to-Refresh component
+## Step 5: Add the PullToRefresh component
 
 The `PullableContent` view serves as the designated area where users can initiate the Pull-to-Refresh action, enabling them to refresh and update the content within the view.
 
@@ -154,12 +154,12 @@ private async void PullToRefresh_Refreshing(object? sender, EventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-![.NET MAUI Pull-to-Refresh with slide on top transition mode](Images/getting-started//maui-pull-to-refresh-slideontop-mode.gif)
+![.NET MAUI PullToRefresh with slide on top transition mode](Images/getting-started//maui-pull-to-refresh-slideontop-mode.gif)
 
 If we run the above sample with `TransitionMode` set to `Push`, the output will be as shown in the following.
 
-![.NET MAUI Pull-to-Refresh with slide on top transition mode](Images/getting-started//maui-pull-to-refresh-push-mode.gif).
+![.NET MAUI PullToRefresh with slide on top transition mode](Images/getting-started//maui-pull-to-refresh-push-mode.gif).
 
-N> Pull-to-Refresh does not have a view. So, it is mandatory to set size or LayoutOptions when loaded inside any layouts.
+N> PullToRefresh does not have a view. So, it is mandatory to set size or LayoutOptions when loaded inside any layouts.
 
-You can download the Pull-to-Refresh Getting Started sample from [here](https://github.com/SyncfusionExamples/getting-started-with-.net-maui-pull-to-refresh/tree/master).
+You can download the PullToRefresh Getting Started sample from [here](https://github.com/SyncfusionExamples/getting-started-with-.net-maui-pull-to-refresh/tree/master).

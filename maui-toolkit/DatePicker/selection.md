@@ -37,7 +37,7 @@ this.Content = datePicker;
 
 ## Clear selection
 
-The .NET MAUI Date Picker provides clear selection support, allowing you to clear the selected date by setting the `SelectedDate` property to `null`.
+The .NET MAUI DatePicker provides clear selection support, allowing you to clear the selected date by setting the `SelectedDate` property to `null`.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}

@@ -128,7 +128,7 @@ To learn more about the Skills CLI, refer [here](https://skills.sh/docs).
 Once skills are installed, the assistant can be used to generate and update Syncfusion® .NET MAUI Toolkit code for tasks such as:
 
 - "Add a Chips control with data binding, item templates, and selection handling."
-- "Create a date selection interface using Date Picker."
+- "Create a date selection interface using DatePicker."
 - "Apply the Material Dark theme to all Syncfusion® toolkit components."
 
 ## Skills CLI commands

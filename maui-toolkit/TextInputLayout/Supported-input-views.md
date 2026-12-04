@@ -115,9 +115,9 @@ inputLayout.Content = picker;
 
 N> Windows platform will not support `.NET MAUI Picker` as input view of the Text Input Layout.
 
-## Time Picker
+## TimePicker
 
-To initialize the [Time Picker](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/timepicker) control and launch it in each platform, refer to the `getting started with time picker` documentation.
+To initialize the [TimePicker](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/timepicker) control and launch it in each platform, refer to the `getting started with time picker` documentation.
 
 {% tabs %}
 {% highlight XAML %}
@@ -142,13 +142,13 @@ inputLayout.Content = new TimePicker();
 {% endhighlight %}
 {% endtabs %}
 
-![Time Picker in .NET MAUI Text Input Layout.](images/SupportedInputViews/TimePicker.jpg)
+![TimePicker in .NET MAUI Text Input Layout.](images/SupportedInputViews/TimePicker.jpg)
 
 N> Windows platform will not support `.NET MAUI TimePicker` as input view of the Text Input Layout.
 
-## Date Picker
+## DatePicker
 
-To initialize the [Date Picker]( https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/DatePicker) control and launch it in each platform, refer to the `getting started with date picker` documentation.
+To initialize the [DatePicker]( https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/DatePicker) control and launch it in each platform, refer to the `getting started with date picker` documentation.
 
 {% tabs %}
 {% highlight XAML %}
@@ -173,7 +173,7 @@ inputLayout.Content = new DatePicker();
 {% endhighlight %}
 {% endtabs %}
 
-![Date Picker in .NET MAUI Text Input Layout.](images/SupportedInputViews/DatePicker.jpg)
+![DatePicker in .NET MAUI Text Input Layout.](images/SupportedInputViews/DatePicker.jpg)
 
 N> Windows platform will not support `.NET MAUI DatePicker` as input view of the Text Input Layout.
 
