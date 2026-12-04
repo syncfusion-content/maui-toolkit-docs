@@ -7,11 +7,11 @@ control: SfAccordion
 documentation: ug
 --- 
 
-# Customization in .NET MAUI Accordion (SfAccordion)
+# Customization in .NET MAUI Accordion
 
 ## Animation duration
 
-The `SfAccordion` allows you to customize the expanding and collapsing duration of accordion items by using the `AnimationDuration` property. By default, the animation duration is set to `200 milliseconds`. 
+The `Accordion` allows you to customize the expanding and collapsing duration of Accordion items by using the `AnimationDuration` property. By default, the animation duration is set to `200 milliseconds`. 
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}
@@ -27,7 +27,7 @@ accordion.AnimationDuration = 150;
 
 ## Animation easing
 
-You can customize the rate of change of a parameter over time or the animation style of an accordion item by using the `AnimationEasing` property. By default, the animation easing is set to `Linear`.  
+You can customize the rate of change of a parameter over time or the animation style of an Accordion item by using the `AnimationEasing` property. By default, the animation easing is set to `Linear`.  
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}
@@ -41,7 +41,7 @@ accordion.AnimationEasing = ExpanderAnimationEasing.SinOut;
 
 ## Auto scroll position
 
-The `SfAccordion` allows you to customize the scroll position of the expanded accordion item using the `AutoScrollPosition` property. By default, the auto-scroll position is set to `MakeVisible`.  
+The `Accordion` allows you to customize the scroll position of the expanded Accordion item using the `AutoScrollPosition` property. By default, the auto-scroll position is set to `MakeVisible`.  
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}
@@ -53,7 +53,7 @@ accordion.AutoScrollPosition = AccordionAutoScrollPosition.Top;
 {% endhighlight %}
 {% endtabs %}
 
-## Bring an accordion item into view
+## Bring an Accordion item into view
 
 The `BringIntoView` method is used to bring a specific item into view by scrolling to it programmatically.
 
@@ -148,7 +148,7 @@ accordion.ExpandMode = AccordionExpandMode.Multiple;
 
 ## Item spacing
 
-The `SfAccordion` allows you to customize the vertical spacing between the accordion items by using the `ItemSpacing` property. 
+The `Accordion` allows you to customize the vertical spacing between the Accordion items by using the `ItemSpacing` property. 
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}

@@ -7,7 +7,7 @@ control: Segmented Control
 documentation: ug
 ---
  
-# Create Segment Content in .NET MAUI Segmented Control
+# Create segment content in .NET MAUI Segmented Control
 
 Depending on the application, different scenarios may require icons, text, or a combination of both for effective communication.
 
@@ -69,7 +69,7 @@ public class ViewModel
 ![Display text in .NET MAUI Segmented Control.](images/populating-segment-items/text.png)
 
 ## Image
-Create a Segmented Control with segments that contain the provided images by using the [SfSegmentItem](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html) collection, which is bound to the [ItemsSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_ItemsSource) property.
+Create a Segmented Control with segments that contain the provided images by using the [Segment Item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html) collection, which is bound to the [ItemsSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_ItemsSource) property.
 
 {% tabs %}
 {% highlight XAML %}
@@ -125,7 +125,7 @@ public class ViewModel
 
 ![Display image in .NET MAUI Segmented Control.](images/populating-segment-items/image.png)
 
-## Image with Text
+## Image with text
 Display images and text in the segmented items of the control.
 
 {% tabs %}
@@ -182,7 +182,7 @@ public class ViewModel
 
 ![Display image with text in .NET MAUI Segmented Control.](images/populating-segment-items/image-text.png)
 
-## Custom Font with Text
+## Custom font with text
 Display custom font with text in the segmented items of the control.
 
 {% tabs %}

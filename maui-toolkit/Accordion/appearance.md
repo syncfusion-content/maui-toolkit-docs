@@ -7,13 +7,13 @@ control: SfAccordion
 documentation: ug
 ---
 
-# Appearance in Maui Accordion (SfAccordion)
+# Appearance in MAUI Accordion
 
 The .NET MAUI Accordion comes with built-in support for customizing the appearance of the header.
 
 ## Header icon position 
  
-The `SfAccordion` allows you to customize the position of the header icon in each accordion item using the `HeaderIconPosition` property. By default, the header icon position is set to `End`.
+The `Accordion` allows you to customize the position of the header icon in each Accordion item using the `HeaderIconPosition` property. By default, the header icon position is set to `End`.
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}
@@ -218,11 +218,11 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion Maui Accordion Header icon position](Images\appearance\maui-accordion-header-position-start.png)
+![Syncfusion MAUI Accordion Header icon position](Images\appearance\maui-accordion-header-position-start.png)
 
 ## Header background color customization
 
-The `SfAccordion` allows you to customize the background color of the expander header by using the `HeaderBackground` property of the `AccordionItem`.
+The `Accordion` allows you to customize the background color of the Expander header by using the `HeaderBackground` property of the `AccordionItem`.
 
 {% tabs %}
 {% highlight xaml hl_lines="3" %}
@@ -421,11 +421,11 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion Maui Accordion Header background color customization](Images\appearance\maui-accordion-header-background-color.png)
+![Syncfusion MAUI Accordion Header background color customization](Images\appearance\maui-accordion-header-background-color.png)
 
 ## Icon color customization
 
-The `SfAccordion` allows you to customize the color of the expander icon by using the `HeaderIconColor` property.
+The `Accordion` allows you to customize the color of the Expander icon by using the `HeaderIconColor` property.
 
 {% tabs %}
 {% highlight xaml hl_lines="3" %}
@@ -625,11 +625,11 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion Maui Accordion Icon color customization](Images\appearance\maui-accordion-icon-color.png)
+![Syncfusion MAUI Accordion Icon color customization](Images\appearance\maui-accordion-icon-color.png)
 
-## Visual State Manager
+## Visual state manager
 
-The appearance of the `SfAccordion` can be customized using the following `VisualStates`:
+The appearance of the `Accordion` can be customized using the following `VisualStates`:
 
 * Expanded
 * Collapsed
@@ -728,4 +728,4 @@ The following properties can be set through the `VisualState` setters:
 {% endhighlight %}
 {% endtabs %}
 
-![Syncfusion Maui Accordion Expanded and collapsed visual states](Images/appearance/maui-accordion-with-visual-state-manager.gif)
+![Syncfusion MAUI Accordion Expanded and collapsed visual states](Images/appearance/maui-accordion-with-visual-state-manager.gif)

@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui chart performance, maui chart optimization, .net maui suspend notification, syncfusion maui chart performance, cartesian performance maui, .net maui chart real-time updates.
 ---
 
-# Performance in .NET MAUI Chart (SfCartesianChart)
+# Performance in .NET MAUI chart
 
 The .NET MAUI Chart provides performance optimization techniques to efficiently handle large datasets and dynamic data updates.
 

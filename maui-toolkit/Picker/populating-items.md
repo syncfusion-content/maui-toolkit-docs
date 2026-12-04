@@ -7,11 +7,11 @@ control: SfPicker
 documentation: ug
 ---
 
-# Populating Items in .NET MAUI Picker control
+# Populating items in .NET MAUI Picker control
 
 In .NET MAUI, you can bind a Picker control to an external data source by setting its ItemsSource property to an ObservableCollection. This enables the Picker to display and update data from the collection.
 
-Set the [ItemSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerColumn.html#Syncfusion_Maui_Toolkit_Picker_PickerColumn_ItemsSource) property in the [PickerColumn](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerColumn.html) class as shown in the following code to bind the item source in the picker.
+Set the [ItemSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerColumn.html#Syncfusion_Maui_Toolkit_Picker_PickerColumn_ItemsSource) property in the [PickerColumn](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerColumn.html) class as shown in the following code to bind the item source in the Picker.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -49,11 +49,11 @@ Set the [ItemSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui
 
 ## Multi-column items
 
-The picker populates the items as Multi-column based on the columns value.
+The Picker populates the items as Multi-column based on the columns value.
 
-Collection of items can be created and assigned to a Collection based on index value, and each index is a column of picker.
+Collection of items can be created and assigned to a Collection based on index value, and each index is a column of Picker.
 
-The following code example encapsulate how to populate Country and Cities in each column of picker.
+The following code example encapsulate how to populate Country and Cities in each column of Picker.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -167,7 +167,7 @@ The unselected item [TextStyle](https://help.syncfusion.com/cr/maui-toolkit/Sync
 
 ## Adding custom view to items
 
-In picker control, the items can be customized with a custom view of all items by the [ItemTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html#Syncfusion_Maui_Toolkit_Picker_SfPicker_ItemTemplate) and assign a custom view to the `ItemTemplate`.
+In Picker control, the items can be customized with a custom view of all items by the [ItemTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html#Syncfusion_Maui_Toolkit_Picker_SfPicker_ItemTemplate) and assign a custom view to the `ItemTemplate`.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}

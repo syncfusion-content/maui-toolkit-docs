@@ -7,9 +7,9 @@ control: SfPullToRefresh
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI PullToRefresh Control
+# Getting started with .NET MAUI PullToRefresh control
 
-This section provides instructions for setting up and configuring PullToRefresh control (SfPullToRefresh) in your .NET MAUI application. Follow the steps below to integrate a basic PullToRefresh component into your project.
+This section provides instructions for setting up and configuring PullToRefresh control in your .NET MAUI application. Follow the steps below to integrate a basic PullToRefresh component into your project.
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}
@@ -120,7 +120,7 @@ using Syncfusion.Maui.Toolkit.PullToRefresh;
 
 ## Step 5: Add the PullToRefresh component
 
-The `PullableContent` view serves as the designated area where users can initiate the pull-to-refresh action, enabling them to refresh and update the content within the view.
+The `PullableContent` view serves as the designated area where users can initiate the Pull-to-Refresh action, enabling them to refresh and update the content within the view.
 
 To show the progress indicator while updating the view, set `IsRefreshing` property to `True` using `Refreshing` event. Once view is updated, remove the progress indicator by setting `IsRefreshing` property to `False`.
 

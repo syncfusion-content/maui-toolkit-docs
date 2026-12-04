@@ -10,7 +10,7 @@ documentation: ug
 
 ## Animation duration
 
-The `SfExpander` allows you to customize the duration of the expanding and collapsing animations by using the `AnimationDuration` property. By default, the animation duration is set to `300 milliseconds`.
+The `Expander` allows you to customize the duration of the expanding and collapsing animations by using the `AnimationDuration` property. By default, the animation duration is set to `300 milliseconds`.
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}
@@ -24,7 +24,7 @@ The `SfExpander` allows you to customize the duration of the expanding and colla
 
 ## Animation easing
 
-The `SfExpander` allows you to customize the rate of change of parameters over time or the animation style by using the `AnimationEasing` property. By default, the animation easing is set to `Linear`.
+The `Expander` allows you to customize the rate of change of parameters over time or the animation style by using the `AnimationEasing` property. By default, the animation easing is set to `Linear`.
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}
@@ -38,7 +38,7 @@ expander.AnimationEasing = ExpanderAnimationEasing.SinOut;
 
 ## Expand and collapse 
 
-The `SfExpander` allows users to programmatically expand or collapse its content using the `IsExpanded` property. Users can manage the expand and collapse actions by handling the `Expanding` and `Collapsing` events.
+The `Expander` allows users to programmatically expand or collapse its content using the `IsExpanded` property. Users can manage the expand and collapse actions by handling the `Expanding` and `Collapsing` events.
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}
@@ -52,32 +52,32 @@ expander.IsExpanded = true;
 
 ## Events 
 
-There are four built-in events in the SfExpander control namely:
+There are four built-in events in the Expander control namely:
 
 * `Expanding`
 * `Expanded`
 * `Collapsing`
 * `Collapsed`
 
-The events are fired in sequence when the expander state changes:
+The events are fired in sequence when the Expander state changes:
 
 ### Expand sequence
 
-1. `Expanding` is triggered before the expander starts expanding.
+1. `Expanding` is triggered before the Expander starts expanding.
 2. If the action is not canceled, the expand animation runs.
-3. `Expanded` is triggered after the expander is fully expanded.
+3. `Expanded` is triggered after the Expander is fully expanded.
 
 ### Collapse sequence
 
-1. `Collapsing` is triggered before the expander starts collapsing.
+1. `Collapsing` is triggered before the Expander starts collapsing.
 2. If the action is not canceled, the collapse animation runs.
-3. `Collapsed` is triggered after the expander is fully collapsed.
+3. `Collapsed` is triggered after the Expander is fully collapsed.
 
 These events can be used together to validate user actions, prevent state changes, log activity, update UI elements, or execute custom business logic during the expand and collapse life cycle.
 
-### Expanding Event
+### Expanding event
 
-The `Expanding` event will be triggered when the expander control is being expanded.Expansion can be canceled using the `ExpandingAndCollapsingEventArgs`, which includes the following property:
+The `Expanding` event will be triggered when the Expander control is being expanded.Expansion can be canceled using the `ExpandingAndCollapsingEventArgs`, which includes the following property:
 
 * `Cancel`: Indicates that the expansion or collapse action should be canceled.
 
@@ -94,9 +94,9 @@ private void SfExpander_Expanding(object sender, ExpandingAndCollapsingEventArgs
 {% endhighlight %}
 {% endtabs %}
 
-### Expanded Event
+### Expanded event
 
-The `Expanded` event is triggered when the expander is fully expanded. You can execute your own code when this event occurs.
+The `Expanded` event is triggered when the Expander is fully expanded. You can execute your own code when this event occurs.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -111,9 +111,9 @@ private void SfExpander_Expanded(object sender, ExpandedAndCollapsedEventArgs e)
 {% endhighlight %}
 {% endtabs %}
 
-### Collapsing Event
+### Collapsing event
 
-The `Collapsing` event will be triggered when the expander control is being collapsed.Collapsing can be canceled using the `ExpandingAndCollapsingEventArgs`, which includes the following property:
+The `Collapsing` event will be triggered when the Expander control is being collapsed.Collapsing can be canceled using the `ExpandingAndCollapsingEventArgs`, which includes the following property:
 
 * `Cancel`: Indicates that the expansion or collapse action should be canceled.
 
@@ -130,9 +130,9 @@ private void SfExpander_Collapsing(object sender, ExpandingAndCollapsingEventArg
 {% endhighlight %}
 {% endtabs %}
 
-### Collapsed Event 
+### Collapsed event 
 
-The `Collapsed` event is triggered when the expander is collapsed. You can execute your own code when this event occurs.
+The `Collapsed` event is triggered when the Expander is collapsed. You can execute your own code when this event occurs.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}

@@ -7,7 +7,7 @@ control: SfSparkChart
 documentation: ug
 ---
 
-# Customize Data Points in .NET MAUI Spark Charts
+# Customize data points in .NET MAUI spark charts
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Spark Charts** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/spark-charts/getting-started)** guide.
 
@@ -23,7 +23,7 @@ The color of the first, last, high, low, and negative data points can be customi
 * [LowPointFill](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkLineChart.html#Syncfusion_Maui_Toolkit_SparkCharts_SfSparkLineChart_LowPointFill) - Used to highlight the lowest point.
 * [NegativePointsFill](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkLineChart.html#Syncfusion_Maui_Toolkit_SparkCharts_SfSparkLineChart_NegativePointsFill) - Used to highlight the negative points.
 
-The following code snippet demonstrates how to customize the data points in a spark line chart.
+The following code snippet demonstrates how to customize the data points in a Spark Line Chart.
 
 {% tabs %}
 
@@ -60,11 +60,11 @@ this.Content = sparkchart;
 
 {% endtabs %}
 
-N> [NegativePointsFill](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkLineChart.html#Syncfusion_Maui_Toolkit_SparkCharts_SfSparkLineChart_NegativePointsFill) is applicable only to [SfSparkColumnChart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkColumnChart.html) and [SfSparkWinLossChart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkWinLossChart.html).
+N> [NegativePointsFill](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkLineChart.html#Syncfusion_Maui_Toolkit_SparkCharts_SfSparkLineChart_NegativePointsFill) is applicable only to [Spark Column Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkColumnChart.html) and [Spark Win-Loss Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkWinLossChart.html).
 
 ![Customized data points in .NET MAUI Spark Line Chart](customize_datapoints_images/MAUI_Line_segments.png)
 
-The following code snippet demonstrates how to customize the segments in a spark column chart.
+The following code snippet demonstrates how to customize the segments in a Spark Column Chart.
 
 {% tabs %}
 
@@ -105,7 +105,7 @@ this.Content = sparkchart;
 
 ## Padding
 
-The [Padding](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkChart.html#Syncfusion_Maui_Toolkit_SparkCharts_SfSparkChart_Padding) property represents the distance between the spark chart and its surrounding plot area. Padding can be applied in a specific direction or in all directions. The default value is `0`. Padding can be applied to all spark chart types.
+The [Padding](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkChart.html#Syncfusion_Maui_Toolkit_SparkCharts_SfSparkChart_Padding) property represents the distance between the Spark Chart and its surrounding plot area. Padding can be applied in a specific direction or in all directions. The default value is `0`. Padding can be applied to all Spark Chart types.
 
 {% tabs %}
 

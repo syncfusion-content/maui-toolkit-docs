@@ -7,15 +7,15 @@ control: SfShimmer
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Shimmer Control
+# About Syncfusion® .NET MAUI Shimmer control
 
-Syncfusion<sup>&reg;</sup> .NET MAUI Shimmer ([SfShimmer](https://www.syncfusion.com/maui-controls/maui-shimmer)) control can increase an application's responsiveness by displaying a Shimmer effect while the content is loading or processing in the background.
+Syncfusion<sup>&reg;</sup> .NET MAUI Shimmer ([Shimmer](https://www.syncfusion.com/maui-controls/maui-shimmer)) control can increase an application's responsiveness by displaying a Shimmer effect while the content is loading or processing in the background.
 
 ![Multiple Shimmer View in .NET MAUI.](images/overview/maui-multiple-shimmer-views.gif)
 
 ## Business use cases
 
-- Mobile applications that require loading placeholders for lists, cards, or content-heavy screens.  
+- Mobile applications that require loading placeholders for lists, Cards, or content-heavy screens.  
 - Data-driven applications that display temporary UI while data is fetched from services or APIs.  
 - Dashboard applications that provide visual feedback during data refresh or processing operations.  
 - Content-driven apps that require smooth transition between loading and loaded states.  
@@ -34,7 +34,7 @@ Syncfusion<sup>&reg;</sup> .NET MAUI Shimmer ([SfShimmer](https://www.syncfusion
 - [Linear Progress Bar](https://help.syncfusion.com/maui-toolkit/linearprogressbar/overview) for horizontal progress indication.
 - [Pull To Refresh](https://help.syncfusion.com/maui-toolkit/pull-to-refresh/overview) for refresh actions.  
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/shimmer/getting-started) shows a step‑by‑step guide to begin using the Shimmer control.  
 - [Customization](https://help.syncfusion.com/maui-toolkit/shimmer/customization) explains how to customize Shimmer appearance and animations.  

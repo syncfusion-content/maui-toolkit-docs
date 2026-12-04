@@ -116,7 +116,7 @@ The [GridSplitterResizingEventArgs](https://help.syncfusion.com/cr/maui-toolkit/
 | `Indexes` | Gets the zero-based indexes of the panes involved in the resize operation. The first value represents the leading pane, and the second value represents the trailing pane. |
 |`Panes` | Gets the affected panes involved in the resize operation. The first item is the leading pane, and the second item is the trailing pane. |
 
-### Handle Resizing event
+### Handle resizing event
 
 {% tabs %}
 {% highlight xaml %}
@@ -289,7 +289,7 @@ The [GridSplitterPaneCollapsingEventArgs](https://help.syncfusion.com/cr/maui-to
 | `Indexes` | Gets the zero-based indexes of the panes involved in the collapse operation. The first value represents the pane being collapsed, and the second value represents its adjacent pane. |
 | `Panes` | Gets the affected panes involved in the collapse operation. The first item is the pane being collapsed, and the second item is its adjacent pane. |
 
-### Handle Collapsing event
+### Handle collapsing event
 
 {% tabs %}
 {% highlight xaml %}
@@ -375,7 +375,7 @@ The [GridSplitterPaneCollapsedEventArgs](https://help.syncfusion.com/cr/maui-too
 |`Indexes` | Gets the zero-based indexes of the panes involved in the collapse operation. The first value represents the collapsed pane, and the second value represents its adjacent pane. |
 | `Panes` | Gets the affected panes involved in the collapse operation. The first item is the collapsed pane, and the second item is its adjacent pane. |
 
-### Handle Collapsed event
+### Handle collapsed event
 
 {% tabs %}
 {% highlight xaml %}
@@ -462,7 +462,7 @@ The [GridSplitterPaneExpandingEventArgs](https://help.syncfusion.com/cr/maui-too
 | `Indexes` | Gets the zero-based indexes of the panes involved in the expand operation. The first value represents the pane being expanded, and the second value represents its adjacent pane. |
 | `Panes` | Gets the affected panes involved in the expand operation. The first item is the pane being expanded, and the second item is its adjacent pane. |
 
-### Handle Expanding event
+### Handle expanding event
 
 {% tabs %}
 {% highlight xaml %}
@@ -548,7 +548,7 @@ The [GridSplitterPaneExpandedEventArgs](https://help.syncfusion.com/cr/maui-tool
 | `Indexes` | Gets the zero-based indexes of the panes involved in the expand operation. The first value represents the expanded pane, and the second value represents its adjacent pane. |
 | `Panes` | Gets the affected panes involved in the expand operation. The first item is the expanded pane, and the second item is its adjacent pane. |
 
-### Handle Expanded event
+### Handle expanded event
 
 {% tabs %}
 {% highlight xaml %}

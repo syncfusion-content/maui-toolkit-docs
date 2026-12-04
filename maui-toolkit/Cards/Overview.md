@@ -7,27 +7,27 @@ control : Cards
 documentation : ug
 ---
 
-# About Syncfusion® .NET MAUI Cards Control 
+# About Syncfusion® .NET MAUI Cards control 
 
-The Syncfusion® .NET MAUI Cards ([SfCards](https://www.syncfusion.com/maui-controls/maui-cards)) control empowers you to generate either a removable card or a stack of Cards, with only one card being visible initially, requires a swipe to reveal the subsequent card.
+The Syncfusion® .NET MAUI Cards ([Cards](https://www.syncfusion.com/maui-controls/maui-cards)) control empowers you to generate either a removable Card or a stack of Cards, with only one Card being visible initially, requires a swipe to reveal the subsequent Card.
 
-   ![overview in MAUI SfCardLayout](images/maui-card-overview.gif)
+   ![overview in MAUI Card Layout](images/maui-card-overview.gif)
 
 ## Business use cases
 
 - Mobile applications that require swipe-based navigation for content browsing or recommendations.
 - E-commerce applications that display product Cards with interactive swipe actions.
-- Dashboard and productivity apps that use card layouts for compact and organized data presentation.
-- Social or content apps that require card stacking and gesture-based interactions for user engagement.
+- Dashboard and productivity apps that use Card layouts for compact and organized data presentation.
+- Social or content apps that require Card stacking and gesture-based interactions for user engagement.
 
 ## Key features
 
-- **Removable card support** allows creating Cards that can be dismissed through user interaction.
+- **Removable Card support** allows creating Cards that can be dismissed through user interaction.
 - **Swipe interaction** enables dismissing Cards in left and right directions for intuitive navigation.
 - **Dismissal control** allows restricting or customizing when Cards can be removed.
 - **Card stack layout** allows displaying multiple Cards in a stacked format with one visible at a time.
 - **Multi-directional swipe support** enables dismissing and retrieving Cards in left, right, top, and bottom directions.
-- **Swiped card visibility control** allows handling how dismissed Cards are displayed or restored.
+- **Swiped Card visibility control** allows handling how dismissed Cards are displayed or restored.
 
 ## Globalization
 
@@ -78,15 +78,15 @@ The following table summarizes the globalization support available in this contr
 
 ## Related controls
 
-- [Carousel View](https://help.syncfusion.com/maui-toolkit/carousel-view/overview) for swipe-based item navigation using carousel layouts.  
+- [Carousel View](https://help.syncfusion.com/maui-toolkit/carousel-view/overview) for swipe-based item navigation using Carousel layouts.  
 - [Navigation Drawer](https://help.syncfusion.com/maui-toolkit/navigationdrawer/overview) for presenting grouped content in sliding panels.  
 - [Accordion](https://help.syncfusion.com/maui-toolkit/accordion/overview) for organizing collapsible content sections.  
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/cards/getting-started) shows how to begin using the Cards control step by step.  
-- [Customization](https://help.syncfusion.com/maui-toolkit/cards/customization) shows how to configure appearance and behavior of cards.
-- [Bindable Layout](https://help.syncfusion.com/maui-toolkit/cards/bindablelayout) explains how to bind card items to collections.
+- [Customization](https://help.syncfusion.com/maui-toolkit/cards/customization) shows how to configure appearance and behavior of Cards.
+- [Bindable Layout](https://help.syncfusion.com/maui-toolkit/cards/bindablelayout) explains how to bind Card items to collections.
 - [UI Kit](https://www.syncfusion.com/demos/maui#maui-ui-control) provides interactive demos and ready-made UI examples.
 
 ## Resources

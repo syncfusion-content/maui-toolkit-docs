@@ -8,9 +8,9 @@ control: SfAccrodion
 
 # Overview of .NET MAUI Accordion
 
-The **[.NET MAUI Accordion](https://www.syncfusion.com/maui-controls/maui-accordion)** (SfAccordion) offers a vertically collapsible panel with stacked headers, allowing the expansion or collapse of one or multiple items simultaneously.
+The **[.NET MAUI Accordion](https://www.syncfusion.com/maui-controls/maui-accordion)** offers a vertically collapsible panel with stacked headers, allowing the expansion or collapse of one or multiple items simultaneously.
 
-![.NET MAUI accordion overview ](Images/overview_images/accordion_overview.png)
+![.NET MAUI Accordion overview ](Images/overview_images/accordion_overview.png)
 
 ## Business use cases
 
@@ -82,7 +82,7 @@ The following table summarizes the globalization support available in this contr
 - [Navigation Drawer](https://help.syncfusion.com/maui-toolkit/navigationdrawer/overview) for slide‑in navigation panels and grouped menus.
 - [Tab View](https://help.syncfusion.com/maui-toolkit/tabview/overview) for organizing content into tabbed sections.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/accordion/getting-started) shows how to begin using the Accordion step by step.
 - [Bindable Layout](https://help.syncfusion.com/maui-toolkit/accordion/bindablelayout) explains how to bind Accordion items to collections.

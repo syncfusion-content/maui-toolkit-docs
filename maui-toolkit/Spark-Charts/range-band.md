@@ -8,11 +8,11 @@ documentation: ug
 keywords: .NET MAUI spark chart range band, MAUI range band, range band customization, Syncfusion MAUI spark chart range band, .NET MAUI shaded region spark chart, spark chart Y-axis range band, .NET MAUI range band highlight region
 ---
 
-# Range Band in .NET MAUI Spark Charts
+# Range band in .NET MAUI spark charts
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Spark Charts** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/spark-charts/getting-started)** guide.
 
-Range bands are used to highlight a particular region in the spark chart along the Y-axis, making it easy to identify specific value ranges or thresholds. Range bands are supported across all spark chart types.
+Range bands are used to highlight a particular region in the Spark Chart along the Y-axis, making it easy to identify specific value ranges or thresholds. Range bands are supported across all Spark Chart types.
 
 ## Configure range band
 

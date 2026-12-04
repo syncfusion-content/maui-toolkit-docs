@@ -7,7 +7,7 @@ control: SfPullToRefresh
 documentation: ug
 --- 
 
-# Events in .NET MAUI SfPullToRefresh (SfPullToRefresh)
+# Events in .NET MAUI Pull-to-Refresh
 
 There are three built-in events in the PullToRefresh control, namely:
 

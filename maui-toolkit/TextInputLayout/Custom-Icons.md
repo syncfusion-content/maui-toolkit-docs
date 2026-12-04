@@ -8,9 +8,9 @@ documentation: ug
 keywords: .net maui text input layout, syncfusion text input layout, text input layout maui, .net maui leading icon entry.
 ---
 
-# Custom Icons in .NET MAUI Text Input Layout
+# Custom icons in .NET MAUI Text Input Layout
 
-Any custom icons can be added to the leading edge or the trailing edge of the input view in the text input layout control. The events and commands related to the custom icons should be handled at the application level.
+Any custom icons can be added to the leading edge or the trailing edge of the input view in the Text Input Layout control. The events and commands related to the custom icons should be handled at the application level.
 
 Unicode or font icons for the labels can be displayed as icons.
 
@@ -52,7 +52,7 @@ inputLayout.Content = new Entry();
 
 ![.NET MAUI Text Input Layout with Leading view.](images/CustomIcons/LeadingView.png)
 
-## Trailing  view
+## Trailing view
 
 A label can be added as a trailing icon for the input view by setting the [TrailingView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_TrailingView) property. It can be positioned either inside or outside the container of the input view by setting the [TrailingViewPosition](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_TrailingViewPosition) property. By default, it is positioned as [Inside](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.ViewPosition.html#Syncfusion_Maui_Toolkit_TextInputLayout_ViewPosition_Inside).
 

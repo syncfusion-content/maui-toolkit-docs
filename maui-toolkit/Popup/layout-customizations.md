@@ -7,26 +7,26 @@ control: SfPopup
 documentation: ug
 ---
 
-# Layout Customizations in MAUI Popup (SfPopup)
+# Layout customizations in MAUI Popup
 
 ## Popup appearance mode for footer
 
-The `SfPopup` supports two types of `AppearanceMode`. By default, the `OneButton` is set. Change the appearance by using the `AppearanceMode` property.
+The `Popup` supports two types of `AppearanceMode`. By default, the `OneButton` is set. Change the appearance by using the `AppearanceMode` property.
 
-The two different appearance modes in the SfPopup are as follows:
+The two different appearance modes in the Popup are as follows:
 <table>
 <tr>
 <th>Modes</th>
 <th>Description</th></tr>
 <tr>
 <td>{{'`OneButton`'| markdownify }}</td>
-<td>Shows the <code>SfPopup</code> with one button (accept button) in the footer view. This is the default value.</td></tr>
+<td>Shows the <code>Popup</code> with one Button (accept Button) in the footer view. This is the default value.</td></tr>
 <tr>
 <td>{{'`TwoButton`'| markdownify }}</td>
-<td>Shows the <code>SfPopup</code> with two buttons (accept & decline buttons) in the footer view.</td></tr>
+<td>Shows the <code>Popup</code> with two buttons (accept & decline buttons) in the footer view.</td></tr>
 </table>
 
-In the following code example, set the `AppearanceMode` property as `OneButton`, which displays only the Accept button in the footer view.
+In the following code example, set the `AppearanceMode` property as `OneButton`, which displays only the Accept Button in the footer view.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="11" %}
@@ -68,7 +68,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![.NET MAUI Popup with accept button](Images/layout-customizations/maui-popup-appearance-mode-one-button.png)
+![.NET MAUI Popup with accept Button](Images/layout-customizations/maui-popup-appearance-mode-one-button.png)
 
 In the following code example, set the `AppearanceMode` property as `TwoButton`, which displays both Accept and Decline buttons in the footer view.
 
@@ -247,7 +247,7 @@ public partial class MainPage : ContentPage
 
 ![.NET MAUI Popup with close icon](Images/layout-customizations/maui-popup-with-close-icon.png)
 
-## Customizing popup header
+## Customizing Popup header
 
 Any view can be added as the header content using the `HeaderTemplate` property. Refer to the following code example in which a label is added as a header content.
 
@@ -317,7 +317,7 @@ public partial class MainPage : ContentPage
 
 ### Popup header height
 
-Customize the popup header height using `HeaderHeight` property. Find the code example of the same as follows.
+Customize the Popup header height using `HeaderHeight` property. Find the code example of the same as follows.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="11" %}
@@ -358,7 +358,7 @@ public partial class MainPage : ContentPage
 
 ### Popup header title
 
-Change the popup header title using `HeaderTitle` property. Find the code example of the same as follows.
+Change the Popup header title using `HeaderTitle` property. Find the code example of the same as follows.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="11" %}
@@ -397,7 +397,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-## Customizing popup footer
+## Customizing Popup footer
 
 Any view can be added as the footer content using the `FooterTemplate` property. Refer to the following code example in which a label is added as a footer content.
 
@@ -468,7 +468,7 @@ public partial class MainPage : ContentPage
 
 ### Popup footer height
 
-Customize the popup footer height using `FooterHeight` property. Find the code example of the same as follows.
+Customize the Popup footer height using `FooterHeight` property. Find the code example of the same as follows.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="11" %}
@@ -510,7 +510,7 @@ public partial class MainPage : ContentPage
 
 ### Popup accept and decline buttons text
 
-Change the popup accept and decline buttons text using `AcceptButtonText` and `DeclineButtonText` properties. Find the code example of the same as follows.
+Change the Popup accept and decline buttons text using `AcceptButtonText` and `DeclineButtonText` properties. Find the code example of the same as follows.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="11" %}
@@ -552,9 +552,9 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-## Customizing popup content
+## Customizing Popup content
 
-Any view can be added as popup content by using the `ContentTemplate` property. Refer to the following code example in which a label is added as a popup content.
+Any view can be added as Popup content by using the `ContentTemplate` property. Refer to the following code example in which a label is added as a Popup content.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -619,7 +619,7 @@ public partial class MainPage : ContentPage
 
 ### Popup message
 
-Change the popup content message using `Message` property. Find the code example of the same as follows.
+Change the Popup content message using `Message` property. Find the code example of the same as follows.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="11" %}
@@ -689,9 +689,9 @@ public partial class MainPage : ContentPage
 
 ![.NET MAUI Popup with ShowOverlayAlways](Images/layout-customizations/maui-popup-disable-overlay.png)
 
-### Display popup in Android native embedding
+### Display Popup in Android native embedding
 
-Enables showing `SfPopup` inside apps that embed MAUI content natively. Create the `SfPopup` by passing the current `Activity` and `IMauiContext`, convert the MAUI layout using ToPlatform, and set it as the Activity’s content.
+Enables showing `Popup` inside apps that embed MAUI content natively. Create the `Popup` by passing the current `Activity` and `IMauiContext`, convert the MAUI layout using ToPlatform, and set it as the Activity’s content.
 
 {% tabs %}
 {% highlight c# hl_lines="18 19 20 21 22 37 38" %}
@@ -739,9 +739,9 @@ namespace AndroidApp
 {% endhighlight %}
 {% endtabs %}
 
-### Display popup in iOS native embedding
+### Display Popup in iOS native embedding
 
-Allows showing `SfPopup` in an iOS app that embeds MAUI content natively. Create the popup using the native `UIWindow` and `MauiContext` in the `SceneDelegate`, convert the layout to a `UIView` using ToPlatform, and host it through the window’s `root controller`.
+Allows showing `Popup` in an iOS app that embeds MAUI content natively. Create the Popup using the native `UIWindow` and `MauiContext` in the `SceneDelegate`, convert the layout to a `UIView` using ToPlatform, and host it through the window’s `root controller`.
 
 {% tabs %}
 {% highlight c# hl_lines="27 28 29 30 31 32 51 52 53 54 56 57" %}
@@ -810,9 +810,9 @@ namespace iOSApp
 {% endhighlight %}
 {% endtabs %}
 
-### Show listView as a popup
+### Show listView as a Popup
 
-The `SfPopup` allows loading the `SfListView` as the content of the popup.
+The `Popup` allows loading the `List View` as the content of the Popup.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}

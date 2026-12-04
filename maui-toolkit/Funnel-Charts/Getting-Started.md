@@ -8,9 +8,9 @@ control: SfFunnelChart
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Funnel Chart
+# Getting started with .NET MAUI Funnel Chart
 
-This section explains how to populate the funnel chart with data, a title, data labels, a legend, and tooltips, as well as the essential aspects for getting started with the funnel chart.
+This section explains how to populate the Funnel Chart with data, a title, data labels, a legend, and tooltips, as well as the essential aspects for getting started with the Funnel Chart.
 
 To get started quickly with the [.NET MAUI Funnel Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfFunnelChart.html), you can check the following video.
 
@@ -199,7 +199,7 @@ using Syncfusion.Maui.Toolkit.Charts;
 
 ## Step 6: Populate chart with data
 
-Initialize the [SfFunnelChart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfFunnelChart.html#constructors) and bind the `Data` to it by using the [ItemsSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfFunnelChart.html#Syncfusion_Maui_Toolkit_Charts_SfFunnelChart_ItemsSource) property. The data can be provided through the BindingContext, enabling you to create a customized funnel chart with your own data.
+Initialize the [Funnel Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfFunnelChart.html#constructors) and bind the `Data` to it by using the [ItemsSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfFunnelChart.html#Syncfusion_Maui_Toolkit_Charts_SfFunnelChart_ItemsSource) property. The data can be provided through the BindingContext, enabling you to create a customized Funnel Chart with your own data.
 
 {% tabs %} 
 

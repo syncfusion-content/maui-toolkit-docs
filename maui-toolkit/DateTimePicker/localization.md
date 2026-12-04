@@ -7,9 +7,9 @@ control: SfDateTimePicker
 documentation: ug
 ---
 
-# Localization in .NET MAUI Date Time Picker control
+# Localization in .NET MAUI date Time Picker control
 
-Localization is the process of translating the application resources into different language for the specific cultures. The `SfDateTimePicker` can be localized by adding `resource` file. In `SfDateTimePicker`, provides the support to localize the below strings
+Localization is the process of translating the application resources into different language for the specific cultures. The `Date-Time Picker` can be localized by adding `resource` file. In `Date-Time Picker`, provides the support to localize the below strings
 
    * `Day`
    * `Month`
@@ -50,9 +50,9 @@ public partial class App : Application
 {% endhighlight %}
 {% endtabs %}
 
-   ![Date Time picker Date localization in .NET MAUI Date Picker.](images/localization/maui-date-time-picker-date-localization.png)
+   ![Date Time Picker Date localization in .NET MAUI Date Picker.](images/localization/maui-date-time-picker-date-localization.png)
 
-   ![Date Time picker Time localization in .NET MAUI Date Picker.](images/localization/maui-date-time-picker-time-localization.png)
+   ![Date Time Picker Time localization in .NET MAUI Date Picker.](images/localization/maui-date-time-picker-time-localization.png)
 
 N>
 The required `resx` files with `Build Action` as `EmbeddedResource` (File name should contain culture code) into the `Resources` folder.

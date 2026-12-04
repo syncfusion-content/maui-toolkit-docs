@@ -7,9 +7,9 @@ control: SfNumericEntry
 documentation: ug
 ---
 
-# Basic Features in .NET MAUI Numeric Entry
+# Basic features in .NET MAUI Numeric Entry
 
-## Setting Placeholder Text
+## Setting placeholder text
 
 You can prompt the user with any information using the [Placeholder](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_Placeholder) property. Placeholder text will be displayed only when the value of the [AllowNull](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_AllowNull) property is **true** and the value of the `NumericEntry` control is **null**. The default value of the `Placeholder` property is **string.Empty** (No string will be displayed).
 
@@ -33,7 +33,7 @@ SfNumericEntry.VerticalOptions = LayoutOptions.Center;
 
 ![.NET MAUI Numeric Entry Placeholder Text](GettingStarted_images/placeholder_text.png)
 
-## Placeholder Color
+## Placeholder color
 
 The [PlaceholderColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_PlaceholderColor) property is used to customize the color of the placeholder text in the `NumericEntry`. By default, the placeholder uses the control's default text color.
 
@@ -53,11 +53,11 @@ sfNumericEntry.PlaceholderColor = Colors.Gray;
 {% endhighlight %}
 {% endtabs %}
 
-## Clear button visibility 
+## Clear Button visibility 
 
-The [ShowClearButton](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ShowClearButton) property is used to show or hide the clear button in the `NumericEntry`. By default, visibility of the clear button is enabled.
+The [ShowClearButton](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ShowClearButton) property is used to show or hide the clear Button in the `NumericEntry`. By default, visibility of the clear Button is enabled.
 
-N> The clear button appears only when the text box is focused and the `IsEditable` property value is set to **true**.
+N> The clear Button appears only when the text box is focused and the `IsEditable` property value is set to **true**.
 {% tabs %}
 {% highlight xaml %}
 
@@ -86,9 +86,9 @@ If IsEditable is false
 
 ![.NET MAUI Numeric Entry without Clear Button](GettingStarted_images/clearbutton_collapsed.png)
 
-## Clear Button Color
+## Clear Button color
 
-The [ClearButtonColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ClearButtonColor) property is used to customize the color of the clear button in the `NumericEntry`. By default, the clear button uses the control's default tint.
+The [ClearButtonColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ClearButtonColor) property is used to customize the color of the clear Button in the `NumericEntry`. By default, the clear Button uses the control's default tint.
 
 {% tabs %}
 {% highlight xaml %}
@@ -110,7 +110,7 @@ sfNumericEntry.ClearButtonColor = Colors.Red;
 {% endhighlight %}
 {% endtabs %}
 
-## Value Change Mode
+## Value change mode
 
 The [ValueChangeMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ValueChanged) property determine when the values are updated.
 
@@ -274,11 +274,11 @@ The following image illustrates the result of the above code:
 
 ![HorizontalTextAlignment](GettingStarted_images/textalignment.png)
 
-## Font Customization
+## Font customization
 
 The `NumericEntry` control allows you to customize the appearance of the text using the [TextColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_TextColor), [FontSize](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_FontSize), [FontFamily](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_FontFamily), and [FontAttributes](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_FontAttributes) properties.
 
-### Text Color
+### Text color
 
 The [TextColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_TextColor) property is used to customize the color of the text in the `NumericEntry`. By default, the control uses its standard text color.
 
@@ -298,7 +298,7 @@ sfNumericEntry.TextColor = Colors.Blue;
 {% endhighlight %}
 {% endtabs %}
 
-### Font Size
+### Font size
 
 The [FontSize](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_FontSize) property is used to set the size of the text in the `NumericEntry`. By default, the control uses its standard font size.
 
@@ -318,7 +318,7 @@ sfNumericEntry.FontSize = 20;
 {% endhighlight %}
 {% endtabs %}
 
-### Font Family
+### Font family
 
 The [FontFamily](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_FontFamily) property is used to set the font family for the text in the `NumericEntry`. By default, the control uses the platform/default font family.
 
@@ -338,7 +338,7 @@ sfNumericEntry.FontFamily = "OpenSansRegular";
 {% endhighlight %}
 {% endtabs %}
 
-### Font Attributes
+### Font attributes
 
 The [FontAttributes](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_FontAttributes) property is used to set the font style for the text in the `NumericEntry`. Supported values are `Bold`, `Italic`, and `None`. By default, the control uses its default font attributes.
 
@@ -360,7 +360,7 @@ sfNumericEntry.FontAttributes = FontAttributes.Bold;
 
 ## ReturnType
 
-The `ReturnType` property specifies the return button (e.g., Next, Done, Go) of the keyboard. It helps manage the flow between multiple input fields by defining what happens when the action button is pressed.
+The `ReturnType` property specifies the return Button (e.g., Next, Done, Go) of the keyboard. It helps manage the flow between multiple input fields by defining what happens when the action Button is pressed.
 
 You can define the return key type of [Numeric Entry](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html) by using the ReturnType property.
 
@@ -384,7 +384,7 @@ sfNumericEntry.ReturnType = ReturnType.Next;
 
 ![.NET MAUI Numeric Entry ReturnType](GettingStarted_images/returntype.png)
 
-## Cursor Position
+## Cursor position
 
 The [CursorPosition](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_CursorPosition) property is used to get or set the position of the cursor within the `NumericEntry` control. The cursor position index starts from **0**.
 
@@ -404,7 +404,7 @@ sfNumericEntry.CursorPosition = 3;
 {% endhighlight %}
 {% endtabs %}
 
-## Selection Length
+## Selection length
 
 The [SelectionLength](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_SelectionLength) property is used to get or set the length of the selected text in the `NumericEntry` control. This can be used with the `CursorPosition` property to programmatically select a portion of the numeric text.
 
@@ -426,9 +426,9 @@ sfNumericEntry.SelectionLength = 3;
 {% endhighlight %}
 {% endtabs %}
 
-## Clear button customization
+## Clear Button customization
 
-The [ClearButtonPath](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ClearButtonPath) property allows users to set the path for customizing the appearance of the [Numeric Entry](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html) clear button.
+The [ClearButtonPath](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ClearButtonPath) property allows users to set the path for customizing the appearance of the [Numeric Entry](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html) clear Button.
 
 {% tabs %}
 {% highlight xaml %}
@@ -470,7 +470,7 @@ The following image illustrates the result of the above code:
 
 ![.NET MAUI Numeric Entry ClearButtonPath](GettingStarted_images/clearbuttoncustomization.png)
 
-## Return Command and Return Command Parameter
+## Return command and return command parameter
 
 - `ReturnCommand`, of type ICommand, defines the command to be executed when the return key is pressed.
 - `ReturnCommandParameter`, of type object, specifies the parameter for the `ReturnCommand`.

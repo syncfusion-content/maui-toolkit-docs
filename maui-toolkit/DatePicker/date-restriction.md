@@ -7,11 +7,11 @@ control: SfDatePicker
 documentation: ug
 ---
 
-# Date Restriction in .NET MAUI Date Picker control
+# Date restriction in .NET MAUI Date Picker control
 
 ## Minimum date
 
-The Date picker provides an option to restrict the selection of date items by using the [MinimumDate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDatePicker_MinimumDate) property in [SfDatePicker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html), and you cannot select the dates beyond the minimum date range. The MinimumDate value has to be lesser than the MaximumDate value.
+The Date Picker provides an option to restrict the selection of date items by using the [MinimumDate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDatePicker_MinimumDate) property in [Date Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html), and you cannot select the dates beyond the minimum date range. The MinimumDate value has to be lesser than the MaximumDate value.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="2" %}
@@ -30,11 +30,11 @@ this.Content = datePicker;
 {% endhighlight %}  
 {% endtabs %}
 
-![Minimum date in .NET MAUI Date picker.](images/date-restrictions/maui-date-picker-minimum-date.png)
+![Minimum date in .NET MAUI Date Picker.](images/date-restrictions/maui-date-picker-minimum-date.png)
 
 ## Maximum date
 
-The Date picker provides an option to restrict the selection of date items by using the [MaximumDate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDatePicker_MaximumDate) property in [SfDatePicker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html), and you cannot select the dates beyond the maximum date range.
+The Date Picker provides an option to restrict the selection of date items by using the [MaximumDate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDatePicker_MaximumDate) property in [Date Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html), and you cannot select the dates beyond the maximum date range.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="2" %}
@@ -53,11 +53,11 @@ this.Content = datePicker;
 {% endhighlight %}  
 {% endtabs %}
 
-![Maximum date in .NET MAUI Date picker.](images/date-restrictions/maui-date-picker-maximum-date.png)
+![Maximum date in .NET MAUI Date Picker.](images/date-restrictions/maui-date-picker-maximum-date.png)
 
-## Blackout Dates
+## Blackout dates
 
-The [BlackoutDates](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDatePicker_BlackoutDates) property in the [SfDatePicker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html) component lets you restrict the selection of specific dates. You can specify a list of dates to disable, preventing their selection. This feature helps enforce availability limits, such as blocking certain days in a month.
+The [BlackoutDates](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDatePicker_BlackoutDates) property in the [Date Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html) component lets you restrict the selection of specific dates. You can specify a list of dates to disable, preventing their selection. This feature helps enforce availability limits, such as blocking certain days in a month.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}
@@ -94,6 +94,6 @@ this.Content = datePicker;
 {% endhighlight %}  
 {% endtabs %}
 
-![Blackout dates in .NET MAUI Date picker.](images/date-restrictions/maui-date-picker-blackout-dates.png)
+![Blackout dates in .NET MAUI Date Picker.](images/date-restrictions/maui-date-picker-blackout-dates.png)
 
 N> The `Selection View` will not be applicable when setting `Blackout dates`.

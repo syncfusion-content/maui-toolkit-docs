@@ -7,11 +7,11 @@ control: Chips
 documentation: ug
 ---
 
-# How to Set a Font Icon in .NET MAUI Chips
+# How to set a font icon in .NET MAUI Chips
 
-SfChip is supported to display the font icon by setting `FontImageSource` to its [ImageSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ButtonBase.html#Syncfusion_Maui_Toolkit_ButtonBase_ImageSource) property with following below steps.
+Chip is supported to display the font icon by setting `FontImageSource` to its [ImageSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ButtonBase.html#Syncfusion_Maui_Toolkit_ButtonBase_ImageSource) property with following below steps.
 
-Create the instance for `FontImageSource` and set to `ImageSource` property of SfChip as shown in the below code snippet.
+Create the instance for `FontImageSource` and set to `ImageSource` property of Chip as shown in the below code snippet.
 
 {% tabs %}
 
@@ -66,4 +66,4 @@ Create the instance for `FontImageSource` and set to `ImageSource` property of S
 
 {% endtabs %}
 
-![.NET MAUI chip icon font support](images/AppIcon.png)
+![.NET MAUI Chip icon font support](images/AppIcon.png)

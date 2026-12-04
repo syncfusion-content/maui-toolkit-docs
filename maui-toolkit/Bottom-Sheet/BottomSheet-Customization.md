@@ -41,10 +41,10 @@ SfBottomSheet bottomSheet = new SfBottomSheet
 
 The state of the [Bottom Sheet](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html) can be controlled using the [State](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_Toolkit_BottomSheet_SfBottomSheet_State) property. The default value is `Hidden`. This property accepts the following values:
 
-* **FullExpanded** - The sheet will expand to cover the full screen.
-* **HalfExpanded** - The sheet will expand to cover half of the screen.
-* **Collapsed** - The sheet will remain collapsed at the bottom of the screen.
-* **Hidden** - The sheet will remain hidden.
+* **FullExpanded**: The sheet will expand to cover the full screen.
+* **HalfExpanded**: The sheet will expand to cover half of the screen.
+* **Collapsed**: The sheet will remain collapsed at the bottom of the screen.
+* **Hidden**: The sheet will remain hidden.
 
 The [State](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_Toolkit_BottomSheet_SfBottomSheet_State) property works together with the [AllowedState](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_Toolkit_BottomSheet_SfBottomSheet_AllowedState) property to control the allowed states of the Bottom Sheet.
 
@@ -70,9 +70,9 @@ bottomSheet.State = BottomSheetState.FullExpanded;
 
 The [Bottom Sheet](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html) allows controlling the transition between states using the [AllowedState](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_Toolkit_BottomSheet_SfBottomSheet_AllowedState) property. The default value is `All`, which allows transitions between all available states. This property accepts the following values:
 
-* **FullExpanded** - Allows transitions only between FullExpanded and Collapsed states.
-* **HalfExpanded** - Allows transitions only between HalfExpanded and Collapsed states.
-* **All** - Allows transitions between all available states (FullExpanded, HalfExpanded, Collapsed, and Hidden).
+* **FullExpanded**: Allows transitions only between FullExpanded and Collapsed states.
+* **HalfExpanded**: Allows transitions only between HalfExpanded and Collapsed states.
+* **All**: Allows transitions between all available states (FullExpanded, HalfExpanded, Collapsed, and Hidden).
 
 {% tabs %}	
 {% highlight xaml %}
@@ -265,8 +265,8 @@ bottomSheet.CollapsedHeight = 150;
 
 The [ContentWidthMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_Toolkit_BottomSheet_SfBottomSheet_ContentWidthMode) property allows you to adjust the width of the [Bottom Sheet](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html). The default value is `Full`.
 
-* **Full** - The sheet will occupy the entire screen width.
-* **Custom** - The sheet will adjust its width based on the value set in the [BottomSheetContentWidth](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_Toolkit_BottomSheet_SfBottomSheet_BottomSheetContentWidth) property.
+* **Full**: The sheet will occupy the entire screen width.
+* **Custom**: The sheet will adjust its width based on the value set in the [BottomSheetContentWidth](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_Toolkit_BottomSheet_SfBottomSheet_BottomSheetContentWidth) property.
 
 The [BottomSheetContentWidth](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_Toolkit_BottomSheet_SfBottomSheet_BottomSheetContentWidth) property allows you to adjust the width of the `Bottom Sheet` when it is in `Custom` content width mode. The default value is `300`.
 
@@ -318,7 +318,7 @@ SfBottomSheet bottomSheet = new SfBottomSheet
 {% endhighlight %}
 {% endtabs %}
 
-### Grabber width and Grabber height
+### Grabber width and grabber height
 
 The [GrabberWidth](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_Toolkit_BottomSheet_SfBottomSheet_GrabberWidth) and [GrabberHeight](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_Toolkit_BottomSheet_SfBottomSheet_GrabberHeight) properties of the [Bottom Sheet](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html) specify the width and height of the grabber element. By default, the GrabberWidth property is set to `32`, and the GrabberHeight property is set to `4`.
 
@@ -418,7 +418,7 @@ SfBottomSheet bottomSheet = new SfBottomSheet
 
 ## Animation duration
 
-The [AnimationDuration](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_Toolkit_BottomSheet_SfBottomSheet_AnimationDuration) property in `Bottom Sheet` is used to control the duration of the animation when opening and closing the bottom sheet. It allows you to customize how fast or slow the transition occurs.
+The [AnimationDuration](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.BottomSheet.SfBottomSheet.html#Syncfusion_Maui_Toolkit_BottomSheet_SfBottomSheet_AnimationDuration) property in `Bottom Sheet` is used to control the duration of the animation when opening and closing the Bottom Sheet. It allows you to customize how fast or slow the transition occurs.
 
 {% tabs %}	
 {% highlight xaml %}

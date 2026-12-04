@@ -7,7 +7,7 @@ platform: maui
 documentation: ug
 ---
 
-# Syncfusion® .NET MAUI Toolkit Agent Skills for AI Assistants
+# Syncfusion® .NET MAUI Toolkit agent skills for AI assistants
 
 This guide introduces **Syncfusion® .NET MAUI Toolkit Skills**, a knowledge package that enables AI assistants (VS Code, Cursor, CodeStudio, etc.) to understand and generate accurate Syncfusion® .NET MAUI Toolkit code using official APIs, patterns, and theming guidelines.
 
@@ -21,11 +21,11 @@ Before installing Syncfusion® .NET MAUI Toolkit Agent Skills, ensure the follow
 - MAUI application (existing or new); see [Quick Start](https://help.syncfusion.com/maui-toolkit/introduction/overview)
 - A supported AI agent or IDE that integrates with the Skills CLI (VS Code, Syncfusion® Code Studio, Cursor, etc.)
 
-## Key Benefits
+## Key benefits
 
-1. **Component Usage & API Knowledge** - Curated, Skill-based guidance that captures how to add, configure, and compose Syncfusion® .NET MAUI Toolkit components, including key properties, events, required NuGet packages, and common integration patterns.
-2. **Patterns & Best Practices** - Practical recommendations for API structures, MVVM data-binding approaches, and feature configuration workflows (for example sorting, and filtering for data components). All guidance is authored directly within the Skill file rather than being fetched from documentation.
-3. **Design-System Guidance** - Includes information related to themes, dark/light variants, and icon usage patterns across Syncfusion®.NET MAUI Toolkit components.
+1. **Component Usage & API Knowledge**: Curated, Skill-based guidance that captures how to add, configure, and compose Syncfusion® .NET MAUI Toolkit components, including key properties, events, required NuGet packages, and common integration patterns.
+2. **Patterns & Best Practices**: Practical recommendations for API structures, MVVM data-binding approaches, and feature configuration workflows (for example sorting, and filtering for data components). All guidance is authored directly within the Skill file rather than being fetched from documentation.
+3. **Design-System Guidance**: Includes information related to themes, dark/light variants, and icon usage patterns across Syncfusion®.NET MAUI Toolkit components.
 
 ## Installation
 
@@ -114,7 +114,7 @@ This registers the Syncfusion® toolkit skill pack so that AI assistants can aut
 
 To learn more about the Skills CLI, refer [here](https://skills.sh/docs).
 
-## How Syncfusion® Toolkit Agent Skills Work
+## How Syncfusion® Toolkit agent skills work
 
 1. **Reads relevant Skill files based on queries**, retrieving component usage patterns, APIs, and best‑practice guidance from installed Syncfusion® Toolkit Skills. The assistant initially loads only skill names and descriptions, then dynamically loads the required skill and reference files as needed to provide accurate Syncfusion® guidance.
 2. **Enforces Syncfusion® best practices**, including:
@@ -123,7 +123,7 @@ To learn more about the Skills CLI, refer [here](https://skills.sh/docs).
    - Adding the correct theme resource dictionaries and style imports.
 3. **Generates component-accurate code**, avoiding invalid properties or unsupported patterns.
 
-### Using the AI Assistant
+### Using the AI assistant
 
 Once skills are installed, the assistant can be used to generate and update Syncfusion® .NET MAUI Toolkit code for tasks such as:
 
@@ -131,11 +131,11 @@ Once skills are installed, the assistant can be used to generate and update Sync
 - "Create a date selection interface using DatePicker."
 - "Apply the Material Dark theme to all Syncfusion® toolkit components."
 
-## Skills CLI Commands
+## Skills CLI commands
 
 After installation, manage Syncfusion® Toolkit Agent Skills using the following commands:
 
-### List Skills
+### List skills
 
 View all installed skills in your current project or global environment:
 
@@ -147,7 +147,7 @@ npx skills list
 {% endhighlight %}
 {% endtabs %}
 
-### Remove a Skill
+### Remove a skill
 
 Uninstall a specific skill from your environment:
 
@@ -161,7 +161,7 @@ npx skills remove <skill-name>
 
 Replace `<skill-name>` with the name of the skill you want to remove (for example, `syncfusion-maui-toolkit-button`).
 
-### Check for Updates
+### Check for updates
 
 Check if updates are available for your installed skills:
 
@@ -173,7 +173,7 @@ npx skills check
 {% endhighlight %}
 {% endtabs %}
 
-### Update All Skills
+### Update all skills
 
 Update all installed skills to their latest versions:
 
