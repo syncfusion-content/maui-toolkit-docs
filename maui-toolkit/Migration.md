@@ -12,7 +12,7 @@ documentation: UG
 To ensure a smooth migration from **Syncfusion<sup>®</sup> .NET MAUI** to the **Syncfusion<sup>®</sup> Toolkit for .NET MAUI** controls, we have designed the Toolkit components to closely resemble those in Syncfusion<sup>®</sup> .NET MAUI. This approach minimizes the changes required during migration, with the primary difference being the use of toolkit-specific namespaces.
 By preserving similar APIs and functionality, developers can easily update their existing projects to use the new toolkit with minimal code modifications. Refer to the table below for a detailed overview of the necessary changes:
 
-## XAML namespaces
+## XAML Namespaces
 
 <table>
 <tr>
@@ -155,7 +155,7 @@ By preserving similar APIs and functionality, developers can easily update their
 </tr>
 </table>
 
-## C# namespaces
+## C# Namespaces
 
 <table>
 <tr>
@@ -292,7 +292,7 @@ By preserving similar APIs and functionality, developers can easily update their
 </tr>
 </table>
 
-## C# methods
+## C# Methods
 
 <table>
 <tr>

@@ -9,7 +9,7 @@ documentation: ug
  
 # About Syncfusion® .NET MAUI Segmented Control
 
-The Syncfusion<sup>&reg;</sup> [.NET MAUI Segmented Control](https://www.syncfusion.com/maui-controls/maui-segmented-control) provides options from a linear set of segments containing text, an icon, or both. Each segment is a discrete Button, allowing you to select choices in a user-friendly manner.
+The Syncfusion<sup>&reg;</sup> [.NET MAUI Segmented Control](https://www.syncfusion.com/maui-controls/maui-segmented-control) provides options from a linear set of segments containing text, an icon, or both. Each segment is a discrete button, allowing you to select choices in a user-friendly manner.
 
 ![.NET MAUI Segmented Control overview ](images/overview/segment_overview.png)
 

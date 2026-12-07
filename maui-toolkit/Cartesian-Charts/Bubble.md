@@ -10,7 +10,7 @@ keywords: .net maui bubble chart, maui bubble chart, bubble chart customization 
 
 # Bubble chart in .NET MAUI Cartesian Chart
 
-## Bubble chart
+## Bubble Chart
 
 The bubble chart is represented by closely packed circles, whose areas are proportional to the data values they represent. The bubble chart is similar to a [scatter plot](https://help.syncfusion.com/maui-toolkit/cartesian-charts/scatter), but with the additional dimension of bubble size to represent a third variable. 
 

@@ -33,7 +33,7 @@ this.Content = datePicker;
 {% endhighlight %}  
 {% endtabs %}
 
-![Set Selected date in .NET MAUI Date Picker.](images/getting-started/maui-date-picker-selected-date.png)
+![Set Selected date in .NET MAUI Date picker.](images/getting-started/maui-date-picker-selected-date.png)
 
 ## Clear selection
 

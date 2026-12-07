@@ -9,15 +9,15 @@ documentation: ug
 
 # Swipe events in .NET MAUI Carousel
 
-## SwipeStarted event
+## SwipeStarted Event
 
 The [SwipeStarted](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_SwipeStarted) event will be triggered when the swipe gesture is started.
 
 [SwipeStartedEventArgs](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SwipeStartedEventArgs.html) contains the [IsSwipeLeft](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SwipeStartedEventArgs.html#Syncfusion_Maui_Toolkit_Carousel_SwipeStartedEventArgs_IsSwipedLeft) value, which denotes whether the swipe direction is from the left side or not.
 
-## SwipeEnded event
+## SwipeEnded Event
 
-The [SwipeEnded](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_SwipeEnded) event can be triggered after the swiping is completed in the Carousel items.
+The [SwipeEnded](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_SwipeEnded) event can be triggered after the swiping is completed in the carousel items.
 
 {% tabs %}
 

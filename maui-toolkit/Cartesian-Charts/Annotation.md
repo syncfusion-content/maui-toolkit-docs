@@ -193,7 +193,7 @@ this.Content = chart;
 
 ![Text annotation in .NET MAUI Cartesian Chart](Annotation_image/Text_annotation.png)
 
-## Text customization
+## Text Customization
 
 The [TextAnnotation](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.TextAnnotation.html) can be customized using the [LabelStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.TextAnnotation.html#Syncfusion_Maui_Toolkit_Charts_TextAnnotation_LabelStyle) property. The [LabelStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.TextAnnotation.html#Syncfusion_Maui_Toolkit_Charts_TextAnnotation_LabelStyle) property provides options to customize the font-family, font-size, font-attributes, and text color of axis labels. The following properties are used to customize the text:
 
@@ -581,7 +581,7 @@ this.Content = chart;
 
 ![View Annotation in .NET MAUI Cartesian Chart](Annotation_image/View_annotation.png)
 
-## Annotation visibility
+## Annotation Visibility
 
 The [IsVisible](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartAnnotation.html#Syncfusion_Maui_Toolkit_Charts_ChartAnnotation_IsVisible) property of [ChartAnnotation](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartAnnotation.html) is used to toggle the visibility of the annotation.
 

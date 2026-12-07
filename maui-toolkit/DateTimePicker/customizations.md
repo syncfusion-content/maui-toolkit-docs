@@ -11,7 +11,7 @@ documentation: ug
 
 The [.NET MAUI Date Time Picker](https://www.syncfusion.com/maui-controls/maui-datetimepicker) header, column header, footer, and selection views can be customized.
 
-## Header customization
+## Header Customization
 
 Customize the Date Time Picker header by using the `HeaderView` property of the `Date-Time Picker`.
 
@@ -46,7 +46,7 @@ this.Content = dateTimePicker;
 {% endhighlight %}
 {% endtabs %}
 
-   ![Set header divider color in .NET MAUI Date Time Picker.](images/customizations/maui-date-time-picker-set-header-divider-color.png)
+   ![Set header divider color in .NET MAUI Date Time picker.](images/customizations/maui-date-time-picker-set-header-divider-color.png)
 
 ### Customization of the header
 
@@ -84,9 +84,9 @@ this.Content = dateTimePicker;
 {% endhighlight %}
 {% endtabs %}
 
-   ![Custom header in .NET MAUI Date Time Picker.](images/customizations/maui-date-time-picker-custom-header.png)
+   ![Custom header in .NET MAUI Date Time picker.](images/customizations/maui-date-time-picker-custom-header.png)
 
-## Column header customization
+## Column Header Customization
 
 Customize the Date Time Picker column header by using the `ColumnHeaderView` property of the `Date-Time Picker`.
 
@@ -126,7 +126,7 @@ this.Content = dateTimePicker;
 {% endhighlight %}
 {% endtabs %}
 
-   ![Custom column header in .NET MAUI Date Time Picker.](images/customizations/maui-date-time-picker-custom-column-header.png)
+   ![Custom column header in .NET MAUI Date Time picker.](images/customizations/maui-date-time-picker-custom-column-header.png)
 
 ### Set the divider color
 
@@ -157,7 +157,7 @@ this.Content = dateTimePicker;
 {% endhighlight %}
 {% endtabs %}
 
-   ![Set column header divider color in .NET MAUI Date Time Picker.](images/customizations/maui-date-time-picker-set-column-header-divider-color.png)
+   ![Set column header divider color in .NET MAUI Date Time picker.](images/customizations/maui-date-time-picker-set-column-header-divider-color.png)
 
 ### Customization of the column header
 
@@ -195,9 +195,9 @@ this.Content = dateTimePicker;
 {% endhighlight %}
 {% endtabs %}
 
-   ![Column header customization in .NET MAUI Date Time Picker.](images/customizations/maui-date-time-picker-column-header-customization.png)
+   ![Column header customization in .NET MAUI Date Time picker.](images/customizations/maui-date-time-picker-column-header-customization.png)
 
-## Footer customization
+## Footer Customization
 
 Customize the Date Time Picker footer view by using the `FooterView` property of the `Date-Time Picker`.
 
@@ -231,7 +231,7 @@ this.Content = dateTimePicker;
 {% endhighlight %}
 {% endtabs %}
 
-   ![Set Footer text in .NET MAUI Date Time Picker.](images/customizations/maui-date-time-picker-footer-text.png)
+   ![Set Footer text in .NET MAUI Date Time picker.](images/customizations/maui-date-time-picker-footer-text.png)
 
 ### Set the divider color
 
@@ -260,7 +260,7 @@ this.Content = dateTimePicker;
 {% endhighlight %}
 {% endtabs %}
 
-   ![Footer divider color in .NET MAUI Date Time Picker.](images/customizations/maui-date-time-picker-footer-divider-color.png)
+   ![Footer divider color in .NET MAUI Date Time picker.](images/customizations/maui-date-time-picker-footer-divider-color.png)
 
 ### Customization of the footer
 
@@ -298,9 +298,9 @@ this.Content = dateTimePicker;
 {% endhighlight %}
 {% endtabs %}
 
-   ![Footer customization in .NET MAUI Date Time Picker.](images/customizations/maui-date-time-picker-footer-customization.png)
+   ![Footer customization in .NET MAUI Date Time picker.](images/customizations/maui-date-time-picker-footer-customization.png)
 
-## Selection view customization
+## Selection View Customization
 
 Customize the Date Time Picker selection view by using the `SelectionView` property of the `Date-Time Picker`.
 
@@ -334,7 +334,7 @@ this.Content = dateTimePicker;
 {% endhighlight %}
 {% endtabs %}
 
-   ![Set selection shape in .NET MAUI Date Time Picker.](images/customizations/maui-date-time-picker-set-selection-shape.png)
+   ![Set selection shape in .NET MAUI Date Time picker.](images/customizations/maui-date-time-picker-set-selection-shape.png)
 
 ### Customization of the selected item
 
@@ -367,7 +367,7 @@ this.Content = dateTimePicker;
 {% endhighlight %}
 {% endtabs %}
 
-   ![Selected item customization in .NET MAUI Date Time Picker.](images/customizations/maui-date-time-picker-selected-item-customization.png)
+   ![Selected item customization in .NET MAUI Date Time picker.](images/customizations/maui-date-time-picker-selected-item-customization.png)
 
 ## Column divider color
 
@@ -390,11 +390,11 @@ this.Content = dateTimePicker;
 {% endhighlight %}
 {% endtabs %}
 
-   ![Date Time Picker coloumn divider color in .NET MAUI Date Time Picker.](images/customizations/maui-time-picker-column-divider-color.png)
+   ![Date Time picker coloumn divider color in .NET MAUI Date Time picker.](images/customizations/maui-time-picker-column-divider-color.png)
 
 ## Customization of active view
 
-### Active view
+### Active View
 
 You can control the initial active tab (Date or Time) in the [Date-Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html) by setting the [ActiveView]() property. This property uses the [DateTimePickerView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html) enumeration with two values: `Date` and `Time`. The default value is `Date`.
 

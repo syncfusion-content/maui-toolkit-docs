@@ -67,7 +67,7 @@ this.Content = chart;
 
 ![Bar chart type in .NET MAUI Cartesian Chart](Chart-types-images/maui_bar_chart.png)
 
-## Spacing and width
+## Spacing and Width
 
 The [Spacing](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ColumnSeries.html#Syncfusion_Maui_Toolkit_Charts_ColumnSeries_Spacing) property of the [ColumnSeries](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ColumnSeries.html) is used to change the spacing between two segments. The default value of the spacing is `0`, and the value ranges from 0 to 1. Here, 1 and 0 correspond to 100% and 0% of the available space, respectively. 
 

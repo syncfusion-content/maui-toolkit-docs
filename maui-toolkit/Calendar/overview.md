@@ -9,7 +9,7 @@ documentation: ug
 
 # About Syncfusion .NET MAUI Calendar control
 
-Syncfusion<sup>&reg;</sup> [.NET MAUI Calendar](https://www.syncfusion.com/maui-controls/maui-calendar) is a Calendar control that allows users to select a Single date, Multiple dates, or a Range of dates. It provides various view options such as a Month, Year, Decade, and Century, which allow users to quickly navigate to the desired date. It also supports minimum dates, maximum dates, enable past dates, and disabled dates to restrict the date selection.
+Syncfusion<sup>&reg;</sup> [.NET MAUI Calendar](https://www.syncfusion.com/maui-controls/maui-calendar) is a calendar control that allows users to select a Single date, Multiple dates, or a Range of dates. It provides various view options such as a Month, Year, Decade, and Century, which allow users to quickly navigate to the desired date. It also supports minimum dates, maximum dates, enable past dates, and disabled dates to restrict the date selection.
 
 ![Multiple views in .NET MAUI Calendar.](images/overview/maui-multiple-views.png)
 
@@ -22,11 +22,11 @@ Syncfusion<sup>&reg;</sup> [.NET MAUI Calendar](https://www.syncfusion.com/maui-
 
 ## Key features
 
-- **Multiple Calendar view modes** allow switching between Month, Year, Decade, and Century views for easy navigation.
+- **Multiple calendar view modes** allow switching between Month, Year, Decade, and Century views for easy navigation.
 
-- **Quick navigation** enables moving across different date levels efficiently using hierarchical Calendar views.
+- **Quick navigation** enables moving across different date levels efficiently using hierarchical calendar views.
 
-- **Enable and disable built-in view switching** allows enabling or restricting navigation between Calendar views based on interaction.
+- **Enable and disable built-in view switching** allows enabling or restricting navigation between calendar views based on interaction.
 
 - **Date selection** support selecting single, multiple, range, or multiple range of dates programmatically or through user interaction.
 

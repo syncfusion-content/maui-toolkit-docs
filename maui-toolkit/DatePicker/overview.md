@@ -9,9 +9,9 @@ documentation: ug
 
 # About Syncfusion .NET MAUI Date Picker control
 
-Syncfusion<sup>&reg;</sup> .NET MAUI Date Picker ([DatePicker](https://www.syncfusion.com/maui-controls/maui-datepicker)) control allows you to select a date and visualize its items inside a Popup or a drop-down UI element. The Date Picker also enables you to set date ranges and formats and customize its dialog appearance by configuring its header, footer, and more.
+Syncfusion<sup>&reg;</sup> .NET MAUI Date Picker ([DatePicker](https://www.syncfusion.com/maui-controls/maui-datepicker)) control allows you to select a date and visualize its items inside a popup or a drop-down UI element. The Date Picker also enables you to set date ranges and formats and customize its dialog appearance by configuring its header, footer, and more.
 
-![Picker interactions in .NET MAUI Date Picker.](images/overview/maui-date-picker-interactions.gif) 
+![Picker interactions in .NET MAUI Date picker.](images/overview/maui-date-picker-interactions.gif) 
 
 ## Business use cases
 
@@ -22,7 +22,7 @@ Syncfusion<sup>&reg;</sup> .NET MAUI Date Picker ([DatePicker](https://www.syncf
 
 ## Key features
 
-- **Header view support** allows displaying and customizing header text to provide context in the Date Picker dialog.  
+- **Header view support** allows displaying and customizing header text to provide context in the date picker dialog.  
 
 
 - **Column header view support** allows showing predefined or custom column headers for better readability of date elements. 
@@ -33,7 +33,7 @@ Syncfusion<sup>&reg;</sup> .NET MAUI Date Picker ([DatePicker](https://www.syncf
 
 - **Date format support** allows representing selected dates using predefined string formats.  
 
-- **Picker mode options** allow displaying the Picker in Popup or dialog mode with flexible positioning. 
+- **Picker mode options** allow displaying the picker in popup or dialog mode with flexible positioning. 
 
 - **Date restriction support** allows limiting selection within minimum and maximum date ranges.  
 

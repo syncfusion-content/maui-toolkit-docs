@@ -24,9 +24,9 @@ The Syncfusion<sup>&reg;</sup> [.NET MAUI Bottom Sheet](https://www.syncfusion.c
 
 - **State management support** allows configuring different panel states such as expanded, half-expanded, collapsed, and hidden.  
 - **Allowed state control support** allows restricting and managing which states are available for user interaction.  
-- **Modal behavior support** allows displaying the Bottom Sheet as a dialog that blocks interaction with the underlying UI when required.  
+- **Modal behavior support** allows displaying the bottom sheet as a dialog that blocks interaction with the underlying UI when required.  
 - **Smooth transition support** allows providing seamless animations between different states for better user experience.  
-- **Flexible layout support** allows embedding custom UI content within the Bottom Sheet.  
+- **Flexible layout support** allows embedding custom UI content within the bottom sheet.  
 
 ## Globalization
 

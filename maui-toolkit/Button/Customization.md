@@ -9,11 +9,11 @@ documentation: ug
 
 # Customization in .NET MAUI Button
 
-The [.NET MAUI Button](https://www.syncfusion.com/maui-controls/maui-button) control supports to customize the border color, image width, corner radius, background color, and more. The Button control can be customized using the following properties:
+The [.NET MAUI Button](https://www.syncfusion.com/maui-controls/maui-button) control supports to customize the border color, image width, corner radius, background color, and more. The button control can be customized using the following properties:
 
-## Text customization
+## Text Customization
 
-The text inside the Button can be customized by its text color, font size, font attributes, font family and text alignment.
+The text inside the button can be customized by its text color, font size, font attributes, font family and text alignment.
 
 ### TextColor
 
@@ -128,7 +128,7 @@ button.VerticalTextAlignment = TextAlignment.Center;
 {% endhighlight %}
 {% endtabs %}
 
-### Text transform
+### Text Transform
 
 Users can now customize the [Button](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html) text casing using the [`TextTransform`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html#Syncfusion_Maui_Toolkit_Buttons_SfButton_TextTransform) property. They can easily switch between uppercase, lowercase, none, or default casing.
 
@@ -185,11 +185,11 @@ button.ImageSource="Cart.png";
 
 ![Button with LineBreakMode](images/customization-images/Button_linebreakmode.png)
 
-## Background customization
+## Background Customization
 
-The background of the Button can be customized by its background color, border color, border width and corner radius.
+The background of the button can be customized by its background color, border color, border width and corner radius.
 
-### Background color
+### Background Color
 
 The [`Background`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html#Syncfusion_Maui_Toolkit_Buttons_SfButton_Background) property is used to customize the background color of [Button](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html).
 
@@ -216,7 +216,7 @@ N> When defining the background colors of the Button control, always use the `Ba
 
 ### Button background image
 
-The Button background image can be defined using the [BackgroundImageSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ButtonBase.html#Syncfusion_Maui_Toolkit_ButtonBase_BackgroundImageSource) property of [Button](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html).
+The button background image can be defined using the [BackgroundImageSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ButtonBase.html#Syncfusion_Maui_Toolkit_ButtonBase_BackgroundImageSource) property of [Button](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Buttons.SfButton.html).
 
 {% tabs %}
 {% highlight xaml %}
@@ -312,7 +312,7 @@ button.CornerRadius = 20;
 
 ![Button with cornerradius](images/customization-images/Button_cornerradius.png)
 
-## Image customization
+## Image Customization
 
 The Image can be customized by its ShowIcon, ImageSource, ImageSize and ImageAlignment.
 

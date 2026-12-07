@@ -11,7 +11,7 @@ documentation: ug
 Format is a way to represent the date and time value in a different string format.
 
 ## Date format
-You can customize the date format of the date Time Picker by using the [DateFormat](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDateTimePicker_DateFormat) property of type [PickerDateFormat](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerDateFormat.html) in [Date-Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html). The default format is `yyyy_MM_dd`.
+You can customize the date format of the date time picker by using the [DateFormat](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDateTimePicker_DateFormat) property of type [PickerDateFormat](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerDateFormat.html) in [Date-Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html). The default format is `yyyy_MM_dd`.
 
 
 The different types of formats are:
@@ -52,10 +52,10 @@ this.Content = dateTimePicker;
 {% endhighlight %}  
 {% endtabs %}
 
-   ![Date format in .NET MAUI Date Time Picker.](images/formatting/maui-date-time-picker-date-format.png)
+   ![Date format in .NET MAUI Date Time picker.](images/formatting/maui-date-time-picker-date-format.png)
 
 ## Time format
-You can customize the time format of the date Time Picker by using the [TimeFormat](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDateTimePicker_TimeFormat) property of type [PickerTimeFormat](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTimeFormat.html) in [Date-Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html). The default format is `HH_mm_ss`.
+You can customize the time format of the date time picker by using the [TimeFormat](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html#Syncfusion_Maui_Toolkit_Picker_SfDateTimePicker_TimeFormat) property of type [PickerTimeFormat](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTimeFormat.html) in [Date-Time Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDateTimePicker.html). The default format is `HH_mm_ss`.
 
 
 The different types of formats are:
@@ -107,4 +107,4 @@ this.Content = dateTimePicker;
 {% endhighlight %}  
 {% endtabs %}
 
-   ![Time format in .NET MAUI Date Time Picker.](images/formatting/maui-date-time-picker-time-format.png)
+   ![Time format in .NET MAUI Date Time picker.](images/formatting/maui-date-time-picker-time-format.png)

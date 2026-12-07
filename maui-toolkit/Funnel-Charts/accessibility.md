@@ -11,7 +11,7 @@ documentation: ug
 
 Enhance .NET MAUI Funnel Charts' accessibility with user-friendly design, ensuring inclusive features for seamless navigation and usability for all users. Funnel chart sections are fully accessible with individual focus and screen reader announcements.
 
-## Chart elements and announcements
+## Chart Elements and Announcements
 
 <table>
 <tr>
@@ -45,7 +45,7 @@ To enable accessibility support on your device:
 | **iOS** | Settings → Accessibility → VoiceOver → Toggle "On" |
 | **macOS** | System Preferences → Accessibility → VoiceOver → Check "Enable VoiceOver" |
 
-## Keyboard navigation
+## Keyboard Navigation
 
 ### Windows (Narrator)
 
@@ -93,7 +93,7 @@ To enable accessibility support on your device:
 </tr>
 </table>
 
-## Gesture navigation
+## Gesture Navigation
 
 ### Android (TalkBack)
 

@@ -101,7 +101,7 @@ inputLayout.Content = new Entry();
 >**NOTE**
 It is applicable for the outline border when setting the container type to `Outlined`.
 
-### Custom padding
+### Custom Padding
 
 Spaces around the input view can be customized by setting the [InputViewPadding](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_InputViewPadding) property to [Thickness](https://learn.microsoft.com/en-us/dotnet/api/microsoft.maui.thickness?view=net-maui-8.0) value.
 

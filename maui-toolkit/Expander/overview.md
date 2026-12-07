@@ -11,7 +11,7 @@ documentation: ug
 
 The Syncfusion<sup>&reg;</sup> [.NET MAUI Expander](https://www.syncfusion.com/maui-controls/maui-expander) is a layout control capable of loading any UI view in both header and content sections. By simply tapping the header, users can effortlessly expand or collapse the control.
 
-![.NET MAUI Expander overview ](Images/overview.png)
+![.NET MAUI expander overview ](Images/overview.png)
 
 ## Business use cases
 

@@ -10,7 +10,7 @@ control: SfAccrodion
 
 The **[.NET MAUI Accordion](https://www.syncfusion.com/maui-controls/maui-accordion)** offers a vertically collapsible panel with stacked headers, allowing the expansion or collapse of one or multiple items simultaneously.
 
-![.NET MAUI Accordion overview ](Images/overview_images/accordion_overview.png)
+![.NET MAUI accordion overview ](Images/overview_images/accordion_overview.png)
 
 ## Business use cases
 

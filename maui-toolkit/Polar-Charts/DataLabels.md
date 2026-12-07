@@ -98,7 +98,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-## Formatting label context
+## Formatting Label Context
 
 Customize the label content by using the [LabelContext](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.LabelContext.html) property. The following two options are supported:
 

@@ -23,7 +23,7 @@ The color of the first, last, high, low, and negative data points can be customi
 * [LowPointFill](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkLineChart.html#Syncfusion_Maui_Toolkit_SparkCharts_SfSparkLineChart_LowPointFill) - Used to highlight the lowest point.
 * [NegativePointsFill](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkLineChart.html#Syncfusion_Maui_Toolkit_SparkCharts_SfSparkLineChart_NegativePointsFill) - Used to highlight the negative points.
 
-The following code snippet demonstrates how to customize the data points in a Spark Line Chart.
+The following code snippet demonstrates how to customize the data points in a spark line chart.
 
 {% tabs %}
 
@@ -64,7 +64,7 @@ N> [NegativePointsFill](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.M
 
 ![Customized data points in .NET MAUI Spark Line Chart](customize_datapoints_images/MAUI_Line_segments.png)
 
-The following code snippet demonstrates how to customize the segments in a Spark Column Chart.
+The following code snippet demonstrates how to customize the segments in a spark column chart.
 
 {% tabs %}
 
@@ -105,7 +105,7 @@ this.Content = sparkchart;
 
 ## Padding
 
-The [Padding](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkChart.html#Syncfusion_Maui_Toolkit_SparkCharts_SfSparkChart_Padding) property represents the distance between the Spark Chart and its surrounding plot area. Padding can be applied in a specific direction or in all directions. The default value is `0`. Padding can be applied to all Spark Chart types.
+The [Padding](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkChart.html#Syncfusion_Maui_Toolkit_SparkCharts_SfSparkChart_Padding) property represents the distance between the spark chart and its surrounding plot area. Padding can be applied in a specific direction or in all directions. The default value is `0`. Padding can be applied to all spark chart types.
 
 {% tabs %}
 

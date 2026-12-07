@@ -11,11 +11,11 @@ documentation: UG
 
 The Syncfusion<sup>&reg;</sup> [.NET MAUI EffectsView](https://www.syncfusion.com/maui-controls/maui-effects-view) is a container control that provides modern effects such as ripple, selection, scaling, and rotation. Users can render these effects through touch interactions like touch down, touch up, long press, and by utilizing the available APIs.
 
-![.NET MAUI Effects View overview ](Overview_images/EffectsView_Syncfusion.gif)
+![.NET MAUI effects view overview ](Overview_images/EffectsView_Syncfusion.gif)
 
 ## Business use cases
 
-- Mobile applications that require interactive touch feedback for buttons, Cards, or list items.  
+- Mobile applications that require interactive touch feedback for buttons, cards, or list items.  
 - E-commerce and business apps that use visual effects to improve user engagement and usability.  
 - Dashboard and productivity apps that provide feedback during user interactions and selections.  
 - Custom UI components that require enhanced animation effects for better user experience.  

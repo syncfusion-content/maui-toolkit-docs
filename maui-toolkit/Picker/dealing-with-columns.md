@@ -9,7 +9,7 @@ documentation: ug
 
 # Columns in .NET MAUI Picker control
 
-This section explains the customization of Picker columns.
+This section explains the customization of picker columns.
 
 ## Columns customization 
 
@@ -123,7 +123,7 @@ Customize the SelectedItem of every column by setting the `SelectedItem` propert
 {% endtabs %}
 
 N> 
-* If you sets both the `Selected Item` and `Selected Index` properties, the Picker will display the item corresponding to the `Selected Index` in the selection view. This ensures the index value takes precedence for display purposes.
+* If you sets both the `Selected Item` and `Selected Index` properties, the picker will display the item corresponding to the `Selected Index` in the selection view. This ensures the index value takes precedence for display purposes.
 * In multiple columns, if you set any one column's selected item as `null`, the selected item for the other columns will also become `null`.
 
 ### HeaderText customization
@@ -169,7 +169,7 @@ Customize the ItemSource of every column by setting the `ItemSource` property in
 
 ### Column divider color
 
-Customize the column divider color when the Picker consists of more than one column using the [ColumnDividerColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_ColumnDividerColor) property in [Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html).
+Customize the column divider color when the picker consists of more than one column using the [ColumnDividerColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerBase.html#Syncfusion_Maui_Toolkit_Picker_PickerBase_ColumnDividerColor) property in [Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html).
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}

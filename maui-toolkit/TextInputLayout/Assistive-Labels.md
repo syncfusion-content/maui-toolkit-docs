@@ -38,7 +38,7 @@ inputLayout.Content = new Entry() { Text = "1234" };
 
 {% endtabs %}
 
-![Password toggle Button in .NET MAUI Text Input Layout.](images/GettingStarted/PasswordGettingStarted.png)
+![Password toggle button in .NET MAUI Text Input Layout.](images/GettingStarted/PasswordGettingStarted.png)
 
 N> Password visibility toggle can be enabled only for [Entry](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/entry) control.
 

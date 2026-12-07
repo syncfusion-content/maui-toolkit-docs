@@ -15,7 +15,7 @@ This section provides information about the events available in the .NET MAUI Ta
 
 The [TabItemTapped](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_TabItemTapped) event is triggered whenever a tab is tapped.The [TabItemTappedEventArgs](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.TabItemTappedEventArgs.html) provides the following properties:
 
-* [TabItem](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.TabItemTappedEventArgs.html#Syncfusion_Maui_Toolkit_TabView_TabItemTappedEventArgs_TabItem) : Gets the selected Tab Item of Tab View control.
+* [TabItem](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.TabItemTappedEventArgs.html#Syncfusion_Maui_Toolkit_TabView_TabItemTappedEventArgs_TabItem) : Gets the selected tab item of Tab View control.
 * [Cancel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.TabItemTappedEventArgs.html#Syncfusion_Maui_Toolkit_TabView_TabItemTappedEventArgs_Cancel) : Gets or sets a value indicating whether the event should be canceled.
 
 {% tabs %}
@@ -58,7 +58,7 @@ The [SelectionChanging](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.M
 
 * [Index](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SelectionChangingEventArgs.html#Syncfusion_Maui_Toolkit_TabView_SelectionChangingEventArgs_Index) - Gets the index value of the item that is about to be selected.
 
-* `Cancel` - Gets or sets a boolean value indicating whether the selection of the Tab Item should be canceled.
+* `Cancel` - Gets or sets a boolean value indicating whether the selection of the tab item should be canceled.
 
 {% tabs %}
 
@@ -95,8 +95,8 @@ private void TabView_SelectionChanging(object? sender, SelectionChangingEventArg
 
 The [SelectionChanged](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_SelectionChanged) event is used to notify when the selection changes by swiping or dynamically setting the [SelectedIndex](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html?tabs=tabid-1#Syncfusion_Maui_Toolkit_TabView_SfTabView_SelectedIndex) property of Tab View. The [TabSelectionChangedEventArgs](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.TabSelectionChangedEventArgs.html) provides the following properties:
 
-* [NewValue](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.TabSelectionChangedEventArgs.html#Syncfusion_Maui_Toolkit_TabView_TabSelectionChangedEventArgs_NewIndex) : Gets the index of the currently selected Tab Item.
-* [OldValue](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.TabSelectionChangedEventArgs.html#Syncfusion_Maui_Toolkit_TabView_TabSelectionChangedEventArgs_OldIndex) : Gets the index of the previously selected Tab Item.
+* [NewValue](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.TabSelectionChangedEventArgs.html#Syncfusion_Maui_Toolkit_TabView_TabSelectionChangedEventArgs_NewIndex) : Gets the index of the currently selected tab item.
+* [OldValue](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.TabSelectionChangedEventArgs.html#Syncfusion_Maui_Toolkit_TabView_TabSelectionChangedEventArgs_OldIndex) : Gets the index of the previously selected tab item.
 * [Handled](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.TabSelectionChangedEventArgs.html#Syncfusion_Maui_Toolkit_TabView_TabSelectionChangedEventArgs_Handled) : Gets or sets a value indicating whether the `SelectionChanged` event is handled.
 
 {% tabs %}

@@ -9,7 +9,7 @@ documentation: ug
 
 # Popup animations in .NET MAUI Popup
 
-## Animation modes
+## Animation Modes
 
 Built-in animations are available in Popup, which is applied when the Popup view opens and closes in the screen. By default, the animation mode is set to `Fade`
 The Popup has different animation modes as listed below:

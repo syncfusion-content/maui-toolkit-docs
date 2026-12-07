@@ -10,7 +10,7 @@ keywords: .net maui range column chart, maui range column chart, range column ch
 
 # Range column chart in .NET MAUI Cartesian Chart
 
-## Range column chart
+## Range Column Chart
 
 Range Column Chart is used to visualize data points with columns, with the height of each column representing the difference between the lowest and highest values of the data point. 
 
@@ -72,7 +72,7 @@ this.Content = chart;
 
 ![Range column chart type in .NET MAUI Cartesian Chart](Chart-types-images/maui_range_column.png)
 
-## Spacing and width
+## Spacing and Width
 
 The [Spacing](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.RangeColumnSeries.html#Syncfusion_Maui_Toolkit_Charts_RangeColumnSeries_Spacing) property is used to change the spacing between two segments. The default value of spacing is 0, and the value ranges from 0 to 1. Here, 1 and 0 correspond to 100% and 0% of the available space, respectively. 
 

@@ -10,7 +10,7 @@ keywords: .net maui area chart, .net maui chart area type, area chart customizat
 
 # Area chart in .NET MAUI Cartesian Chart
 
-## Area chart
+## Area Chart
 
 The area chart is rendered by using a collection of line segments connected to form a closed loop area, filled with the specified color. To render an area chart, create an instance of [AreaSeries](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.AreaSeries.html) and add it to the [Series](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfCartesianChart.html#Syncfusion_Maui_Toolkit_Charts_SfCartesianChart_Series) collection property of the chart.
 
@@ -66,7 +66,7 @@ this.Content = chart;
 
 ![Area chart type in .NET MAUI Cartesian Chart](Chart-types-images/maui_area_chart.png)
 
-## Spline area chart
+## Spline Area Chart
 
 The [SplineAreaSeries](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SplineAreaSeries.html) connects a series of data points using smooth bezier curves, with the underlying area filled. It supports the same marker and customization options as `AreaSeries`. To change the curve behavior, set the [SplineType](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SplineAreaSeries.html#Syncfusion_Maui_Toolkit_Charts_SplineAreaSeries_SplineType) property (`Natural`, `Cardinal`, `Clamped`, or `Monotonic`). Its default value is `Natural`.
 

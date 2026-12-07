@@ -16,7 +16,7 @@ Whether you're building data-driven dashboards, enterprise apps, or feature-rich
 
 <img src="../Images/maui-toolkit-banner.webp" alt=".NET MAUI Toolkit banner" />
 
-## Supported platforms
+## Supported Platforms
 
 <table class="platform-table">
   <thead>
@@ -50,7 +50,7 @@ Whether you're building data-driven dashboards, enterprise apps, or feature-rich
 * .NET 10.0
 * .NET 11.0
 
-## Controls list
+## Controls List
 
 <style>
 #table

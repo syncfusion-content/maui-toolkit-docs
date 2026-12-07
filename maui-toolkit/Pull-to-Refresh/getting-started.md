@@ -120,7 +120,7 @@ using Syncfusion.Maui.Toolkit.PullToRefresh;
 
 ## Step 5: Add the PullToRefresh component
 
-The `PullableContent` view serves as the designated area where users can initiate the Pull-to-Refresh action, enabling them to refresh and update the content within the view.
+The `PullableContent` view serves as the designated area where users can initiate the pull-to-refresh action, enabling them to refresh and update the content within the view.
 
 To show the progress indicator while updating the view, set `IsRefreshing` property to `True` using `Refreshing` event. Once view is updated, remove the progress indicator by setting `IsRefreshing` property to `False`.
 

@@ -10,27 +10,27 @@ documentation: ug
 
 The [.NET MAUI Picker](https://www.syncfusion.com/maui-controls/maui-picker) control has interact with the `Header`, `Column Header`, `Footer`, and `Picker Items`.
 
-## Header layout
+## Header Layout
 
 The Picker control has interact [Header Text](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html#Syncfusion_Maui_Toolkit_Picker_PickerHeaderView_Text) with localization of header layout.
 
 ![Header Layout in .NET MAUI Picker.](images/accessibility/maui-accessibility-header.png)
 
-## Column header layout
+## Column Header Layout
 
 The Picker control has interact [Column Header Text](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerColumn.html#Syncfusion_Maui_Toolkit_Picker_PickerColumn_HeaderTextProperty) with localization of column header layout.
 
 ![Column Header Layout in .NET MAUI Picker.](images/accessibility/maui-accessibility-columnheader.png)
 
-## Footer layout
+## Footer Layout
 
 The Picker control has interact validation buttons (OK and Cancel) with localization of footer layout. The Default value of the [OkButtonText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_OkButtonText) property is "OK", and [CancelButtonText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_CancelButtonText) is "Cancel".
 
 ![Footer Layout in .NET MAUI Picker.](images/accessibility/maui-accessibility-footer.png)
 
-## Picker items
+## Picker Items
 
-The Picker control has interact with the [Item Source](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerColumn.html#Syncfusion_Maui_Toolkit_Picker_PickerColumn_ItemsSourceProperty) in Picker items.
+The Picker control has interact with the [Item Source](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerColumn.html#Syncfusion_Maui_Toolkit_Picker_PickerColumn_ItemsSourceProperty) in picker items.
 
 ![Picker Items in .NET MAUI Picker.](images/accessibility/maui-accessibility-pickeritems.png)
 
@@ -51,7 +51,7 @@ Description
 Tab
 </td>
 <td>
-Focus the Picker.
+Focus the picker.
 </td>
 </tr>
 <tr>
@@ -59,7 +59,7 @@ Focus the Picker.
 Enter
 </td>
 <td>
-Opens the selected Picker.
+Opens the selected picker.
 </td>
 </tr>
 <tr>

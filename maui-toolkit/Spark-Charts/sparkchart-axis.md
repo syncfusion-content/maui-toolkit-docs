@@ -56,7 +56,7 @@ Spark charts consist of two axes for measuring and categorizing data: a vertical
 
 **XBindingPath Property**
 
-The [XBindingPath](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkChart.html#Syncfusion_Maui_Toolkit_SparkCharts_SfSparkChart_XBindingPath) property specifies the data source property that contains the X-axis values. It binds your collection's data to the horizontal axis of the Spark Chart.
+The [XBindingPath](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkChart.html#Syncfusion_Maui_Toolkit_SparkCharts_SfSparkChart_XBindingPath) property specifies the data source property that contains the X-axis values. It binds your collection's data to the horizontal axis of the spark chart.
 
 **AxisType Property**
 

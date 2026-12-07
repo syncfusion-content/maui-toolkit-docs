@@ -41,7 +41,7 @@ this.Content = datePicker;
 
 {% endtabs %}
 
-![Day interval in .NET MAUI Date Picker.](images/intervals/maui-date-picker-day-interval.png)
+![Day interval in .NET MAUI Date picker.](images/intervals/maui-date-picker-day-interval.png)
 
 ## Month interval
 
@@ -69,7 +69,7 @@ this.Content = datePicker;
 
 {% endtabs %}
 
-![Month interval in .NET MAUI Date Picker.](images/intervals/maui-date-picker-month-interval.png)
+![Month interval in .NET MAUI Date picker.](images/intervals/maui-date-picker-month-interval.png)
 
 ## Year interval
 
@@ -97,4 +97,4 @@ this.Content = datePicker;
 
 {% endtabs %}
 
-![Year interval in .NET MAUI Date Picker.](images/intervals/maui-date-picker-year-interval.png)
+![Year interval in .NET MAUI Date picker.](images/intervals/maui-date-picker-year-interval.png)

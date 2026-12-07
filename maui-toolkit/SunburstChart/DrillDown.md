@@ -40,7 +40,7 @@ this.Content = sunburst;
 
 ![Drill Down in MAUI Sunburst Chart.](drill_down_images/maui_drill_down.gif)
 
-## Toolbar alignment
+## Toolbar Alignment
 
 The vertical and horizontal alignments of the toolbar can be customized using the [VerticalAlignment](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SunburstToolbarSettings.html#Syncfusion_Maui_Toolkit_SunburstChart_SunburstToolbarSettings_VerticalAlignment) and [HorizontalAlignment](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SunburstToolbarSettings.html#Syncfusion_Maui_Toolkit_SunburstChart_SunburstToolbarSettings_HorizontalAlignment) properties of the [SunburstToolbarSettings](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SunburstToolbarSettings.html) class. The default value for both properties is `Start`.
 
@@ -83,7 +83,7 @@ this.Content = sunburst;
 
 ![Drill Down Toolbar Alignment in MAUI Sunburst Chart.](drill_down_images/maui_toolbar_alignment.png)
 
-## Toolbar positioning
+## Toolbar Positioning
 
 The toolbar's position within the Sunburst Chart can be adjusted both horizontally and vertically using the [OffsetX](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SunburstToolbarSettings.html#Syncfusion_Maui_Toolkit_SunburstChart_SunburstToolbarSettings_OffsetX) and [OffsetY](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SunburstToolbarSettings.html#Syncfusion_Maui_Toolkit_SunburstChart_SunburstToolbarSettings_OffsetY) properties of the [SunburstToolbarSettings](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SunburstToolbarSettings.html) class. Values are specified in pixels; negative `OffsetX` values move the toolbar to the left, and positive `OffsetY` values move it downward.
 
@@ -119,7 +119,7 @@ this.Content = sunburst;
 
 ![Drill Down Toolbar Positioning in MAUI Sunburst Chart.](drill_down_images/maui_toolbar_positioning.png)
 
-## Toolbar customization
+## Toolbar Customization
 
 The appearance of the drill-down toolbar in the Sunburst Chart can be customized using the following properties of the [SunburstToolbarSettings](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SunburstToolbarSettings.html) class:
 

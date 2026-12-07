@@ -9,7 +9,7 @@ documentation: ug
 
 # Getting started with .NET MAUI Calendar
 
-This section explains how to add the [.NET MAUI Calendar](https://www.syncfusion.com/maui-controls/maui-calendar) control. This section covers only the basic features needed to get started with Syncfusion Calendar. Follow the steps below to add .NET MAUI Calendar control to your project.
+This section explains how to add the [.NET MAUI Calendar](https://www.syncfusion.com/maui-controls/maui-calendar) control. This section covers only the basic features needed to get started with Syncfusion Calendar. Follow the steps below to add .NET MAUI calendar control to your project.
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}
@@ -139,6 +139,6 @@ this.calendar.View = CalendarView.Month;
 
 The following screenshot illustrates the result of the above code.
 
-![Change different Calendar views in .NET MAUI Calendar.](images/getting-started/net-maui-calendar-month-view.png)
+![Change different calendar views in .NET MAUI Calendar.](images/getting-started/net-maui-calendar-month-view.png)
 
 You can download the Calendar Getting Started sample from [here](https://github.com/syncfusion/maui-demos/tree/master/MAUI/Calendar).

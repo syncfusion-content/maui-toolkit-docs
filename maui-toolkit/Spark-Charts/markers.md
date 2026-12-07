@@ -46,7 +46,7 @@ this.Content = sparkchart;
 
 ![Spark Line Chart with marker in .NET MAUI](markers_images/MAUI_marker.png)
 
-## Marker customization
+## Marker Customization
 
 To customize the appearance of markers in the [Spark Line Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkLineChart.html) and [Spark Area Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkAreaChart.html), set the [MarkerSettings](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkLineChart.html#Syncfusion_Maui_Toolkit_SparkCharts_SfSparkLineChart_MarkerSettings) property to a new [SparkChartMarkerSettings](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SparkChartMarkerSettings.html) instance. The configuration is identical for both spark line and spark area charts. The following properties can be used to customize the marker's appearance.
 

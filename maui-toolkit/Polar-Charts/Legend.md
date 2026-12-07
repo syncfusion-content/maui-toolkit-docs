@@ -10,7 +10,7 @@ keywords: .net maui polar chart, polar-chart, chart legend, legend-wrap, legend 
 
 # Legend in .NET MAUI Polar Chart
 
-The [Legend](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartBase.html#Syncfusion_Maui_Toolkit_Charts_ChartBase_Legend) provides a list of polar series, helping to identify the corresponding data series in the chart. Here's a detailed guide on how to define and customize the legend in the Polar Chart.
+The [Legend](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartBase.html#Syncfusion_Maui_Toolkit_Charts_ChartBase_Legend) provides a list of polar series, helping to identify the corresponding data series in the chart. Here's a detailed guide on how to define and customize the legend in the polar chart.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Polar Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/polar-charts/getting-started)** guide.
 
@@ -310,7 +310,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-## Legend title
+## Legend Title
 
 The legend title can be displayed above the legend items using the `Title` property in the `ChartLegend` class. The `Title` property accepts either a `string` or a custom `View`.
 

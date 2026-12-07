@@ -9,12 +9,12 @@ documentation: ug
 
 # Populating items in .NET MAUI Chips
 
-[.NET MAUI Chips](https://www.syncfusion.com/maui-controls/maui-chips) can be populated with either business objects and Chip. This section explain how to populate the Chips control with business objects and Chip.
+[.NET MAUI Chips](https://www.syncfusion.com/maui-controls/maui-chips) can be populated with either business objects and Chip. This section explain how to populate the chips control with business objects and Chip.
 
 ## Populating business objects as items
 
 Business objects can be populated in Chips using the [`ItemsSource`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_ItemsSource) property.
-Refer to this `documentation` to know more details about populating the Chips control with list of employee details.
+Refer to this `documentation` to know more details about populating the chips control with list of employee details.
 
 ## Populating Chip as items
 
@@ -58,6 +58,6 @@ this.Content = grid;
 
 {% endtabs %}
 
-![Collection of items to Chip Group](images/items/chips_items.png)
+![Collection of items to chip group](images/items/chips_items.png)
 
 

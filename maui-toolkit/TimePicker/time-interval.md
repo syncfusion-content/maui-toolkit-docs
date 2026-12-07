@@ -42,7 +42,7 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Hour interval in .NET MAUI Date Picker.](images/intervals/maui-time-picker-hour-interval.png)
+![Hour interval in .NET MAUI Date picker.](images/intervals/maui-time-picker-hour-interval.png)
 
 ## Minute interval
 
@@ -70,7 +70,7 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Minute interval in .NET MAUI Date Picker.](images/intervals/maui-time-picker-minute-interval.png)
+![Minute interval in .NET MAUI Date picker.](images/intervals/maui-time-picker-minute-interval.png)
 
 ## Second interval
 
@@ -98,7 +98,7 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Second interval in .NET MAUI Date Picker.](images/intervals/maui-time-picker-second-interval.png)
+![Second interval in .NET MAUI Date picker.](images/intervals/maui-time-picker-second-interval.png)
 
 ## MilliSecond interval
 
@@ -126,4 +126,4 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![MilliSecond interval in .NET MAUI Date Picker.](images/intervals/maui-time-picker-millisecond-interval.png)
+![MilliSecond interval in .NET MAUI Date picker.](images/intervals/maui-time-picker-millisecond-interval.png)

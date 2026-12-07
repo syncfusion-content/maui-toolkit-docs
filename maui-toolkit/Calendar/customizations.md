@@ -11,7 +11,7 @@ documentation: ug
 Each cell of the Month, Year, Decade and Century views can be customized in [.NET MAUI Calendar](https://www.syncfusion.com/maui-controls/maui-calendar).
     
 ## Month cell customization
-You can customize the Calendar month view cell by using the `MonthView` property of `Calendar`.
+You can customize the calendar month view cell by using the `MonthView` property of `Calendar`.
 
 * **Month dates**: You can customize the month dates text style and background of the `Calendar` by using the [TextStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarMonthView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarMonthView_TextStyle) and [Background](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarMonthView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarMonthView_Background) properties of [MonthView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarMonthView.html).
 
@@ -85,7 +85,7 @@ You can customize the Calendar month view cell by using the `MonthView` property
 
 ![Month view customization in .NET MAUI Calendar.](images/customization/net-maui-month-view-customization.png)
 
-* **Special day predicate**: The special day predicate decides whether the month cell date is a special date or not in the Calendar. You can add a special date to the `Calendar` using the [SpecialDayPredicate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarMonthView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarMonthView_SpecialDayPredicate) property, and you can also customize the special day text style and background of the `Calendar` using the [SpecialDatesTextStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarMonthView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarMonthView_SpecialDatesTextStyle) and [SpecialDatesBackground](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarMonthView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarMonthView_SpecialDatesBackground) properties of [MonthView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarMonthView.html). You can customize the special day with icons such as dots, hearts, diamonds, stars, and bells in the `MonthView` and also customize the icon color. If you do not wish to add any icon details, you can set them to be transparent.
+* **Special day predicate**: The special day predicate decides whether the month cell date is a special date or not in the calendar. You can add a special date to the `Calendar` using the [SpecialDayPredicate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarMonthView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarMonthView_SpecialDayPredicate) property, and you can also customize the special day text style and background of the `Calendar` using the [SpecialDatesTextStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarMonthView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarMonthView_SpecialDatesTextStyle) and [SpecialDatesBackground](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarMonthView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarMonthView_SpecialDatesBackground) properties of [MonthView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarMonthView.html). You can customize the special day with icons such as dots, hearts, diamonds, stars, and bells in the `MonthView` and also customize the icon color. If you do not wish to add any icon details, you can set them to be transparent.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -160,7 +160,7 @@ this.calendar.MonthView.SpecialDayPredicate = (date) =>
 * The Background color and text style will be applied based on the following order: selectableDayPredicate dates, special dates, disable dates, today date, weekend dates, trailingLeading dates, and normal dates.
 
 ## Year cell customization
-You can customize the Calendar `year`, `decade`, and `century` views by using the `YearView` property of `Calendar`.
+You can customize the calendar `year`, `decade`, and `century` views by using the `YearView` property of `Calendar`.
 
 * **Year cell dates**: You can customize the year view date's text style and background of the `Calendar` by using the [TextStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarYearView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarYearView_TextStyle) and [Background](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarYearView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarYearView_Background) properties of [YearView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarYearView.html).
 
@@ -398,7 +398,7 @@ internal class DateToStrokeConverter : IValueConverter
 
 ## Month cell appearance using DataTemplateSelector
 
-You can customize the month cell appearance using the [CellTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarMonthView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarMonthView_CellTemplate) property of [MonthView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarMonthView.html) in the `Calendar`. The `DataTemplateSelector` for a Calendar can be used to choose a different data template for each cell in the Calendar based on the cell's data. It allows customizing the appearance of a particular cell based on certain conditions.
+You can customize the month cell appearance using the [CellTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarMonthView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarMonthView_CellTemplate) property of [MonthView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarMonthView.html) in the `Calendar`. The `DataTemplateSelector` for a calendar can be used to choose a different data template for each cell in the calendar based on the cell's data. It allows customizing the appearance of a particular cell based on certain conditions.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -576,7 +576,7 @@ internal class DateToStrokeConverter : IValueConverter
 
 ## Year cell appearance using DataTemplateSelector
 
-You can customize the year cell appearance by using the [CellTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarYearView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarYearView_CellTemplate) property of [YearView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarYearView.html) in the `Calendar`. The `DataTemplateSelector` for a Calendar can be used to choose a different data template for each cell in the Calendar based on the cell's data. It allows customizing the appearance of a particular cell based on certain conditions.
+You can customize the year cell appearance by using the [CellTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarYearView.html#Syncfusion_Maui_Toolkit_Calendar_CalendarYearView_CellTemplate) property of [YearView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarYearView.html) in the `Calendar`. The `DataTemplateSelector` for a calendar can be used to choose a different data template for each cell in the calendar based on the cell's data. It allows customizing the appearance of a particular cell based on certain conditions.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -647,7 +647,7 @@ this.calendar.View = CalendarView.Decade;
 
 ## Corner radius
 
-You can customize the corner radius of the Calendar using the [CornerRadius](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_CornerRadius) property of the Calendar, allowing you to set the desired roundness for the corners of the Calendar. The default value of the `CornerRadius` property is `20`.
+You can customize the corner radius of the calendar using the [CornerRadius](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.SfCalendar.html#Syncfusion_Maui_Toolkit_Calendar_SfCalendar_CornerRadius) property of the Calendar, allowing you to set the desired roundness for the corners of the calendar. The default value of the `CornerRadius` property is `20`.
 
 {% tabs %}  
 {% highlight xaml tabtitle="XAML" hl_lines="3" %}

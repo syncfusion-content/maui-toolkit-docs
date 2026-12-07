@@ -100,7 +100,7 @@ this.Content = chart;
 ![Crosshair behavior support in .NET MAUI Cartesian Chart](Crosshair_images/maui_chart_crosshair.png)
 
 
-## Horizontal and vertical line customization
+## Horizontal and Vertical Line Customization
 
 When you add the [ChartCrosshairBehavior](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartCrosshairBehavior.html) to a chart, horizontal and vertical lines appear. These lines can be customized individually using the [HorizontalLineStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartCrosshairBehavior.html#Syncfusion_Maui_Toolkit_Charts_ChartCrosshairBehavior_HorizontalLineStyle) and [VerticalLineStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartCrosshairBehavior.html#Syncfusion_Maui_Toolkit_Charts_ChartCrosshairBehavior_VerticalLineStyle) properties.
 

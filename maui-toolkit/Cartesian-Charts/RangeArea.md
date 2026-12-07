@@ -10,7 +10,7 @@ keywords: .net maui range area chart, maui range area chart, .net maui chart ran
 
 # Range area chart in .NET MAUI Cartesian Chart
 
-## Range area chart
+## Range Area Chart
 
 Range Area Chart is a type of data visualization useful for displaying the relationship between two variables over time. In this Series, the area between two lines is filled to indicate a range of values, such as a high and low price range or an upper and lower limit.
 
@@ -112,7 +112,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-### Marker customization
+### Marker Customization
 
 To change the series markers appearance, create an instance of the [MarkerSettings](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.RangeAreaSeries.html#Syncfusion_Maui_Toolkit_Charts_RangeAreaSeries_MarkerSettings) property. The following properties are used to customize marker appearance.
 

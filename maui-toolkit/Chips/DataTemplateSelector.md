@@ -9,11 +9,11 @@ documentation: ug
 
 # DataTemplateSelector in .NET MAUI Chips
 
-You can customize the appearance of each Chip with different templates based on specific constraints using the `DataTemplateSelector`.
+You can customize the appearance of each chip with different templates based on specific constraints using the `DataTemplateSelector`.
 
 ## Create and initialize business models 
 
-Define a simple model class ChipModel with fields Text, CanSelect, ImageSource, and populate Chip model in ViewModel.
+Define a simple model class ChipModel with fields Text, CanSelect, ImageSource, and populate chip model in ViewModel.
 
 {% tabs %}
 
