@@ -10,7 +10,7 @@ keywords: .net maui line chart, maui line chart, .net maui chart line type, line
 
 # Line chart in .NET MAUI Cartesian Chart
 
-## Line chart
+## Line Chart
 
 A line chart is used to represent the data trends at equal intervals by connecting points on a plot with straight lines. To render a line chart, create an instance of [LineSeries](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.LineSeries.html) and add it to the [Series](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfCartesianChart.html#Syncfusion_Maui_Toolkit_Charts_SfCartesianChart_Series) collection property of [Cartesian Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfCartesianChart.html).
 
@@ -154,7 +154,7 @@ this.Content = chart;
 
 ![Dashed line chart in .NET MAUI Cartesian Chart](Chart-types-images/maui_dashed_line_chart.png)
 
-## Spline chart
+## Spline Chart
 
 The [SplineSeries](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SplineSeries.html) resembles the line series, but instead of connecting the data points with line segments, the data points are connected by smooth bezier curves. It supports the same marker and customization options as `LineSeries`.
 

@@ -297,7 +297,7 @@ this.Content = chart;
 
 ![Visualize segmented plot band in .NET MAUI Cartesian Chart](Plot_band_images/segmented_plotband.png)
 
-## Plot line
+## Plot Line
 When specifying the same value for both `start` and `end`, a plot line will be drawn.
 
 {% tabs %}
@@ -396,7 +396,7 @@ this.Content = chart;
 
 ![Visualize plot line in .NET MAUI Cartesian Chart](Plot_band_images/plot_line.png)
 
-## Text customization 
+## Text Customization 
 
 [Text](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartPlotBand.html#Syncfusion_Maui_Toolkit_Charts_ChartPlotBand_Text) can be added to plot bands to indicate the significance of each particular region. The [LabelStyle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartPlotBand.html#Syncfusion_Maui_Toolkit_Charts_ChartPlotBand_LabelStyle) property provides options to customize plot band text.Following are the options available,
 

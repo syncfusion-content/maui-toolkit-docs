@@ -302,7 +302,7 @@ this.Content = chart;
 
 The selection zooming feature allows users to interactively choose a particular area of the chart and zoom in. By setting the [EnableSelectionZooming](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartZoomPanBehavior.html#Syncfusion_Maui_Toolkit_Charts_ChartZoomPanBehavior_EnableSelectionZooming) property to `true` as shown in the following code sample, you can double-tap and drag to select a range on the chart to be zoomed in. The default value of this property is `false`.
 
-N> To perform selection zooming on a desktop, hold the left mouse Button, double-click, and drag. For mobile, hold your finger, double-click, and drag to create a selection rectangle.
+N> To perform selection zooming on a desktop, hold the left mouse button, double-click, and drag. For mobile, hold your finger, double-click, and drag to create a selection rectangle.
 
 {% tabs %}
 

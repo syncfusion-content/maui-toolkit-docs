@@ -27,7 +27,7 @@ Syncfusion<sup>®</sup> .NET MAUI Toolkit controls are lightweight, open-source 
   - **Screen Reader** support  
   - **Keyboard Navigation** for non-touch interactions
 
-## Globalization support across Toolkit controls
+## Globalization Support Across Toolkit Controls
 
 Below is the summary of globalization capabilities supported by Syncfusion<sup>®</sup> .NET MAUI Toolkit controls.
 

@@ -205,7 +205,7 @@ public class ViewModel
 
 ![Gradient support in .NET MAUI Cartesian Chart](Appearance_images/MAUI_chart_gradient_color.png)
 
-## Point color path
+## Point Color Path
 
 The [Cartesian Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfCartesianChart.html) supports using the [PointColorPath](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartSeries.html#Syncfusion_Maui_Toolkit_Charts_ChartSeries_PointColorPath) property to assign different colors to each data point. By binding this property to a color field in the data source, each segment can be dynamically styled with its own color.
 
@@ -234,7 +234,7 @@ N> The property is not applicable to area-based series, fast series, financial s
 
 N> The priority for color assignment is as follows: `Fill`>`PointColorPath`>`PaletteBrushes`.
 
-## Plotting area customization
+## Plotting Area Customization
 
 [Cartesian Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfCartesianChart.html) allows you to add any view to the chart plot area, which is useful for adding any relevant data, a watermark, or a color gradient to the background of the chart.
 

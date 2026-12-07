@@ -9,7 +9,7 @@ documentation: ug
 
 # Column header in .NET MAUI Picker control
 
-This section explains the column header customization of Picker control.
+This section explains the column header customization of picker control.
 
 ## Column header view
 

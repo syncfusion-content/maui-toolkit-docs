@@ -9,7 +9,7 @@ documentation: ug
 
 # Data labels in .NET MAUI Sunburst Chart
 
-Data labels are used to display information about segments of the Sunburst Chart.
+Data labels are used to display information about segments of the sunburst chart.
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Sunburst Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/sunburstchart/getting-started)** guide.
 
@@ -40,7 +40,7 @@ this.Content = sunburst;
 
 {% endtabs %} 
 
-## Overflow mode
+## Overflow Mode
 
 When data labels are too large to fit, they overlap each other. To avoid overlapping, trim the label text or hide the labels using the [OverFlowMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SunburstDataLabelSettings.html#Syncfusion_Maui_Toolkit_SunburstChart_SunburstDataLabelSettings_OverFlowMode) property of the [SunburstDataLabelSettings](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SunburstDataLabelSettings.html) class. By default, the OverFlowMode is `Trim`, which truncates the text and appends an ellipsis. The available modes are:
 
@@ -79,7 +79,7 @@ this.Content = sunburst;
 
 ![OverFlowMode as hide in MAUI Sunburst Chart.](Data_label_images/maui_overflow_mode_hide.png)
 
-## Rotation mode
+## Rotation Mode
 
 The orientation of data labels can be customized using the [RotationMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SunburstDataLabelSettings.html#Syncfusion_Maui_Toolkit_SunburstChart_SunburstDataLabelSettings_RotationMode) property of the [SunburstDataLabelSettings](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SunburstDataLabelSettings.html) class. By default, the rotation mode is `Angle`, which rotates labels to align with the arc of each segment for better readability. The available modes are:
 

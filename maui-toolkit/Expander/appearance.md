@@ -356,7 +356,7 @@ public partial class MainPage : ContentPage
 
 ## Header background color customization
 
-The `Expander` allows you to customize the background color of the Expander header by using the `HeaderBackground` property.
+The `Expander` allows you to customize the background color of the expander header by using the `HeaderBackground` property.
 
 {% tabs %}
 {% highlight xaml hl_lines="8 81" %}
@@ -697,7 +697,7 @@ public partial class MainPage : ContentPage
 
 ## Icon color customization
 
-The `Expander` allows you to customize the color of the Expander icon by using the `HeaderIconColor` property.
+The `Expander` allows you to customize the color of the expander icon by using the `HeaderIconColor` property.
 
 {% tabs %}
 {% highlight xaml hl_lines="8 26 56 83" %}
@@ -1038,7 +1038,7 @@ public partial class MainPage : ContentPage
 
 ![Syncfusion .NET MAUI Expander Header Icon Color customization](Images/appearance/maui-expander-header-iconcolor.png) 
 
-## Visual state manager
+## Visual State Manager
 
 The appearance of the `Expander` can be customized using the following `VisualStates`:
 

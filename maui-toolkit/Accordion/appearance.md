@@ -13,7 +13,7 @@ The .NET MAUI Accordion comes with built-in support for customizing the appearan
 
 ## Header icon position 
  
-The `Accordion` allows you to customize the position of the header icon in each Accordion item using the `HeaderIconPosition` property. By default, the header icon position is set to `End`.
+The `Accordion` allows you to customize the position of the header icon in each accordion item using the `HeaderIconPosition` property. By default, the header icon position is set to `End`.
 
 {% tabs %}
 {% highlight xaml hl_lines="2" %}
@@ -222,7 +222,7 @@ public partial class MainPage : ContentPage
 
 ## Header background color customization
 
-The `Accordion` allows you to customize the background color of the Expander header by using the `HeaderBackground` property of the `AccordionItem`.
+The `Accordion` allows you to customize the background color of the expander header by using the `HeaderBackground` property of the `AccordionItem`.
 
 {% tabs %}
 {% highlight xaml hl_lines="3" %}
@@ -425,7 +425,7 @@ public partial class MainPage : ContentPage
 
 ## Icon color customization
 
-The `Accordion` allows you to customize the color of the Expander icon by using the `HeaderIconColor` property.
+The `Accordion` allows you to customize the color of the expander icon by using the `HeaderIconColor` property.
 
 {% tabs %}
 {% highlight xaml hl_lines="3" %}
@@ -627,7 +627,7 @@ public partial class MainPage : ContentPage
 
 ![Syncfusion MAUI Accordion Icon color customization](Images\appearance\maui-accordion-icon-color.png)
 
-## Visual state manager
+## Visual State Manager
 
 The appearance of the `Accordion` can be customized using the following `VisualStates`:
 

@@ -78,7 +78,7 @@ this.Content = chart;
 
 ![StepLine Chart in .NET MAUI Cartesian Chart](Chart-types-images/StepLineChart.png)
 
-## Dashed step line chart
+## Dashed Step Line Chart
 
 The [StrokeDashArray](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.LineSeries.html#Syncfusion_Maui_Toolkit_Charts_LineSeries_StrokeDashArray) property of the [StepLineSeries](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.StepLineSeries.html) is used to render the Step line series with dashes. Values at odd indices define the dash length, while values at even indices define the gap.
 
@@ -143,7 +143,7 @@ this.Content = chart;
 
 ![Dashed StepLine Chart in .NET MAUI Cartesian Chart](Chart-types-images/DashedStepLine.png)
 
-## Vertical step line chart 
+## Vertical Step Line Chart 
 
 The [IsTransposed](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfCartesianChart.html#Syncfusion_Maui_Toolkit_Charts_SfCartesianChart_IsTransposedProperty) property of the [Cartesian Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfCartesianChart.html) is used to render the Step line series vertically. To enable the Step line series vertically, set the IsTransposed property to true.
 

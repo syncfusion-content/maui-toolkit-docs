@@ -8,7 +8,7 @@ documentation: ug
 ---
 
 # Getting started with .NET MAUI date Time Picker
-This section explains how to add the Date Time Picker control. It covers only the basic features needed to get started with Syncfusion<sup>&reg;</sup> Date Time Picker. Follow the steps below to add a .NET MAUI Date Time Picker to your project.
+This section explains how to add the Date Time Picker control. It covers only the basic features needed to get started with Syncfusion<sup>&reg;</sup> Date Time Picker. Follow the steps below to add a .NET MAUI Date time picker to your project.
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}
@@ -133,6 +133,6 @@ Create an instance of DateTimepicker and add it to your page.
 
 The following gif image illustrates the result of the above code.
 
-![Set Height and Width in .NET MAUI Date Time Picker.](images/getting-started/maui-date-time-picker-set-height-and-width.png)
+![Set Height and Width in .NET MAUI Date Time picker.](images/getting-started/maui-date-time-picker-set-height-and-width.png)
 
 You can download the DateTimePicker Getting Started sample from [here](https://github.com/SyncfusionExamples/dotnet-maui-datetimepicker-sample).

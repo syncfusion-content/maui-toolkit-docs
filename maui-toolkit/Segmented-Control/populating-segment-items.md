@@ -125,7 +125,7 @@ public class ViewModel
 
 ![Display image in .NET MAUI Segmented Control.](images/populating-segment-items/image.png)
 
-## Image with text
+## Image with Text
 Display images and text in the segmented items of the control.
 
 {% tabs %}
@@ -182,7 +182,7 @@ public class ViewModel
 
 ![Display image with text in .NET MAUI Segmented Control.](images/populating-segment-items/image-text.png)
 
-## Custom font with text
+## Custom Font with Text
 Display custom font with text in the segmented items of the control.
 
 {% tabs %}

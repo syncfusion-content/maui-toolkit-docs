@@ -11,27 +11,27 @@ documentation: ug
 
 The [.NET MAUI Time Picker](https://www.syncfusion.com/maui-controls/maui-timepicker) control has interact with the `Header`, `Column Header`, `Footer`, and `Picker Items`.
 
-## Header layout
+## Header Layout
 
 The Time Picker control has interact [Header Text](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerHeaderView.html#Syncfusion_Maui_Toolkit_Picker_PickerHeaderView_Text) with localization of header layout.
 
 ![Header Layout in .NET MAUI Time Picker.](images/accessibility/maui-accessibility-timepicker-header.png)
 
-## Column header layout
+## Column Header Layout
 
 The Time Picker control has interact column header text with localization of column header layout. It contains [HourHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_HourHeaderText), [MinuteHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_MinuteHeaderText), [SecondHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_SecondHeaderText), and [MeridiemHeaderText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_TimePickerColumnHeaderView_MeridiemHeaderText) properties of the [TimePickerColumnHeaderView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.TimePickerColumnHeaderView.html).. The default value of the `HourHeaderText` property is "Hour", `MinuteHeaderText` is "Minute", `SecondHeaderText` is "Second", and `MeridiemHeaderText` is "string.Empty".
 
 ![Column Header Layout in .NET MAUI Time Picker.](images/accessibility/maui-accessibility-timepicker-headercolumn.png)
 
-## Footer layout
+## Footer Layout
 
 The Time Picker control has interact validation buttons (OK and Cancel) with localization of footer layout. The Default value of the [OkButtonText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_OkButtonText) property is "OK", and [CancelButtonText](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerFooterView.html#Syncfusion_Maui_Toolkit_Picker_PickerFooterView_CancelButtonText) is "Cancel".
 
 ![Footer Layout in .NET MAUI Time Picker.](images/accessibility/maui-accessibility-timepicker-footer.png)
 
-## Picker items
+## Picker Items
 
-The Time Picker control has interact with the item source in Picker items. The item source contains based on the [Time format](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTimeFormat.html). For example, 
+The Time Picker control has interact with the item source in picker items. The item source contains based on the [Time format](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerTimeFormat.html). For example, 
 
 <table>
 <tr>
@@ -74,7 +74,7 @@ Description
 Tab
 </td>
 <td>
-Focus the Picker.
+Focus the picker.
 </td>
 </tr>
 <tr>
@@ -82,7 +82,7 @@ Focus the Picker.
 Enter
 </td>
 <td>
-Opens the selected Picker.
+Opens the selected picker.
 </td>
 </tr>
 <tr>

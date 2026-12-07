@@ -9,7 +9,7 @@ documentation: ug
 
 # Getting started with .NET MAUI Sunburst Chart
 
-This section explains how to populate the Sunburst Chart with data, a title, data labels, a legend, and a tooltip, as well as the essential aspects of getting started with the [Sunburst Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SfSunburstChart.html).
+This section explains how to populate the sunburst chart with data, a title, data labels, a legend, and a tooltip, as well as the essential aspects of getting started with the [Sunburst Chart](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SunburstChart.SfSunburstChart.html).
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}
@@ -121,7 +121,7 @@ N> The `ConfigureSyncfusionToolkit()` call registers all Syncfusion controls, in
 
 ## Step 4: Create the model and ViewModel
 
-Now, let us define a simple data Model and ViewModel that represents a data point in the Sunburst Chart.
+Now, let us define a simple data Model and ViewModel that represents a data point in the sunburst chart.
 
 {% tabs %}  
 

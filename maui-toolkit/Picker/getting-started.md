@@ -153,4 +153,4 @@ this.Content = picker;
 {% endhighlight %}
 {% endtabs %}
 
-![Picker items in .NET MAUI Picker.](images/getting-started/maui-picker-items.png)
+![Picker items in .NET MAUI picker.](images/getting-started/maui-picker-items.png)

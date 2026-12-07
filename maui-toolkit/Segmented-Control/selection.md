@@ -210,11 +210,11 @@ public partial class MainPage : ContentPage
 
 ![Bottom border selection in .NET MAUI Segmented Control.](images/selection/bottom-border.png)
 
-## Selection mode
+## Selection Mode
 
-You can select the Segment Item by tapping the item in the Segmented Control. Segmented control provides two types of modes such as [Single](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SegmentSelectionMode.html#Syncfusion_Maui_Toolkit_SegmentedControl_SegmentSelectionMode_Single) and [SingleDeselect](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SegmentSelectionMode.html#Syncfusion_Maui_Toolkit_SegmentedControl_SegmentSelectionMode_SingleDeselect). The default [SelectionMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_SelectionMode) is `Single`.
+You can select the segment item by tapping the item in the Segmented Control. Segmented control provides two types of modes such as [Single](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SegmentSelectionMode.html#Syncfusion_Maui_Toolkit_SegmentedControl_SegmentSelectionMode_Single) and [SingleDeselect](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SegmentSelectionMode.html#Syncfusion_Maui_Toolkit_SegmentedControl_SegmentSelectionMode_SingleDeselect). The default [SelectionMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_SelectionMode) is `Single`.
 
-### Single selection
+### Single Selection
 
 The Single selection can be performed in the `Segmented Control` by setting the [SelectionMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_SelectionMode) property to [Single](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SegmentSelectionMode.html#Syncfusion_Maui_Toolkit_SegmentedControl_SegmentSelectionMode_Single). In this selection, you can select a single item at a time in the Segmented Control.
 
@@ -252,7 +252,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-### Single deselection
+### Single Deselection
 
 The Single Deselection can be performed in the `Segmented Control` by setting the [SelectionMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_SelectionMode) property to [SingleDeselect](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SegmentSelectionMode.html#Syncfusion_Maui_Toolkit_SegmentedControl_SegmentSelectionMode_SingleDeselect). In this mode, only one item can be selected at a time, and you can deselect the currently selected item by simply clicking on it again. This provides a quick way to clear the selection without needing additional actions.
 
@@ -294,7 +294,7 @@ public partial class MainPage : ContentPage
 The selected segment of the Segmented Control is customized using the [SelectionIndicatorSettings](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SelectionIndicatorSettings) property of [Segmented Control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.html).
 
 ### Customize selected segment background
-You can customize the selected segment background of the Segmented Control and each Segment Item.
+You can customize the selected segment background of the Segmented Control and each segment item.
 
 #### Customize selected segment background of Segmented Control
 Customize the selected segment background using the [Background](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SelectionIndicatorSettings.html#Syncfusion_Maui_Toolkit_SegmentedControl_SelectionIndicatorSettings_Background) property of [SelectionIndicatorSettings](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SelectionIndicatorSettings.html).
@@ -342,7 +342,7 @@ public partial class MainPage : ContentPage
 N> The `Background` property of `SelectionIndicatorSettings` is applicable only for [SelectionIndicatorPlacement.Fill](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SelectionIndicatorPlacement.html#Syncfusion_Maui_Toolkit_SegmentedControl_SelectionIndicatorPlacement_Fill).
 
 #### Customize selected segment background of each Segment Item
-Customize the selected segment background of each Segment Item using the [SelectedSegmentBackground](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentItem_SelectedSegmentBackground) property of [Segment Item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html).
+Customize the selected segment background of each segment item using the [SelectedSegmentBackground](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentItem_SelectedSegmentBackground) property of [Segment Item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html).
 
 {% tabs %}
 {% highlight C# tabtitle="MainPage.xaml.cs" %}
@@ -371,10 +371,10 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Selected Segment Item background customization in .NET MAUI Segmented Control.](images/selection/selected-item-background.gif)
+![Selected segment item background customization in .NET MAUI Segmented Control.](images/selection/selected-item-background.gif)
 
 ### Customize selected segment text color
-You can customize the selected segment text color of the Segmented Control and each Segment Item.
+You can customize the selected segment text color of the Segmented Control and each segment item.
 
 #### Customize selected segment text color of Segmented Control
 Customize the selected segment text color using the [TextColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SelectionIndicatorSettings.html#Syncfusion_Maui_Toolkit_SegmentedControl_SelectionIndicatorSettings_TextColor) property of [SelectionIndicatorSettings](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SelectionIndicatorSettings.html).
@@ -418,7 +418,7 @@ public partial class MainPage : ContentPage
 ![Selected segment text color customization in .NET MAUI Segmented Control.](images/selection/selection-text-color.png)
 
 #### Customize selected segment text color of each Segment Item
-Customize the selected segment text color of each Segment Item using the [SelectedSegmentTextColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentItem_SelectedSegmentTextColor) property of [Segment Item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html).
+Customize the selected segment text color of each segment item using the [SelectedSegmentTextColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentItem_SelectedSegmentTextColor) property of [Segment Item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html).
 
 {% tabs %}
 {% highlight C# tabtitle="MainPage.xaml.cs" %}
@@ -447,7 +447,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Selected Segment Item text color customization in .NET MAUI Segmented Control.](images/selection/selected-item-text-color.gif)
+![Selected segment item text color customization in .NET MAUI Segmented Control.](images/selection/selected-item-text-color.gif)
 
 ### Customize selected segment border color
 Customize the selected segment border color using the [Stroke](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SelectionIndicatorSettings.html#Syncfusion_Maui_Toolkit_SegmentedControl_SelectionIndicatorSettings_Stroke) property of [SelectionIndicatorSettings](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SelectionIndicatorSettings.html).

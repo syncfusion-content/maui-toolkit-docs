@@ -11,9 +11,9 @@ documentation: ug
 
 The [.NET MAUI Time Picker](https://www.syncfusion.com/maui-controls/maui-timepicker) header, column header, footer, and selection views can be customized.
 
-## Header customization
+## Header Customization
 
-Customize the Time Picker header by using the `HeaderView` property of the `Time Picker`.
+Customize the time picker header by using the `HeaderView` property of the `Time Picker`.
 
 ### Set the header text
 
@@ -46,7 +46,7 @@ this.Content = TimePicker;
 
 {% endtabs %}
 
-![Set header text in .NET MAUI Time Picker.](images/customizations/maui-time-picker-set-header-text.png)
+![Set header text in .NET MAUI Time picker.](images/customizations/maui-time-picker-set-header-text.png)
 
 ### Set the divider color
 
@@ -78,7 +78,7 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Set header divider color in .NET MAUI Time Picker.](images/customizations/maui-time-picker-set-header-divider-color.png)
+![Set header divider color in .NET MAUI Time picker.](images/customizations/maui-time-picker-set-header-divider-color.png)
 
 ### Customization of the header
 
@@ -119,11 +119,11 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Custom header in .NET MAUI Time Picker.](images/customizations/maui-time-picker-custom-header.png)
+![Custom header in .NET MAUI Time picker.](images/customizations/maui-time-picker-custom-header.png)
 
-## Column header customization
+## Column Header Customization
 
-Customize the Time Picker column header by using the `ColumnHeaderView` property of the `Time Picker`.
+Customize the time picker column header by using the `ColumnHeaderView` property of the `Time Picker`.
 
 ### Set the custom column header
 
@@ -163,7 +163,7 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Set Column header text in .NET MAUI Time Picker.](images/customizations/maui-time-picker-set-column-header-text.png)
+![Set Column header text in .NET MAUI Time picker.](images/customizations/maui-time-picker-set-column-header-text.png)
 
 ### Set the divider color
 
@@ -195,7 +195,7 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Set column header divider in .NET MAUI Time Picker.](images/customizations/maui-time-picker-set-column-header-divider-color.png)
+![Set column header divider in .NET MAUI Time picker.](images/customizations/maui-time-picker-set-column-header-divider-color.png)
 
 ### Customization of the column header
 
@@ -236,11 +236,11 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Custom column header in .NET MAUI Time Picker.](images/customizations/maui-time-picker-custom-column-header.png)
+![Custom column header in .NET MAUI Time picker.](images/customizations/maui-time-picker-custom-column-header.png)
 
-## Footer customization
+## Footer Customization
 
-Customize the Time Picker footer view by using the `FooterView` property of the`Time Picker`.
+Customize the time picker footer view by using the `FooterView` property of the`Time Picker`.
 
 ### Set the footer with ok and cancel Button customizations
 
@@ -276,7 +276,7 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Set footer text in .NET MAUI Time Picker.](images/customizations/maui-time-picker-set-footer-text.png)
+![Set footer text in .NET MAUI Time picker.](images/customizations/maui-time-picker-set-footer-text.png)
 
 ### Set the divider color
 
@@ -308,7 +308,7 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Set divider color in .NET MAUI Time Picker.](images/customizations/maui-time-picker-set-footer-divider-color.png)
+![Set divider color in .NET MAUI Time picker.](images/customizations/maui-time-picker-set-footer-divider-color.png)
 
 ### Customization of the footer
 
@@ -349,11 +349,11 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Custom footer .NET MAUI Time Picker.](images/customizations/maui-time-picker-custom-footer.png)
+![Custom footer .NET MAUI Time picker.](images/customizations/maui-time-picker-custom-footer.png)
 
-## Selection view customization
+## Selection View Customization
 
-Customize the Time Picker selection view by using the `SelectionView` property of the `Time Picker`.
+Customize the time picker selection view by using the `SelectionView` property of the `Time Picker`.
 
 ### Set the selection view
 
@@ -388,7 +388,7 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Custom selection shape in .NET MAUI Time Picker.](images/customizations/maui-time-picker-custom-selection-shape.png)
+![Custom selection shape in .NET MAUI Time picker.](images/customizations/maui-time-picker-custom-selection-shape.png)
 
 ### Customization of the selected item
 
@@ -424,7 +424,7 @@ this.Content = timePicker;
 
 {% endtabs %}
 
-![Custom Selection view in .NET MAUI Time Picker.](images/customizations/maui-time-picker-custom-selection-view.png)
+![Custom Selection view in .NET MAUI Time picker.](images/customizations/maui-time-picker-custom-selection-view.png)
 
 ### Set selected time to the Time Picker
 
@@ -450,7 +450,7 @@ this.Content = picker;
 {% endhighlight %}  
 {% endtabs %}
 
-   ![Set Selected time in .NET MAUI Time Picker.](images/getting-started/maui-time-picker-set-selected-time.png)
+   ![Set Selected time in .NET MAUI Time picker.](images/getting-started/maui-time-picker-set-selected-time.png)
 
 ### Clear selection
 
@@ -490,4 +490,4 @@ this.Content = picker;
 {% endhighlight %}
 {% endtabs %}
 
-![Time Picker coloumn divider color in .NET MAUI Time Picker.](images/customizations/maui-time-picker-column-divider-color.png)
+![Time picker coloumn divider color in .NET MAUI Time picker.](images/customizations/maui-time-picker-column-divider-color.png)

@@ -14,7 +14,7 @@ Range padding is used to set the minimum and maximum extremes of the chart axis 
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Cartesian Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started)** guide.
 
-## Numerical range padding
+## Numerical Range Padding
 
 The [RangePadding](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.NumericalAxis.html#Syncfusion_Maui_Toolkit_Charts_NumericalAxis_RangePadding) property is used to set the numeric range for the axis.
 
@@ -155,7 +155,7 @@ this.Content = chart;
 
 ![NumericalAxis range padding Round in .NET MAUI Cartesian Chart.](Axis_images/maui_chart_axis_numerical-range-padding_round.jpg)
 
-## DateTime range padding
+## DateTime Range Padding
 
 The following [DateTimeRangePadding](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.DateTimeRangePadding.html) values are available for the [DateTimeAxis](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.DateTimeAxis.html):
 

@@ -125,7 +125,7 @@ using Syncfusion.Maui.Toolkit.TextInputLayout;
 
 Add any input view control such as [Entry](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/entry) and [Editor](https://learn.microsoft.com/en-us/dotnet/maui/user-interface/controls/editor) controls and add hint label (floating label).
 
-Floating label for the Text Input Layout can be added by setting the [Hint](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_Hint) property. Visibility of the hint can be collapsed by setting the [ShowHint](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_ShowHint) property to `false.` By default, this property is set to `true.`
+Floating label for the text input layout can be added by setting the [Hint](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_Hint) property. Visibility of the hint can be collapsed by setting the [ShowHint](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TextInputLayout.SfTextInputLayout.html#Syncfusion_Maui_Toolkit_TextInputLayout_SfTextInputLayout_ShowHint) property to `false.` By default, this property is set to `true.`
 
 {% tabs %} 
 
@@ -149,7 +149,7 @@ inputLayout.Content = new Entry();
 
 When focusing on the input view, the hint label will be moved to the top position; it will be returned to the original position when proceeding further (on unfocused) without entering any value.
 
-Run the project, and check if you get the following output to ensure that the project has been appropriately configured to add the Text Input Layout control.
+Run the project, and check if you get the following output to ensure that the project has been appropriately configured to add the text input layout control.
 
 ![Hint text in .NET MAUI Text Input Layout.](images/GettingStarted/GettingStarted.png)
 

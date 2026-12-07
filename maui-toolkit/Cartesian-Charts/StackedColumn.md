@@ -10,7 +10,7 @@ keywords: .net maui stacked column chart, maui stacked column chart, stacked col
 
 # Stacked column chart in .NET MAUI Cartesian Chart
 
-## Stacked column chart
+## Stacked Column Chart
 
 The stacked column chart represents data values in a stacked format, where the columns are stacked on each other to indicate the cumulative value of the data points.
 
@@ -78,7 +78,7 @@ this.Content = chart;
 {% endtabs %}
 
 
-## Grouping series
+## Grouping Series
 
 Each series in a stacked chart with several series may be difficult to compare. To solve that problem, grouping is used.
 The [GroupingLabel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.StackingSeriesBase.html#Syncfusion_Maui_Toolkit_Charts_StackingSeriesBase_GroupingLabel) property is used to group the series, which allows users to assign a label to each stacked column series. This label identifies the specific group to which the stacked column series belongs and can be used to group similar series.

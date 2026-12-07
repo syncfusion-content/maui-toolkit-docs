@@ -11,7 +11,7 @@ documentation: ug
 The `Segmented Control` supports changing the layout width, height and the number of visible segments displayed.
 
 ## Change the segment width
-Change the width of the Segmented Control and each Segment Item.
+Change the width of the Segmented Control and each segment item.
 
 ### Change the segment width for Segmented Control
 Use the [SegmentWidth](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_SegmentWidth) property of [Segmented Control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to customize the segment width of the Segmented Control.
@@ -56,7 +56,7 @@ public partial class MainPage : ContentPage
 ![Change the segment width in .NET MAUI Segmented Control.](images/layout/segment-width.png)
 
 ### Change the each Segment Item width
-You can change the width of each Segment Item using the [Width](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentItem_Width) property of [Segment Item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html).
+You can change the width of each segment item using the [Width](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentItem_Width) property of [Segment Item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html).
 
 {% tabs %}
 {% highlight C# tabtitle="MainPage.xaml.cs" %}
@@ -85,7 +85,7 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Change the Segment Item width in .NET MAUI Segmented Control.](images/layout/segment-item-width.png)
+![Change the segment item width in .NET MAUI Segmented Control.](images/layout/segment-item-width.png)
 
 ## Change the segment height
 You can use the [SegmentHeight](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_SegmentHeight) property of [Segmented Control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to customize the segment height of the Segmented Control.

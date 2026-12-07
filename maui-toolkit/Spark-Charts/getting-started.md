@@ -9,7 +9,7 @@ documentation: ug
 
 # Getting started with .NET MAUI spark charts
 
-This section explains how to populate the Spark Chart with data, configure the chart type, enable markers and data labels, and customize its appearance. It also covers the essential aspects for getting started with the Spark Chart.
+This section explains how to populate the spark chart with data, configure the chart type, enable markers and data labels, and customize its appearance. It also covers the essential aspects for getting started with the spark chart.
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}
@@ -178,7 +178,7 @@ using Syncfusion.Maui.Toolkit.SparkCharts;
 
 ## Step 7: Add the spark charts component
 
-Bind the `Data` collection to the Spark Chart's [ItemsSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkChart.html#Syncfusion_Maui_Toolkit_SparkCharts_SfSparkChart_ItemsSource) property to create a Spark Line Chart.
+Bind the `Data` collection to the spark chart's [ItemsSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkChart.html#Syncfusion_Maui_Toolkit_SparkCharts_SfSparkChart_ItemsSource) property to create a spark line chart.
 
 {% tabs %} 
 {% highlight xaml %}
@@ -210,12 +210,12 @@ this.Content = sparkchart;
 
 {% endtabs %}
 
-The following image shows the rendered Spark Line Chart.
+The following image shows the rendered spark line chart.
 
 ![Spark Line Chart in .NET MAUI](getting_started_images/MAUI_Spark_Chart.png)
 
 ## Step 8: Run the application
 
-Build and run the application on your preferred platform (Windows, macOS, Android, or iOS) to see the Spark Chart in action.
+Build and run the application on your preferred platform (Windows, macOS, Android, or iOS) to see the spark chart in action.
 
 You can download the Spark Chart Getting Started sample from [here](https://github.com/SyncfusionExamples/maui-toolkit-samples/tree/master/SparkChart/GettingStarted).

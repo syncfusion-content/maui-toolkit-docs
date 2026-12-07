@@ -122,7 +122,7 @@ using Syncfusion.Maui.Toolkit.Expander;
 
 The `Expander` is a layout control that includes a `Header` and a `Content` section, where any view can be loaded. The visibility of the content can be controlled using the `IsExpanded` property. Users can expand or collapse the content view by tapping the header.
 
-Here, the grid with label is loaded in the header and content of the Expander. 
+Here, the grid with label is loaded in the header and content of the expander. 
 
 N> Loading the `Label` as direct children of the `Header` or `Content` of the Expander will lead to an exception. So, load the Label inside the Grid to overcome the crash.
 

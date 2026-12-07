@@ -9,7 +9,7 @@ documentation: ug
 
 # Radar area chart in .NET MAUI Polar Chart
 
-## Radar area chart
+## Radar Area Chart
 
 To display an area series in a radar chart, instantiate the [PolarAreaSeries](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.PolarAreaSeries.html), set the [GridLineType](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SfPolarChart.html#Syncfusion_Maui_Toolkit_Charts_SfPolarChart_GridLineType) property of `Polar Chart` to `Polygon`, and add the series to the `Series` collection. The polygon grid lines create the radar chart appearance.
 
@@ -64,7 +64,7 @@ this.Content = chart;
 
 ![Radar area chart type in .NET MAUI Radar Chart](Chart-types_images/MAUI_radar_area_chart.png)
 
-## Closed series
+## Closed Series
 
 The [IsClosed](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.PolarSeries.html#Syncfusion_Maui_Toolkit_Charts_PolarSeries_IsClosed) property is used to render the series with or without a closed path. The default value is `true`, which creates a closed polygon shape. Set it to `false` to create an open path that does not connect the last point to the first.
 

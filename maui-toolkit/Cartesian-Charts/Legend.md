@@ -266,7 +266,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-## Legend title
+## Legend Title
 
 The legend title can be displayed above the legend items using the `Title` property in the `ChartLegend` class. The `Title` property accepts either a `string` or a custom `View`.
 

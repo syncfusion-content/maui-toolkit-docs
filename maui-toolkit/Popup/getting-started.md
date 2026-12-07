@@ -120,9 +120,9 @@ using Syncfusion.Maui.Toolkit.Popup;
 
 ## Step 5: Displaying Popup
 
-Display a Popup over your view by calling the `Show` method.
+Display a popup over your view by calling the `Show` method.
 
-Refer to the following code example for displaying Popup using Button's Click event.
+Refer to the following code example for displaying popup using Button's Click event.
 
 {% tabs %}
 

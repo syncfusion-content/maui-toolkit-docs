@@ -97,19 +97,19 @@ The Popup allows customizing the footer appearance using the following propertie
 </tr>
 <tr>
 <td> {{'`AcceptButtonBackground`'| markdownify }} </td>
-<td> Gets or sets the background color for the Accept Button in the footer.</td>
+<td> Gets or sets the background color for the Accept button in the footer.</td>
 </tr>
 <tr>
 <td> {{'`AcceptButtonTextColor`'| markdownify }} </td>
-<td> Gets or sets the foreground color for the Accept Button in the footer.</td>
+<td> Gets or sets the foreground color for the Accept button in the footer.</td>
 </tr>
 <tr>
 <td> {{'`DeclineButtonBackground`'| markdownify }} </td>
-<td> Gets or sets the background color for the Decline Button in the footer.</td>
+<td> Gets or sets the background color for the Decline button in the footer.</td>
 </tr>
 <tr>
 <td> {{'`DeclineButtonTextColor`'| markdownify }} </td>
-<td> Gets or sets the foreground color for the Decline Button in the footer.</td>
+<td> Gets or sets the foreground color for the Decline button in the footer.</td>
 </tr>
 <tr>
 <td> {{'`FooterButtonCornerRadius`'| markdownify }} </td>
@@ -287,7 +287,7 @@ public partial class MainPage : ContentPage
 
 ## Popup background
 
-The `Popup` allows to customize the background color of the Popup view using the `PopupBackground` property.
+The `Popup` allows to customize the background color of the popup view using the `PopupBackground` property.
 
 {% tabs %}
 {% highlight xaml hl_lines="3" %}
@@ -492,7 +492,7 @@ namespace GettingStarted
 
 ## Change the close Button icon
 
-You can change the close Button icon of the `Popup`, please find the code example of the same below.
+You can change the close button icon of the `Popup`, please find the code example of the same below.
 
 {% tabs %}
 {% highlight xaml hl_lines="16" %}
@@ -531,11 +531,11 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Displaying a .NET MAUI Popup with close Button icon](Images/styles/maui-popup-with-close-button-icon.png)
+![Displaying a .NET MAUI Popup with close button icon](Images/styles/maui-popup-with-close-button-icon.png)
 
 ## Change the close Button icon color
 
-You can change the close Button icon color of the [Popup](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Popup.SfPopup.html), please find the code example of the same below.
+You can change the close button icon color of the [Popup](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Popup.SfPopup.html), please find the code example of the same below.
 
 {% tabs %}
 {% highlight xaml hl_lines="16" %}
@@ -574,11 +574,11 @@ public partial class MainPage : ContentPage
 {% endhighlight %}
 {% endtabs %}
 
-![Displaying a .NET MAUI Popup with close Button icon color](Images/styles/maui-popup-with-close-button-icon-color.png)
+![Displaying a .NET MAUI Popup with close button icon color](Images/styles/maui-popup-with-close-button-icon-color.png)
 
 ## Set shadow
 
-The `Popup` allows you to add a shadow effect to the Popup view. Refer to the code example below for reference.
+The `Popup` allows you to add a shadow effect to the popup view. Refer to the code example below for reference.
 
 {% tabs %}
 {% highlight xaml hl_lines="15" %}
@@ -620,4 +620,4 @@ public partial class MainPage : ContentPage
 
 ## Limitations
 
-The `Popup` control does not support dynamic style changes while it is open. Any modifications to style properties must be applied before the Popup is displayed. If you need to change style properties at runtime, you will need to close the Popup, apply the changes, and then reopen it for the updates to take effect.
+The `Popup` control does not support dynamic style changes while it is open. Any modifications to style properties must be applied before the popup is displayed. If you need to change style properties at runtime, you will need to close the popup, apply the changes, and then reopen it for the updates to take effect.

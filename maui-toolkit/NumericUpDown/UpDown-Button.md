@@ -9,7 +9,7 @@ documentation: ug
 
 # UpDown Button in .NET MAUI numeric UpDown
 
-This section describes how to change the value in the [Numeric UpDown](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html) control using keys, mouse scrolling, and the up-down Button
+This section describes how to change the value in the [Numeric UpDown](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html) control using keys, mouse scrolling, and the up-down button
 
 ## Increase or decrease value
 
@@ -43,9 +43,9 @@ sfNumericUpDown.VerticalOptions = LayoutOptions.Center;
 
 ## UpDown Button placement
 
-You can increase or decrease the value of the `Numeric UpDown` control using the up-down Button. By default, the value of the [UpDownPlacementMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html#Syncfusion_Maui_Toolkit_NumericUpDown_SfNumericUpDown_UpDownPlacementMode) property is **Inline** which positions the up-down buttons in a horizontal orientation. You can adjust the position of the up-down buttons by setting the `UpDownPlacementMode` property to **InlineVertical** for vertical orientation.
+You can increase or decrease the value of the `Numeric UpDown` control using the up-down button. By default, the value of the [UpDownPlacementMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html#Syncfusion_Maui_Toolkit_NumericUpDown_SfNumericUpDown_UpDownPlacementMode) property is **Inline** which positions the up-down buttons in a horizontal orientation. You can adjust the position of the up-down buttons by setting the `UpDownPlacementMode` property to **InlineVertical** for vertical orientation.
 
-N> When using the up-down Button, the `Numeric UpDown` control value changes based on the value of the `SmallChange` property.
+N> When using the up-down button, the `Numeric UpDown` control value changes based on the value of the `SmallChange` property.
 
 {% tabs %}
 {% highlight XAML %}
@@ -71,13 +71,13 @@ sfNumericUpDown.UpDownPlacementMode = NumericUpDownUpDownPlacementMode.Inline;
 
 ## UpDown Button alignment
 
-The UpDown Button alignment in the `Numeric UpDown` control can be customized using the [UpDownButtonAlignment](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html#Syncfusion_Maui_Toolkit_NumericUpDown_SfNumericUpDown_UpDownButtonAlignment) property. The buttons can be aligned to the following positions:
+The UpDown button alignment in the `Numeric UpDown` control can be customized using the [UpDownButtonAlignment](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html#Syncfusion_Maui_Toolkit_NumericUpDown_SfNumericUpDown_UpDownButtonAlignment) property. The buttons can be aligned to the following positions:
 
 **Left**: Positions the buttons to the left of the control. 
 **Right**: Positions the buttons to the right of the control. 
 **Both**: Positions the buttons on both sides of the control. 
 
-The default updown Button alignment is **Right**.
+The default updown button alignment is **Right**.
 
 {% tabs %}
 {% highlight XAML %}
@@ -105,7 +105,7 @@ sfNumericUpDown.UpDownButtonAlignment = NumericUpDownUpDownPlacementMode.Inline;
 
 ## UpDown Button color
 
-Customize the `Numeric UpDown` control Button color by using the [UpDownButtonColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html#Syncfusion_Maui_Toolkit_NumericUpDown_SfNumericUpDown_UpDownButtonColor) property.
+Customize the `Numeric UpDown` control button color by using the [UpDownButtonColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html#Syncfusion_Maui_Toolkit_NumericUpDown_SfNumericUpDown_UpDownButtonColor) property.
 
 {% tabs %}
 {% highlight XAML %}
@@ -264,7 +264,7 @@ sfNumericUpDown.Maximum=10;
 
 ## UpDown Button size
 
-Customize the [Numeric UpDown](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html) control Button size by using the [UpDownButtonSize](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html#Syncfusion_Maui_Toolkit_NumericUpDown_SfNumericUpDown_UpDownButtonSize) property.
+Customize the [Numeric UpDown](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html) control button size by using the [UpDownButtonSize](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html#Syncfusion_Maui_Toolkit_NumericUpDown_SfNumericUpDown_UpDownButtonSize) property.
 
 {% tabs %}
 {% highlight XAML %}

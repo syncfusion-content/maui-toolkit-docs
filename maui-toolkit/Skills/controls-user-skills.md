@@ -131,7 +131,7 @@ Once skills are installed, the assistant can be used to generate and update Sync
 - "Create a date selection interface using DatePicker."
 - "Apply the Material Dark theme to all Syncfusion® toolkit components."
 
-## Skills CLI commands
+## Skills CLI Commands
 
 After installation, manage Syncfusion® Toolkit Agent Skills using the following commands:
 

@@ -50,9 +50,9 @@ public partial class App : Application
 {% endhighlight %}
 {% endtabs %}
 
-   ![Date Time Picker Date localization in .NET MAUI Date Picker.](images/localization/maui-date-time-picker-date-localization.png)
+   ![Date Time picker Date localization in .NET MAUI Date Picker.](images/localization/maui-date-time-picker-date-localization.png)
 
-   ![Date Time Picker Time localization in .NET MAUI Date Picker.](images/localization/maui-date-time-picker-time-localization.png)
+   ![Date Time picker Time localization in .NET MAUI Date Picker.](images/localization/maui-date-time-picker-time-localization.png)
 
 N>
 The required `resx` files with `Build Action` as `EmbeddedResource` (File name should contain culture code) into the `Resources` folder.

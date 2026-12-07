@@ -10,7 +10,7 @@ keywords: .net maui stacked line chart, maui stacked line chart, stacked line ch
 
 # Stacked line chart in .NET MAUI Cartesian Chart
 
-## Stacked line chart
+## Stacked Line Chart
 
 The stacked line chart is a type of chart that displays multiple line series stacked on top of each other, with the values of each series combined to show a cumulative value of the data points.
 
@@ -106,7 +106,7 @@ this.Content = chart;
 
 ![Stacking Line Chart in .NET MAUI Cartesian Chart](Chart-types-images/net-maui-cartesian-charts-stacked-line-chart.png)
 
-## Dashed stacked line
+## Dashed Stacked Line
 
 The [StrokeDashArray](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.StackingSeriesBase.html#Syncfusion_Maui_Toolkit_Charts_StackingSeriesBase_StrokeDashArray) property of [StackingLineSeries](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.StackingLineSeries.html) is used to render the stacked line series with dashes. Odd value is considered as rendering size and even value is considered as gap.
 

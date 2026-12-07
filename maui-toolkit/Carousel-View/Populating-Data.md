@@ -11,7 +11,7 @@ documentation : ug
 
 The [Carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) control supports binding to various item sources, such as IList and ObservableCollection.
 
-## Through binding
+## Through Binding
 
 Items can be populated in the [Carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) control by binding an item source and applying a custom template, as explained below.
 
@@ -74,7 +74,7 @@ namespace CarouselSample
 
 ### Binding the data with custom template
 
-The [Carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) supports adding custom views as Carousel items by designing a view inside its [ItemTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_ItemTemplate). This template will be applied to all items, with data bound accordingly.
+The [Carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) supports adding custom views as carousel items by designing a view inside its [ItemTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_ItemTemplate). This template will be applied to all items, with data bound accordingly.
 
 {% tabs %}
 

@@ -85,4 +85,4 @@ this.Content = datePicker;
 
 {% endtabs %}
 
-![Formatting in .NET MAUI Date Picker.](images/formatting/maui-date-picker-formatting.png)
+![Formatting in .NET MAUI Date picker.](images/formatting/maui-date-picker-formatting.png)

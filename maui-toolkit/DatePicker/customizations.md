@@ -11,9 +11,9 @@ documentation: ug
 
 The [.NET MAUI Date Picker](https://www.syncfusion.com/maui-controls/maui-datepicker) header, column header, footer, and selection views can be customized.
 
-## Header customization
+## Header Customization
 
-Customize the Date Picker header by using the `HeaderView` property of the `Date Picker`.
+Customize the date picker header by using the `HeaderView` property of the `Date Picker`.
 
 ### Set the header text
 
@@ -46,7 +46,7 @@ this.Content = datePicker;
 
 {% endtabs %}
 
-![Header text in .NET MAUI Date Picker.](images/customizations/maui-date-picker-header-text.png)
+![Header text in .NET MAUI Date picker.](images/customizations/maui-date-picker-header-text.png)
 
 ### Set the divider color
 
@@ -78,7 +78,7 @@ this.Content = datePicker;
 
 {% endtabs %}
 
-![Header divider color in .NET MAUI Date Picker.](images/customizations/maui-date-picker-header-divider-color.png)
+![Header divider color in .NET MAUI Date picker.](images/customizations/maui-date-picker-header-divider-color.png)
 
 ### Customization of the header
 
@@ -119,11 +119,11 @@ this.Content = datePicker;
 
 {% endtabs %}
 
-![Custom Header in .NET MAUI Date Picker.](images/customizations/maui-date-picker-custom-header.png)
+![Custom Header in .NET MAUI Date picker.](images/customizations/maui-date-picker-custom-header.png)
 
-## Column header customization
+## Column Header Customization
 
-Customize the Date Picker column header by using the `ColumnHeaderView` property of the `Date Picker`.
+Customize the date picker column header by using the `ColumnHeaderView` property of the `Date Picker`.
 
 ### Set custom column header 
 
@@ -159,7 +159,7 @@ this.Content = datePicker;
 
 {% endtabs %}
 
-![Set Column header text in .NET MAUI Date Picker.](images/customizations/maui-date-picker-column-header-text.png)
+![Set Column header text in .NET MAUI Date picker.](images/customizations/maui-date-picker-column-header-text.png)
 
 ### Set the divider color
 
@@ -191,7 +191,7 @@ this.Content = datePicker;
 
 {% endtabs %}
 
-![Column header divider color in .NET MAUI Date Picker.](images/customizations/maui-date-picker-column-header-divider-color.png)
+![Column header divider color in .NET MAUI Date picker.](images/customizations/maui-date-picker-column-header-divider-color.png)
 
 ### Customization of the column header
 
@@ -232,11 +232,11 @@ this.Content = datePicker;
 
 {% endtabs %}
 
-![Custom Column header text in .NET MAUI Date Picker.](images/customizations/maui-date-picker-custom-column-header.png)
+![Custom Column header text in .NET MAUI Date picker.](images/customizations/maui-date-picker-custom-column-header.png)
 
-## Footer customization
+## Footer Customization
 
-Customize the Date Picker footer view by using the FooterView property of the Date Picker.
+Customize the date picker footer view by using the FooterView property of the Date Picker.
 
 ### Set the footer with OK and cancel Button customizations
 
@@ -272,7 +272,7 @@ this.Content = datePicker;
 
 {% endtabs %}
 
-![Set Footer text in .NET MAUI Date Picker.](images/customizations/maui-date-picker-footer-text.png)
+![Set Footer text in .NET MAUI Date picker.](images/customizations/maui-date-picker-footer-text.png)
 
 ### Set the divider color
 
@@ -304,7 +304,7 @@ this.Content = datePicker;
 
 {% endtabs %}
 
-![Footer divider color in .NET MAUI Date Picker.](images/customizations/maui-date-picker-footer-divider-color.png)
+![Footer divider color in .NET MAUI Date picker.](images/customizations/maui-date-picker-footer-divider-color.png)
 
 ### Customization of the footer
 
@@ -345,11 +345,11 @@ this.Content = datePicker;
 
 {% endtabs %}
 
-![Custom Footer in .NET MAUI Date Picker.](images/customizations/maui-date-picker-custom-footer.png)
+![Custom Footer in .NET MAUI Date picker.](images/customizations/maui-date-picker-custom-footer.png)
 
-## Selection view customization
+## Selection View Customization
 
-Customize the Date Picker selection view by using the `SelectionView` property of the `Date Picker`.
+Customize the date picker selection view by using the `SelectionView` property of the `Date Picker`.
 
 ### Set selection view
 
@@ -384,7 +384,7 @@ this.Content = datePicker;
 
 {% endtabs %}
 
-![Custom selection shape in .NET MAUI Date Picker.](images/customizations/maui-date-picker-selection-shape.png)
+![Custom selection shape in .NET MAUI Date picker.](images/customizations/maui-date-picker-selection-shape.png)
 
 ### Customization of the selected item
 
@@ -420,7 +420,7 @@ this.Content = datePicker;
 
 {% endtabs %}
 
-![Custom Selection view in .NET MAUI Date Picker.](images/customizations/maui-date-picker-custom-selection-view.png)
+![Custom Selection view in .NET MAUI Date picker.](images/customizations/maui-date-picker-custom-selection-view.png)
 
 ## Column divider color
 
@@ -444,4 +444,4 @@ this.Content = datepicker;
 {% endhighlight %}
 {% endtabs %}
 
-![Date Picker coloumn divider color in .NET MAUI Date Picker.](images/customizations/maui-date-picker-column-divider-color.png)
+![Date picker coloumn divider color in .NET MAUI Date picker.](images/customizations/maui-date-picker-column-divider-color.png)

@@ -24,7 +24,7 @@ The Syncfusion® [.NET MAUI Navigation Drawer](https://www.syncfusion.com/maui-c
 
 - **Flexible pane positioning** allows displaying the navigation pane from left, right, top, or bottom edges.  
 - **Animated transition** allows opening and closing the pane using effects such as SlideOnTop, Push, and Reveal.  
-- **Gesture and programmatic control** allows opening and closing the Navigation Drawer through swipe interactions or API calls.  
+- **Gesture and programmatic control** allows opening and closing the navigation drawer through swipe interactions or API calls.  
 - **Content and navigation separation** allows maintaining a clear layout between the main content area and the navigation pane.  
 
 ## Globalization

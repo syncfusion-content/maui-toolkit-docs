@@ -66,4 +66,4 @@ Create the instance for `FontImageSource` and set to `ImageSource` property of C
 
 {% endtabs %}
 
-![.NET MAUI Chip icon font support](images/AppIcon.png)
+![.NET MAUI chip icon font support](images/AppIcon.png)

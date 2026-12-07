@@ -122,7 +122,7 @@ using Syncfusion.Maui.Toolkit.Accordion;
 
 Create an `AccordionItem` instance containing a `header` and `content`, and then add it to the `Items` collection of Accordion.
 
-In this example, a Grid is loaded in both the header and content of Accordion items.
+In this example, a Grid is loaded in both the header and content of accordion items.
 
 N> When loading Label as direct children of `Header` or `Content` of `AccordionItem`, then it will lead to an exception. So, load `Label` inside `Grid` to overcome the crash.
 

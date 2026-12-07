@@ -11,7 +11,7 @@ documentation: ug
 
 Syncfusion® [.NET MAUI Funnel Chart](https://www.syncfusion.com/maui-controls/maui-funnel-charts) is used to create the beautiful funnel segments to analyze the various stages in a process, which are used in high-quality .NET MAUI applications.
 
-![.NET MAUI Funnel Chart overview ](Overview_images/funnel_chart_overview.png)
+![.NET MAUI funnel chart overview ](Overview_images/funnel_chart_overview.png)
 
 ## Business use cases
 

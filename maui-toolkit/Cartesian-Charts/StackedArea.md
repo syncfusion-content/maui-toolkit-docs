@@ -10,7 +10,7 @@ keywords: .net maui stacked area chart, maui stacked area chart, stacked area ch
 
 # Stacked area chart in .NET MAUI Cartesian Chart
 
-## Stacked area chart
+## Stacked Area Chart
 
 The stacked area chart enables users to visually represent data points on top of each other to indicate the cumulative value of the data points.
 

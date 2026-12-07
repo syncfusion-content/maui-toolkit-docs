@@ -10,7 +10,7 @@ keywords: .net maui spline range area chart, maui spline range area chart, splin
 
 # Spline range area chart in .NET MAUI Cartesian Chart
 
-## Spline range area chart
+## Spline Range Area Chart
 
 Spline Range Area Chart is used to visualize data points with smooth curves. In this series, the area between the curves is filled to indicate a range of values, such as a high and low price range or an upper and lower limit.
 
@@ -175,7 +175,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-### Marker customization
+### Marker Customization
 
 To change the series markers appearance, create an instance of the [MarkerSettings](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.SplineRangeAreaSeries.html#Syncfusion_Maui_Toolkit_Charts_SplineRangeAreaSeries_MarkerSettings) property. The following properties are used to customize marker appearance.
 

@@ -230,7 +230,7 @@ pullToRefresh.RefreshViewHeight = 50d;
 {% endtabs %}
 
 
-## Programmatic support 
+## Programmatic Support 
 
 ### StartRefreshing()
 

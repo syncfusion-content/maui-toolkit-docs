@@ -9,11 +9,11 @@ documentation: ug
 
 # Customization in .NET MAUI Chips
 
-The [.NET MAUI Chips](https://www.syncfusion.com/maui-controls/maui-chips) control supports to customize the background color, border color, close Button color, and more. The Chip control can be customized using the following properties:
+The [.NET MAUI Chips](https://www.syncfusion.com/maui-controls/maui-chips) control supports to customize the background color, border color, close button color, and more. The chip control can be customized using the following properties:
 
 ## ShowCloseButton
 
-The [ShowCloseButton](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChip.html#Syncfusion_Maui_Toolkit_Chips_SfChip_ShowCloseButton) property sets the visible state of close Button in Chip.
+The [ShowCloseButton](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChip.html#Syncfusion_Maui_Toolkit_Chips_SfChip_ShowCloseButton) property sets the visible state of close button in Chip.
 
 {% tabs %}
 
@@ -98,7 +98,7 @@ N> The default value of ShowSelectionIndicator is [`false`].
 
 ## CloseButtonColor
 
-The [CloseButtonColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChip.html#Syncfusion_Maui_Toolkit_Chips_SfChip_CloseButtonColor) property customizes the color of the close Button in Chip.
+The [CloseButtonColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChip.html#Syncfusion_Maui_Toolkit_Chips_SfChip_CloseButtonColor) property customizes the color of the close button in Chip.
 
 {% tabs %}
 
@@ -180,7 +180,7 @@ this.Content = stackLayout;
 
 N> The default value of SelectionIndicatorColor is [`Color.FromRgb(30, 25, 43)`].
 
-## Background color
+## Background Color
 
 The [Background](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.ButtonBase.html#Syncfusion_Maui_Toolkit_ButtonBase_Background) property customizes the background color of Chip.
 
@@ -825,11 +825,11 @@ N> The default value of Command is [`null`].
 
 ## Customization of Chip Group
 
-The Chip Group supports to customize the Chip's background color, border color, text color, and more. The Chip Group can be customized using the following properties:
+The chip group supports to customize the chip's background color, border color, text color, and more. The chip group can be customized using the following properties:
 
 ## InputView
 
-The [InputView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_InputView) property allows to provide a view to the input Chip. In this example, the input Chip is used to add an employee at run time. To get the employee name as input, an entry is added as InputView.
+The [InputView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_InputView) property allows to provide a view to the input chip. In this example, the input chip is used to add an employee at run time. To get the employee name as input, an entry is added as InputView.
 
 {% tabs %}
 
@@ -918,9 +918,9 @@ this.Content = stack;
 
 N> The default value of ChipBackground is [`Colors.Transparent`].
 
-The [ChipBackground](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_ChipBackground) property customizes the background color of the selected Chip.
+The [ChipBackground](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_ChipBackground) property customizes the background color of the selected chip.
 
-So, Add visual states to enable selected Chip background color also set the ChipType to Choice or Filter.
+So, Add visual states to enable selected chip background color also set the ChipType to Choice or Filter.
 
 {% tabs %}
 
@@ -998,7 +998,7 @@ public MainPage()
 
 ## SelectedChipBackground
 
-The [SelectedChipBackground](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_SelectedChipBackground) property customizes the background color of the selected Chips.
+The [SelectedChipBackground](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_SelectedChipBackground) property customizes the background color of the selected chips.
 
 {% tabs %}
 
@@ -1078,9 +1078,9 @@ this.Content = stack;
 
 N> The default value of ChipTextColor is [`Color.FromArgb("#1C1B1F")`].
 
-The [ChipTextColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_ChipTextColor) property customizes the text color of the selected Chip.
+The [ChipTextColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_ChipTextColor) property customizes the text color of the selected chip.
 
-So, Add visual states to enable selected Chip text color also set the ChipType to Choice or Filter.
+So, Add visual states to enable selected chip text color also set the ChipType to Choice or Filter.
 
 {% tabs %}
 
@@ -1164,7 +1164,7 @@ N> The default value of SelectedChipTextColor is [`Color.White`].
 
 ## SelectedChipTextColor
 
-The [SelectedChipTextColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_SelectedChipTextColor) property customizes the text color of the selected Chips.
+The [SelectedChipTextColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_SelectedChipTextColor) property customizes the text color of the selected chips.
 
 {% tabs %}
 
@@ -1250,7 +1250,7 @@ N> The default value of ChipBorderColor is [`Color.FromArgb("#79747E")`].
 
 ## ChipCornerRadius
 
-The [ChipCornerRadius](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChipGroup.html#Syncfusion_Maui_Core_SfChipGroup_ChipCornerRadius) property is used to customize the rounded edges of each individual Chip in the Chip Group, as demonstrated in the following code sample.
+The [ChipCornerRadius](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChipGroup.html#Syncfusion_Maui_Core_SfChipGroup_ChipCornerRadius) property is used to customize the rounded edges of each individual chip in the Chip Group, as demonstrated in the following code sample.
 
 {% tabs %}
 
@@ -1288,7 +1288,7 @@ this.Content = stack;
 
 ![Chip Group with ChipCornerRadius](images/customization-images/chipgroup_chipcornerradius_image.png)
 
-N> The default value of ChipCornerRadius is [`Thickness(8)`]. When using ItemTemplate in Chip Group, to modify the corner radius of each Chip, set the ChipCornerRadius of the Chip Group to avoid extra borders.
+N> The default value of ChipCornerRadius is [`Thickness(8)`]. When using ItemTemplate in Chip Group, to modify the corner radius of each chip, set the ChipCornerRadius of the Chip Group to avoid extra borders.
 
 ## ChipTextSize
 
@@ -1420,7 +1420,7 @@ N> The default value of ChipFontFamily is [`string.Empty`].
 
 ## ChipPadding
 
-The [ChipPadding](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_ChipPadding) property sets spacing between each Chip.
+The [ChipPadding](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_ChipPadding) property sets spacing between each chip.
 
 {% tabs %}
 
@@ -1507,7 +1507,7 @@ N> The default value of ChipStrokeThickness is [`2d`].
 
 ## Set layout for the control
 
-The Chips control creates Chip for each object and arranges Chips in a `StackLayout` with horizontal orientation. Any layout can be used to arrange the Chips in the Chips control. In the following example, the `FlexLayout` has been used. 
+The chips control creates chip for each object and arranges chips in a `StackLayout` with horizontal orientation. Any layout can be used to arrange the chips in the chips control. In the following example, the `FlexLayout` has been used. 
 
 {% tabs %}
 
@@ -1679,7 +1679,7 @@ public class ViewModel : INotifyPropertyChanged
 
 ## CloseButtonColor
 
-The [CloseButtonColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_CloseButtonColor) property customizes the color of close Button in the Chip Group.
+The [CloseButtonColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChipGroup.html#Syncfusion_Maui_Toolkit_Chips_SfChipGroup_CloseButtonColor) property customizes the color of close button in the Chip Group.
 
 {% tabs %}
 
@@ -1811,4 +1811,4 @@ N> The default value of ChipImageSize is [`18d`].
 
 ## IsSelected
 
-The [IsSelected](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChip.html#Syncfusion_Maui_Toolkit_Chips_SfChip_IsSelected) property in the [Chip](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChip.html) is used to indicate whether a Chip has been selected in `choice` and `filter` types.
+The [IsSelected](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.SfChip.html#Syncfusion_Maui_Toolkit_Chips_SfChip_IsSelected) property in the [Chip](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.Core.SfChip.html) is used to indicate whether a chip has been selected in `choice` and `filter` types.

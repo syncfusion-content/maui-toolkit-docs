@@ -54,7 +54,7 @@ This page lists the keys for each control and the element to which it is mapped 
         </tr>
      <tr>
         <td>SfBottomSheetBackground<br/><br/></td>
-        <td>The background color of the Bottom Sheet<br/><br/></td>
+        <td>The background color of the bottom sheet<br/><br/></td>
     </tr>
      <tr>
         <td>SfBottomSheetGrabberBackground<br/><br/></td>
@@ -288,7 +288,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the clear Button icon.
+            Color of the clear button icon.
             <br/>
             <br/>
         </td>
@@ -348,7 +348,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the clear Button icon in disabled state.
+            Color of the clear button icon in disabled state.
             <br/>
             <br/>
         </td>
@@ -452,7 +452,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of the clear Button icon.
+            Color of the clear button icon.
             <br/>
             <br/>
         </td>
@@ -642,7 +642,7 @@ This page lists the keys for each control and the element to which it is mapped 
          </tr>
      <tr>
         <td>SfCircularChartBackground<br/><br/></td>
-        <td>Background of the Circular Chart<br/><br/></td>
+        <td>Background of the circular chart<br/><br/></td>
     </tr>
     <tr>
         <td>SfCircularChartSelectionBrush<br/><br/></td>
@@ -807,7 +807,7 @@ This page lists the keys for each control and the element to which it is mapped 
          </tr>
     <tr>
         <td>SfFunnelChartBackground<br/><br/></td>
-        <td>Background of the Funnel Chart<br/><br/></td>
+        <td>Background of the funnel chart<br/><br/></td>
     </tr>
     <tr>
         <td>SfFunnelChartSelectionBrush<br/><br/></td>
@@ -1122,11 +1122,11 @@ This page lists the keys for each control and the element to which it is mapped 
     </tr>
     <tr>
         <td> SfPopupHoverFooterButtonBackground <br/><br/></td>
-        <td> Hover Background color of the Popup Footer Button.<br/><br/></td>
+        <td> Hover Background color of the Popup Footer button.<br/><br/></td>
     </tr>
     <tr>
         <td> SfPopupFooterButtonRippleBackground <br/><br/></td>
-        <td> Ripple Background Color of the Popup Footer Button.<br/><br/></td>
+        <td> Ripple Background Color of the Popup Footer button.<br/><br/></td>
     </tr>
     <tr>
         <td> SfPopupNormalHeaderBackground <br/><br/></td>
@@ -1321,7 +1321,7 @@ This page lists the keys for each control and the element to which it is mapped 
           </tr>
     <tr>
         <td>SfPyramidChartBackground<br/><br/></td>
-        <td>Background color of the Pyramid Chart<br/><br/></td>
+        <td>Background color of the pyramid chart<br/><br/></td>
     </tr>
     <tr>
         <td>SfPyramidChartSelectionBrush<br/><br/></td>
@@ -1407,7 +1407,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of border in the Segmented Control.
+            Color of border in the segmented control.
             <br/>
             <br/>
         </td>
@@ -1420,7 +1420,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of text in the Segmented Control.
+            Color of text in the segmented control.
             <br/>
             <br/>
         </td>
@@ -1433,7 +1433,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Background color of the Segmented Control.
+            Background color of the segmented control.
             <br/>
             <br/>
         </td>
@@ -1459,7 +1459,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Color of Segment Item text when it is disabled.  
+            Color of segment item text when it is disabled.  
             <br/>
             <br/>
         </td>
@@ -1537,7 +1537,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Thickness of the border stroke in the Segmented Control.    
+            Thickness of the border stroke in the segmented control.    
             <br/>
             <br/>
         </td>
@@ -1550,7 +1550,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Corner radius of the Segmented Control.     
+            Corner radius of the segmented control.     
             <br/>
             <br/>
         </td>
@@ -1563,7 +1563,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Corner radius of segment in the Segmented Control.      
+            Corner radius of segment in the segmented control.      
             <br/>
             <br/>
         </td>
@@ -1576,7 +1576,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Font size of the Segment Item in the Segmented Control.   
+            Font size of the segment item in the segmented control.   
             <br/>
             <br/>
         </td>
@@ -1589,7 +1589,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Thickness of the border stroke in the Segmented Control, when it is selected.     
+            Thickness of the border stroke in the segmented control, when it is selected.     
             <br/>
             <br/>
         </td>
@@ -1659,7 +1659,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Fill color of the Shimmer.
+            Fill color of the shimmer.
             <br/>
             <br/>
         </td>
@@ -1672,7 +1672,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-            Wave color of the Shimmer.
+            Wave color of the shimmer.
         <br/>
         <br/>
         </td>
@@ -1684,7 +1684,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td> 
         <td>
-            Background color of the Shimmer.
+            Background color of the shimmer.
             <br/>
             <br/>
         </td>
@@ -1755,7 +1755,7 @@ This page lists the keys for each control and the element to which it is mapped 
             <br/>
         </td>
         <td>
-           Background color of the Sunburst Chart
+           Background color of the sunburst chart
             <br/>
             <br/>
         </td>
@@ -2316,7 +2316,7 @@ This page lists the keys for each control and the element to which it is mapped 
 			<br/>
 		</td>
 		<td>
-			Background color of the Tab View scroll Button.
+			Background color of the Tab View scroll button.
 			<br/>
 			<br/>
 		</td>
@@ -2328,7 +2328,7 @@ This page lists the keys for each control and the element to which it is mapped 
 			<br/>
 		</td>
 		<td>
-			Icon color of the Tab View scroll Button when disabled.
+			Icon color of the Tab View scroll button when disabled.
 			<br/>
 			<br/>
 		</td>
@@ -2340,7 +2340,7 @@ This page lists the keys for each control and the element to which it is mapped 
 			<br/>
 		</td>
 		<td>
-			Icon color of the Tab View scroll Button.
+			Icon color of the Tab View scroll button.
 			<br/>
 			<br/>
 		</td>
