@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui error bar chart, error bar chart customization .net maui, syncfusion maui error bar chart, cartesian error bar chart maui, .net maui chart error bar visualization, .net maui uncertainty chart.
 ---
 
-# Error Bar in .NET MAUI Cartesian Chart
+# Error bar in .NET MAUI Cartesian Chart
 
 ## Error Bar Chart
 
@@ -16,7 +16,7 @@ keywords: .net maui error bar chart, error bar chart customization .net maui, sy
 
 N> The Error Bar is not an individual chart; it associates with a main chart. Here, we use `Scatter Series Chart` as the main chart with the Error Bar Series chart support.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCartesianChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Cartesian Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started)** guide.
 
 The following code examples illustrate how to create an error bar series:
 
@@ -212,9 +212,9 @@ The [HorizontalDirection](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion
 
 [ErrorBarDirection](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ErrorBarDirection.html) contains the following values:
 
-* `Both` -  It indicates the actual data point value along with a specific amount of positive and negative error values.
-* `Plus` -  It indicates the actual data point value along with a specific amount of positive error value.
-* `Minus` -  It indicates the actual data point value along with a specific amount of negative error value.
+* `Both` - It indicates the actual data point value along with a specific amount of positive and negative error values.
+* `Plus` - It indicates the actual data point value along with a specific amount of positive error value.
+* `Minus` - It indicates the actual data point value along with a specific amount of negative error value.
 
 The following code illustrates how to set the [HorizontalDirection](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ErrorBarSeries.html#Syncfusion_Maui_Toolkit_Charts_ErrorBarSeries_HorizontalDirection) and the [VerticalDirection](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ErrorBarSeries.html#Syncfusion_Maui_Toolkit_Charts_ErrorBarSeries_VerticalDirection) values to error bar chart.
 

@@ -7,7 +7,7 @@ control: SfFunnelChart
 documentation: ug
 ---
 
-# Accessibility in .NET MAUI Funnel Charts
+# Accessibility in .NET MAUI funnel charts
 
 Enhance .NET MAUI Funnel Charts' accessibility with user-friendly design, ensuring inclusive features for seamless navigation and usability for all users. Funnel chart sections are fully accessible with individual focus and screen reader announcements.
 
@@ -36,7 +36,7 @@ Enhance .NET MAUI Funnel Charts' accessibility with user-friendly design, ensuri
 </tr>
 </table>
 
-## Enable Accessibility
+## Enable accessibility
 To enable accessibility support on your device:
 | Platform | Steps |
 |----------|-------|
@@ -72,7 +72,7 @@ To enable accessibility support on your device:
 </tr>
 </table>
 
-### macOS (VoiceOver)
+### MacOS (VoiceOver)
 
 <table>
 <tr>
@@ -120,7 +120,7 @@ To enable accessibility support on your device:
 </tr>
 </table>
 
-### iOS (VoiceOver)
+### IOS (VoiceOver)
 
 <table>
 <tr>

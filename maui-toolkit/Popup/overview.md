@@ -87,7 +87,7 @@ The following table summarizes the globalization support available in this contr
 - [Navigation Drawer](https://help.syncfusion.com/maui-toolkit/navigationdrawer/overview) for slide‑in panels.
 - [OTP Input](https://help.syncfusion.com/maui-toolkit/otp-input/overview) for digit‑based input scenarios.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/popup/getting-started) shows a step‑by‑step guide to begin using the Popup control.  
 - [Customization](https://help.syncfusion.com/maui-toolkit/popup/layout-customizations) explains how to customize layout and appearance.  

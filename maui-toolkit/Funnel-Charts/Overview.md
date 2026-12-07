@@ -7,7 +7,7 @@ control: SfFunnelChart
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Funnel Chart Control
+# About Syncfusion® .NET MAUI Funnel Chart control
 
 Syncfusion® [.NET MAUI Funnel Chart](https://www.syncfusion.com/maui-controls/maui-funnel-charts) is used to create the beautiful funnel segments to analyze the various stages in a process, which are used in high-quality .NET MAUI applications.
 
@@ -86,7 +86,7 @@ The following table summarizes the globalization support available in this contr
 - [Circular Charts](https://help.syncfusion.com/maui-toolkit/circular-charts/overview) for representing proportional data using pie and doughnut charts.  
 - [Pyramid Charts](https://help.syncfusion.com/maui-toolkit/pyramid-charts/overview) for hierarchical or comparative data representation.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/funnel-charts/getting-started) shows a step‑by‑step guide to begin using the Funnel Chart control.  
 - [Appearance](https://help.syncfusion.com/maui-toolkit/funnel-charts/appearance) explains how to customize chart appearance and behavior.  

@@ -7,12 +7,12 @@ control: SfPopup
 documentation: ug
 --- 
 
-# Popup Animations in .NET MAUI Popup (SfPopup)
+# Popup animations in .NET MAUI Popup
 
 ## Animation Modes
 
-Built-in animations are available in SfPopup, which is applied when the Popup view opens and closes in the screen. By default, the animation mode is set to `Fade`
-The SfPopup has different animation modes as listed below:
+Built-in animations are available in Popup, which is applied when the Popup view opens and closes in the screen. By default, the animation mode is set to `Fade`
+The Popup has different animation modes as listed below:
 
 * `Zoom`
 * `Fade`
@@ -214,7 +214,7 @@ public MainPage()
 
 ## Animation duration
 
-The `SfPopup` allows you to customize the opening and closing animation duration of Popup view by using the `AnimationDuration` property. By default, the animation duration is set to `300 milliseconds`. 
+The `Popup` allows you to customize the opening and closing animation duration of Popup view by using the `AnimationDuration` property. By default, the animation duration is set to `300 milliseconds`. 
 
 {% tabs %}
 {% highlight xaml %}
@@ -237,7 +237,7 @@ public MainPage()
 
 ## Animation easing
 
-The `SfPopup` allows to show the Popup view with various easing effects for all the available `SfPopup.AnimationMode` using the `SfPopup.AnimationEasing` property.
+The `Popup` allows to show the Popup view with various easing effects for all the available `SfPopup.AnimationMode` using the `SfPopup.AnimationEasing` property.
 
 {% tabs %}
 

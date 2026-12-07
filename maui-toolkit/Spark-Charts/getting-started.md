@@ -7,7 +7,7 @@ control: SfSparkChart
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Spark Charts
+# Getting started with .NET MAUI spark charts
 
 This section explains how to populate the spark chart with data, configure the chart type, enable markers and data labels, and customize its appearance. It also covers the essential aspects for getting started with the spark chart.
 
@@ -108,7 +108,7 @@ public static class MauiProgram
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Create the Model
+## Step 4: Create the model
 
 Define a simple data model to represent a data point in the chart:
 
@@ -176,7 +176,7 @@ using Syncfusion.Maui.Toolkit.SparkCharts;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 7: Add the Spark Charts component
+## Step 7: Add the spark charts component
 
 Bind the `Data` collection to the spark chart's [ItemsSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SparkCharts.SfSparkChart.html#Syncfusion_Maui_Toolkit_SparkCharts_SfSparkChart_ItemsSource) property to create a spark line chart.
 

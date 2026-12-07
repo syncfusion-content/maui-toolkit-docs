@@ -7,7 +7,7 @@ control: SfDateTimePicker
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Date Time Picker
+# Getting started with .NET MAUI date Time Picker
 This section explains how to add the Date Time Picker control. It covers only the basic features needed to get started with Syncfusion<sup>&reg;</sup> Date Time Picker. Follow the steps below to add a .NET MAUI Date time picker to your project.
 
 {% tabcontents %}

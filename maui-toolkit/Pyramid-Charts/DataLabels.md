@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui pyramid chart, data labels, label customization, label placement, label formatting.
 ---
 
-# Data Labels in .NET MAUI Pyramid Chart
+# Data labels in .NET MAUI Pyramid Chart
 
 Data labels are used to display values related to a chart segment. Values from data points (x, y) or other custom properties from a data source can be displayed.
 

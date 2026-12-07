@@ -7,7 +7,7 @@ control : Carousel
 documentation : ug
 ---
 
-# Load More in .NET MAUI Carousel
+# Load more in .NET MAUI Carousel
 
 Virtualization can be achieved by using the Load More concept. This support is used to handle the numerous items in the carousel control. Items are maintained in the viewport based on the [LoadMoreItemsCount](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_LoadMoreItemsCount) property. The LoadMore view is added after the last item in the collection of the Carousel. When tapping the LoadMore view, the next set of items in the collection can be added to the carousel.
 
@@ -19,7 +19,7 @@ The following properties are used to achieve this support:
 
 *	[LoadMoreView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_LoadMoreView)
 
-## Allow Load More
+## Allow load more
 
 By enabling the [AllowLoadMore](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_AllowLoadMore) property, the LoadMore support works in the Carousel. 
 
@@ -164,7 +164,7 @@ carousel.LoadMoreView = grid;
 
 ![Load more](images/LoadMore.png)
 
-## Load More method
+## Load more method
 
 To load more items programmatically, the [LoadMore](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_LoadMore) method can be called, which loads the items dynamically to the UI based on the [LoadMoreItemsCount](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_LoadMoreItemsCount) API value.
 

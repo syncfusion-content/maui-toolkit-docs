@@ -7,7 +7,7 @@ control: SfPicker
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Picker
+# Getting started with .NET MAUI Picker
 This section explains how to add the [.NET MAUI Picker](https://www.syncfusion.com/maui-controls/maui-picker) control. It covers only the basic features needed to get started with the Syncfusion Picker. Follow the steps below to add a .NET MAUI Picker control to your project.
 
 {% tabcontents %}
@@ -119,7 +119,7 @@ using Syncfusion.Maui.Toolkit.Picker;
 
 ## Step 5: Add the Picker component
 
-Initialize the [SfPicker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html) control and it allows you to bind data collection by setting the [ItemsSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerColumn.html?tabs=tabid-9%2Ctabid-7%2Ctabid-3%2Ctabid-5%2Ctabid-11%2Ctabid-1#Syncfusion_Maui_Toolkit_Picker_PickerColumn_ItemsSourceProperty) property from the [PickerColumn](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerColumn.html?tabs=tabid-9%2Ctabid-7%2Ctabid-3%2Ctabid-5%2Ctabid-11%2Ctabid-1). Bind data collection in both XAML and C#.
+Initialize the [Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfPicker.html) control and it allows you to bind data collection by setting the [ItemsSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerColumn.html?tabs=tabid-9%2Ctabid-7%2Ctabid-3%2Ctabid-5%2Ctabid-11%2Ctabid-1#Syncfusion_Maui_Toolkit_Picker_PickerColumn_ItemsSourceProperty) property from the [PickerColumn](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerColumn.html?tabs=tabid-9%2Ctabid-7%2Ctabid-3%2Ctabid-5%2Ctabid-11%2Ctabid-1). Bind data collection in both XAML and C#.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="6 10 11 12" %}

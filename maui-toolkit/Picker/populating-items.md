@@ -7,7 +7,7 @@ control: SfPicker
 documentation: ug
 ---
 
-# Populating Items in .NET MAUI Picker control
+# Populating items in .NET MAUI Picker control
 
 In .NET MAUI, you can bind a Picker control to an external data source by setting its ItemsSource property to an ObservableCollection. This enables the Picker to display and update data from the collection.
 

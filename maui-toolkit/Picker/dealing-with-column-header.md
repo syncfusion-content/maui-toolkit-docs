@@ -7,13 +7,13 @@ control: SfPicker
 documentation: ug
 ---
 
-# Column Header in .NET MAUI Picker control
+# Column header in .NET MAUI Picker control
 
 This section explains the column header customization of picker control.
 
 ## Column header view
 
-The SfPicker enables or disables the column header section by setting the SfPicker.ColumnHeaderView.Height property to a value greater than 0. The default value of the [Height](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_PickerColumnHeaderView_Height) property is 0.
+The Picker enables or disables the column header section by setting the SfPicker.ColumnHeaderView.Height property to a value greater than 0. The default value of the [Height](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.PickerColumnHeaderView.html#Syncfusion_Maui_Toolkit_Picker_PickerColumnHeaderView_Height) property is 0.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" %}

@@ -7,7 +7,7 @@ control: SfPopup
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Popup
+# Getting started with .NET MAUI Popup
 
 This section guides you through setting up and configuring a `Popup` in your .NET MAUI application. Follow the steps below to add a basic Popup to your project.
 
@@ -118,7 +118,7 @@ using Syncfusion.Maui.Toolkit.Popup;
 {% endhighlight %}
 {% endtabs %}
 
-## Step 5: Displaying popup
+## Step 5: Displaying Popup
 
 Display a popup over your view by calling the `Show` method.
 

@@ -7,7 +7,7 @@ control: General
 documentation: UG
 ---
 
-# Switching Between Light Theme and Dark Theme
+# Switching between light theme and dark theme
 
 Refer to the following example code to switch between light and dark themes in Syncfusion<sup>®</sup> MAUI controls.
 

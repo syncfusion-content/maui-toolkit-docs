@@ -7,9 +7,9 @@ control: SfNumericEntry
 documentation: ug
 ---
 
-# Basic Features in .NET MAUI Numeric Entry
+# Basic features in .NET MAUI Numeric Entry
 
-## Setting Placeholder Text
+## Setting placeholder text
 
 You can prompt the user with any information using the [Placeholder](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_Placeholder) property. Placeholder text will be displayed only when the value of the [AllowNull](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_AllowNull) property is **true** and the value of the `NumericEntry` control is **null**. The default value of the `Placeholder` property is **string.Empty** (No string will be displayed).
 
@@ -53,7 +53,7 @@ sfNumericEntry.PlaceholderColor = Colors.Gray;
 {% endhighlight %}
 {% endtabs %}
 
-## Clear button visibility 
+## Clear Button visibility 
 
 The [ShowClearButton](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ShowClearButton) property is used to show or hide the clear button in the `NumericEntry`. By default, visibility of the clear button is enabled.
 
@@ -426,7 +426,7 @@ sfNumericEntry.SelectionLength = 3;
 {% endhighlight %}
 {% endtabs %}
 
-## Clear button customization
+## Clear Button customization
 
 The [ClearButtonPath](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_ClearButtonPath) property allows users to set the path for customizing the appearance of the [Numeric Entry](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html) clear button.
 
@@ -470,7 +470,7 @@ The following image illustrates the result of the above code:
 
 ![.NET MAUI Numeric Entry ClearButtonPath](GettingStarted_images/clearbuttoncustomization.png)
 
-## Return Command and Return Command Parameter
+## Return command and return command parameter
 
 - `ReturnCommand`, of type ICommand, defines the command to be executed when the return key is pressed.
 - `ReturnCommandParameter`, of type object, specifies the parameter for the `ReturnCommand`.

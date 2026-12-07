@@ -11,7 +11,7 @@ documentation: ug
 
 The Segmented Control is designed to work effectively with the segment elements, providing voice descriptions of their segment items.
 
-## Keyboard shortcuts in .NET MAUI Segmented Control (SfSegmentedControl)
+## Keyboard shortcuts in .NET MAUI Segmented Control
 
 <table>
 <tr>
