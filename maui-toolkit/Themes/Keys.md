@@ -106,7 +106,7 @@ This page lists the keys for each control and the element to which it is mapped 
         </tr>
      <tr>
         <td>SfCartesianChartBackground<br/><br/></td>
-        <td>Background color of the cartesian chart<br/><br/></td>
+        <td>Background color of the Cartesian chart<br/><br/></td>
     </tr>
     <tr>
         <td>SfCartesianChartMajorGridLineStroke<br/><br/></td>

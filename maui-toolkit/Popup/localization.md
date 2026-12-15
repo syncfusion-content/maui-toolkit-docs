@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Localization in .NET MAUI SfPopup control | Syncfusion
-description: Learn about Localization support in Syncfusion .NET MAUI Popup (SfPopup) control and more.
+description: Learn about Localization support in Syncfusion .NET MAUI Popup (SfPopup) control, including how to localize its text and resources, and more.
 platform: maui-toolkit
 control: SfPopup
 documentation: ug
