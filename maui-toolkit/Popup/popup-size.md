@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Popup Size in .NET MAUI Popup control | Syncfusion
-description: Learn all about Popup Size support in the Syncfusion .NET MAUI Popup (SfPopup) control and more.
+description: Learn all about Popup Size support in the Syncfusion .NET MAUI Popup (SfPopup) control, including how to set its width and height, and more.
 platform: maui-toolkit
 control: SfPopup
 documentation: ug
@@ -138,7 +138,7 @@ Refer to the following code example to open the popup in full screen.
 
 {% endhighlight %}
 
-{% highlight c# tabtitle="MainPage.xaml.cs"  hl_lines="14 15 18" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="14 15 18" %}
 using Syncfusion.Maui.Toolkit.Popup;
 namespace PopupMaui
 {
@@ -175,7 +175,7 @@ In the following code sample, the Popup is auto-sized in the height based on the
 
 {% tabs %}
 
-{% highlight xaml tabtitle="MainPage.xaml"  hl_lines="10"%}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="10" %}
 <?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
@@ -201,7 +201,7 @@ In the following code sample, the Popup is auto-sized in the height based on the
 </ContentPage>
 {% endhighlight %}
 
-{% highlight c# tabtitle="MainPage.xaml.cs"  hl_lines="1" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="1" %}
 popup.AutoSizeMode = PopupAutoSizeMode.Height;
 {% endhighlight %}
 

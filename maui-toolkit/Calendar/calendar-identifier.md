@@ -66,7 +66,7 @@ this.Content = calendar;
 {% endhighlight %}
 {% endtabs %}
 
-### DateTime values in Calendar identifiers
+## DateTime values in Calendar identifiers
 All the DateTime properties of the calendar can be given in two ways when the calendar identifier is specified other than the [GregorianCalendar](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Calendar.CalendarIdentifier.html#Syncfusion_Maui_Toolkit_Calendar_CalendarIdentifier_Gregorian).
 
 * Create an display date value by declaring the calendar identifier and respective calendar identifier date.
