@@ -78,7 +78,7 @@ The following table summarizes the globalization support available in this contr
 <th align="center">Keyboard navigation</th>
 </tr>
 <tr>
-<td><a href="/maui-toolkit/datetimrpicker/overview" aria-label="Date Time Picker">Date Time Picker</a></td>
+<td><a href="/maui-toolkit/datetimrpicker/overview" aria-label="Go to Date Time Picker">Date Time Picker</a></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
