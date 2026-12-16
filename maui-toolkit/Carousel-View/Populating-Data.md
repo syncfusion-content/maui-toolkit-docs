@@ -7,19 +7,19 @@ control : Carousel
 documentation : ug
 ---
 
-# Populating Data in .NET MAUI Carousel
+# Populating data in .NET MAUI Carousel
 
-The [SfCarousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) control supports binding to various item sources, such as IList and ObservableCollection.
+The [Carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) control supports binding to various item sources, such as IList and ObservableCollection.
 
 ## Through Binding
 
-Items can be populated in the [SfCarousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) control by binding an item source and applying a custom template, as explained below.
+Items can be populated in the [Carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) control by binding an item source and applying a custom template, as explained below.
 
-### Create a Model with Data
+### Create a model with data
 
-The [SfCarousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) items can be populated with a collection of image data. For example, a user may want to create an **SfCarousel** control to display a list of images.
+The [Carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) items can be populated with a collection of image data. For example, a user may want to create an **Carousel** control to display a list of images.
 
-The **SfCarousel** model is structured as follows.
+The **Carousel** model is structured as follows.
 
 {% highlight C# %}
 
@@ -43,7 +43,7 @@ namespace CarouselSample
 
 {% endhighlight %}
 
-Populate the **SfCarousel** items collection in the ViewModel with the image data.
+Populate the **Carousel** items collection in the ViewModel with the image data.
 
 {% highlight C# %}
 
@@ -72,9 +72,9 @@ namespace CarouselSample
 
 {% endhighlight %}
 
-### Binding the Data with Custom Template
+### Binding the data with custom template
 
-The [SfCarousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) supports adding custom views as carousel items by designing a view inside its [ItemTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_ItemTemplate). This template will be applied to all items, with data bound accordingly.
+The [Carousel](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html) supports adding custom views as carousel items by designing a view inside its [ItemTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_ItemTemplate). This template will be applied to all items, with data bound accordingly.
 
 {% tabs %}
 

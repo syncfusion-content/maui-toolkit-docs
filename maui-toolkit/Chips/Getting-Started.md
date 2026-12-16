@@ -7,7 +7,7 @@ control: Chips
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Chips
+# Getting started with .NET MAUI Chips
 
 This section provides instructions for setting up and configuring Chips control [Chips](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Chips.html) in your .NET MAUI application. Follow the steps below to integrate a basic Chips component into your project.
 
@@ -102,7 +102,7 @@ builder.ConfigureSyncfusionToolkit();
 {% endhighlight %}
 {% endtabs %}
 
-## Step 4: Define the Model
+## Step 4: Define the model
 
 Now, define a simple data model of person with the name properties.
 

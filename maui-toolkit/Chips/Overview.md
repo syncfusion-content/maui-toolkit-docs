@@ -6,7 +6,7 @@ description: Learn all about the introduction of the Syncfusion® Toolkit .NET M
 control: SfChip
 ---
 
-# About Syncfusion® .NET MAUI Chips Control
+# About Syncfusion® .NET MAUI Chips control
 
 The Syncfusion® [.NET MAUI Chips](https://www.syncfusion.com/maui-controls/maui-chips) control is a versatile and feature-rich component that allows you to present information in an interactive and customizable layout. It enables you to arrange multiple chips in a layout and group them, making a selection and interaction seamless.
 
@@ -64,7 +64,7 @@ The following table summarizes the globalization support available in this contr
 <th align="center">Keyboard navigation</th>
 </tr>
 <tr>
-<td><a href="/maui-toolkit/chips/overview">Chips</a></td>
+<td><a href="/maui-toolkit/chips/overview" aria-label="Go to Chips">Chips</a></td>
 <td align="center"><img src="../Images/not-applicable.svg" alt="not-applicable" width="16" /></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
 <td align="center"><img src="../Images/not-applicable.svg" alt="not-applicable" width="16" /></td>
@@ -79,7 +79,7 @@ The following table summarizes the globalization support available in this contr
 - [Segmented Control](https://help.syncfusion.com/maui-toolkit/segmented-control/overview) for grouped option selection.
 - [Text Input Layout](https://help.syncfusion.com/maui-toolkit/textinputlayout/overview) for structured form inputs with labels.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/chips/getting-started) shows a step‑by‑step guide to begin using the Chips control.  
 - [Chip Types](https://help.syncfusion.com/maui-toolkit/chips/chips-types) explores different chip variations such as input, choice, filter, and action chips, and explains how each type can be used to represent data or user actions.  

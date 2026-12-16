@@ -8,7 +8,7 @@ documentation: ug
 keywords: .net maui text input layout, syncfusion text input layout, text input layout maui, .net maui error label, .net maui hint label.
 ---
 
-# Assistive Labels in .NET MAUI Text Input Layout
+# Assistive labels in .NET MAUI Text Input Layout
 
 Assistive labels provide additional information about text entered in the input view controls.
 

@@ -7,9 +7,9 @@ control: SfPicker
 documentation: ug
 ---
 
-# About Syncfusion .NET MAUI Picker Control
+# About Syncfusion .NET MAUI Picker control
 
-Syncfusion® [.NET MAUI Picker](https://www.syncfusion.com/maui-controls/maui-picker) control allows you to select an item and visualize its items inside a popup or a drop-down UI element. It supports multiple-column layout, header, footer, and selection view customizations. It provides customization as a date picker, time picker, date-time picker, country picker, color picker, and more.
+Syncfusion® [.NET MAUI Picker](https://www.syncfusion.com/maui-controls/maui-picker) control allows you to select an item and visualize its items inside a popup or a drop-down UI element. It supports multiple-column layout, header, footer, and selection view customizations. It provides customization as a Date Picker, Time Picker, Date-Time Picker, country picker, color picker, and more.
 
 ![Header view in .NET MAUI Picker.](images/overview/maui-header-view.png)
 
@@ -90,7 +90,7 @@ The following table summarizes the globalization support available in this contr
 - [Time Picker](https://help.syncfusion.com/maui-toolkit/timepicker/overview) for time selection.
 - [DateTime Picker](https://help.syncfusion.com/maui-toolkit/datetimepicker/overview) for combined date/time input.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/picker/getting-started) shows a step‑by‑step guide to begin using the Picker control.  
 - [Mode](https://help.syncfusion.com/maui-toolkit/picker/picker-mode) explains how to choose between default, dialog, or custom display styles.  

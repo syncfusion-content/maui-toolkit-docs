@@ -1,15 +1,15 @@
 ---
 layout: post
 title: Localization in .NET MAUI SfPopup control | Syncfusion
-description: Learn about Localization support in Syncfusion .NET MAUI Popup (SfPopup) control and more.
+description: Learn about Localization support in Syncfusion .NET MAUI Popup (SfPopup) control, including how to localize its text and resources, and more.
 platform: maui-toolkit
 control: SfPopup
 documentation: ug
 ---
 
-# Localization in .NET MAUI Popup (SfPopup)
+# Localization in .NET MAUI Popup
 
-Localization is the process of translating the application resources into different languages for specific cultures. The `SfPopup` can be localized by adding a `resource` file.
+Localization is the process of translating the application resources into different languages for specific cultures. The `Popup` can be localized by adding a `resource` file.
 
 ## Setting CurrentUICulture to the application
 

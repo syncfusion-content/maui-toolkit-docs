@@ -7,7 +7,7 @@ control: SfPolarChart
 documentation: ug
 ---
 
-# Types of Axis in .NET MAUI Polar Chart
+# Types of axis in .NET MAUI Polar Chart
 
 Polar chart supports the following types of chart axis:
 
@@ -16,7 +16,7 @@ Polar chart supports the following types of chart axis:
 * DateTimeAxis
 * DateTimeCategoryAxis
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfPolarChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/polar-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Polar Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/polar-charts/getting-started)** guide.
 
 ## Numerical axis
 
@@ -97,7 +97,7 @@ this.Content = chart;
 
 {% endtabs %}
 
-### Customizing the Range
+### Customizing the range
 
 The [Maximum](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.NumericalAxis.html#Syncfusion_Maui_Toolkit_Charts_NumericalAxis_Maximum) and [Minimum](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.NumericalAxis.html#Syncfusion_Maui_Toolkit_Charts_NumericalAxis_Minimum) properties of the axis are used to set the maximum and minimum values of the axis range, respectively.
 

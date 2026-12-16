@@ -31,11 +31,11 @@ The different types of formats are:
 
 [`MM_dd`]() - Represents the month day in MM/dd format.
 
-[`MMM_dd_yyyy`]() - Represents the  month day year in MMM/dd/yyyy format.
+[`MMM_dd_yyyy`]() - Represents the month day year in MMM/dd/yyyy format.
 
 [`MMMM_dd_yyyy`]() - Represents the month day year in MMMM/dd/yyyy format.
 
-[`MMMM_yyyy`]() - Represents the  month year in MMMM/yyyy format.
+[`MMMM_yyyy`]() - Represents the month year in MMMM/yyyy format.
 
 [`yyyy_MM`]() - Represents the year month in yyyy/MM format.
 

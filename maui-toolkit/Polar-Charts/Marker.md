@@ -7,9 +7,9 @@ control: SfPolarChart
 documentation: ug
 ---
 
-# Markers in .NET MAUI Polar Charts
+# Markers in .NET MAUI polar charts
 
-## Enable Marker
+## Enable marker
 
 A marker, also known as a symbol, is used to determine or highlight the position of the data point. To enable markers in the series, set the [ShowMarkers](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.PolarSeries.html#Syncfusion_Maui_Toolkit_Charts_PolarSeries_ShowMarkers) property to `true`.
 

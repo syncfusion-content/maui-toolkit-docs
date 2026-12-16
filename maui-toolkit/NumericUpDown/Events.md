@@ -7,7 +7,7 @@ control: SfNumericUpDown
 documentation: ug
 ---
 
-# Events in .NET MAUI Numeric UpDown
+# Events in .NET MAUI numeric UpDown
 
 The NumericUpDown control has the events `ValueChanged` and `Completed` to notify after user interactions in [.NET MAUI Numeric UpDown](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html).
 

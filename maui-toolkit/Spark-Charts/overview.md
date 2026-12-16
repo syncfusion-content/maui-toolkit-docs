@@ -7,11 +7,11 @@ control: SfSparkChart
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Spark Charts Control
+# About Syncfusion® .NET MAUI spark charts control
 
 N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Spark Charts** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/spark-charts/getting-started)** guide.
 
-The Syncfusion® .NET MAUI Spark Chart ([`SfSparkChart`](https://www.syncfusion.com/maui-controls/maui-spark-charts)) control is used to visualize data trends in a compact and lightweight format. It is ideal for displaying quick insights within limited space, such as dashboards, grids, and summary views in .NET MAUI applications.
+The Syncfusion® .NET MAUI Spark Chart ([`Spark Chart`](https://www.syncfusion.com/maui-controls/maui-spark-charts)) control is used to visualize data trends in a compact and lightweight format. It is ideal for displaying quick insights within limited space, such as dashboards, grids, and summary views in .NET MAUI applications.
 
 ## Business use cases
 
@@ -89,7 +89,7 @@ The following table summarizes the per-feature globalization support available i
 - [Circular Charts](https://help.syncfusion.com/maui-toolkit/circular-charts/overview) for representing proportional data such as pie and doughnut charts.  
 - [Pyramid Charts](https://help.syncfusion.com/maui-toolkit/pyramid-charts/overview) for showing hierarchical or comparative data across levels.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/spark-charts/getting-started) shows a step‑by‑step guide to begin using the Spark Charts control.  
 - [Chart Types](https://help.syncfusion.com/maui-toolkit/spark-charts/sparkchart-types) explains the different chart types available.  

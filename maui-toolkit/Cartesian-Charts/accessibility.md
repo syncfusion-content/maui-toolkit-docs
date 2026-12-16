@@ -7,7 +7,7 @@ control: SfCartesianChart
 documentation: ug
 ---
 
-# Accessibility in .NET MAUI Cartesian Charts
+# Accessibility in .NET MAUI Cartesian charts
 
 Enhance .NET MAUI Cartesian Charts' accessibility with user-friendly design, ensuring inclusive features for seamless navigation and usability for all users.
 
@@ -58,7 +58,7 @@ Enhance .NET MAUI Cartesian Charts' accessibility with user-friendly design, ens
 
 N> Accessibility support for chart segment navigation and screen reader announcements is not available for fast-type series, Area-type series, and ErrorBarSeries. For these series, individual data points cannot receive accessibility focus and their values are not announced by the screen reader.
 
-## Enable Accessibility
+## Enable accessibility
 To enable accessibility support on your device:
 | Platform | Steps |
 |----------|-------|
@@ -94,7 +94,7 @@ To enable accessibility support on your device:
 </tr>
 </table>
 
-### macOS (VoiceOver)
+### MacOS (VoiceOver)
 
 <table>
 <tr>
@@ -142,7 +142,7 @@ To enable accessibility support on your device:
 </tr>
 </table>
 
-### iOS (VoiceOver)
+### IOS (VoiceOver)
 
 <table>
 <tr>

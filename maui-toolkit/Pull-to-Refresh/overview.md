@@ -33,7 +33,7 @@ Syncfusion® [.NET MAUI PullToRefresh](https://www.syncfusion.com/maui-controls/
 - [Button](https://help.syncfusion.com/maui-toolkit/button/overview) for simple actions.
 - [Linear Progress Bar](https://help.syncfusion.com/maui-toolkit/linearprogressbar/overview) for progress display.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/pull-to-refresh/getting-started) shows a step‑by‑step guide to begin using the PullToRefresh control.  
 - [Customization](https://help.syncfusion.com/maui-toolkit/pull-to-refresh/customization) explains how to customize appearance and interaction behavior.  

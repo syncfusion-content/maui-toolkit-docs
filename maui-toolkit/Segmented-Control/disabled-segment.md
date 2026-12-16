@@ -7,13 +7,13 @@ control: Segmented Control
 documentation: ug
 ---
  
-# Disabled Segmented Item in .NET MAUI Segmented Control
+# Disabled segmented item in .NET MAUI Segmented Control
 
 This section describes the features of the Segmented Control that help with disabling segmented item, customization of the disabled item, and associated operations.
 
-## Enable or Disable segment
+## Enable or disable segment
 
-Restrict selection and interaction of segment items by setting the [IsEnabled](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentItem_IsEnabled) property of [SfSegmentItem](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html) to `false`. The value of `IsEnabled` property is `true` by default.
+Restrict selection and interaction of segment items by setting the [IsEnabled](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentItem_IsEnabled) property of [Segment Item](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentItem.html) to `false`. The value of `IsEnabled` property is `true` by default.
 
 {% tabs %}
 {% highlight C# tabtitle="MainPage.xaml.cs" %}
@@ -45,8 +45,8 @@ public partial class MainPage : ContentPage
 
 ![Disabled segment in .NET MAUI Segmented Control.](images/disabled-segment/disabled-segment.png)
 
-### Programmatically Enable or Disable segment using Method
-Set the enabled state of a specific segment at the specified index using the [SetSegmentEnabled](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_SetSegmentEnabled_System_Int32_System_Boolean_) method of [SfSegmentedControl](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html).
+### Programmatically enable or disable segment using method
+Set the enabled state of a specific segment at the specified index using the [SetSegmentEnabled](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_SetSegmentEnabled_System_Int32_System_Boolean_) method of [Segmented Control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html).
 
 {% tabs %}
 {% highlight XAML %}
@@ -102,12 +102,12 @@ public class ViewModel
 {% endhighlight %}
 {% endtabs %}
 
-## Customizing disabled segment item
+## Customizing disabled Segment Item
 You can customize the disabled segment text color and background of the Segmented Control
 
 ### Customizing the disabled segment text color
 
-Use the [DisabledSegmentTextColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_DisabledSegmentTextColor) property of [SfSegmentedControl](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to customize the disabled segment text color of the Segmented Control.
+Use the [DisabledSegmentTextColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_DisabledSegmentTextColor) property of [Segmented Control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to customize the disabled segment text color of the Segmented Control.
 
 {% tabs %}
 {% highlight XAML %}
@@ -140,11 +140,11 @@ public partial class MainPage : ContentPage
 ![Disabled segment text color customization in .NET MAUI Segmented Control.](images/disabled-segment/disabled-segment-text-color.png)
 
 
-N> The `DisabledSegmentTextColor` will be applicable only when the `IsEnabled` property of `SfSegmentItem`, or `SfSegmentedControl` is set to `false`.
+N> The `DisabledSegmentTextColor` will be applicable only when the `IsEnabled` property of `Segment Item`, or `Segmented Control` is set to `false`.
 
 ### Customizing the disabled segment background
 
-Use the [DisabledSegmentBackground](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_DisabledSegmentBackground) property of [SfSegmentedControl](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to customize the disabled segment background of the Segmented Control.
+Use the [DisabledSegmentBackground](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_DisabledSegmentBackground) property of [Segmented Control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to customize the disabled segment background of the Segmented Control.
 
 {% tabs %}
 {% highlight XAML %}
@@ -176,4 +176,4 @@ public partial class MainPage : ContentPage
 
 ![Disabled segment background customization in .NET MAUI Segmented Control.](images/disabled-segment/disabled-segment-background.png)
 
-N> The `DisabledSegmentBackground` will be applicable only when the `IsEnabled` property of `SfSegmentItem`, or `SfSegmentedControl` is set to `false`.
+N> The `DisabledSegmentBackground` will be applicable only when the `IsEnabled` property of `Segment Item`, or `Segmented Control` is set to `false`.

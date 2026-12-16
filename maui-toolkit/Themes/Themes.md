@@ -7,7 +7,7 @@ control: General
 documentation: UG
 ---
 
-# Applying Themes in MAUI Toolkit Controls
+# Applying themes in MAUI Toolkit controls
 
 Syncfusion<sup>®</sup> themes enable a uniform look and feel across all Syncfusion<sup>®</sup> controls. This guide provides information on how to apply and customize themes in your applications.
 
@@ -21,7 +21,7 @@ By default, Syncfusion<sup>®</sup> supports both light and dark themes through 
 
 To apply themes to your application, merge the [SyncfusionThemeResourceDictionary](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Themes.SyncfusionThemeResourceDictionary.html) item.
 
-#### Theme resource dictionary
+### Theme resource dictionary
 
 This resource dictionary includes keys and their corresponding color codes for all Syncfusion<sup>®</sup> controls. Additionally, it contains the [VisualTheme](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Themes.SyncfusionThemeResourceDictionary.html#Syncfusion_Maui_Themes_SyncfusionThemeResourceDictionary_VisualTheme) property where we can declare the following two theme color values:
 

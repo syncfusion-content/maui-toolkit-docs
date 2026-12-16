@@ -7,7 +7,7 @@ control: SfInteractiveViewer
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Interactive Viewer
+# Getting started with .NET MAUI Interactive Viewer
 
 This section provides a quick overview of how to get started with the [`.NET MAUI Interactive Viewer (SfInteractiveViewer)`](https://www.syncfusion.com/maui-controls/maui-interactive-viewer)  and a walkthrough to configure the control in a real-time scenario. Follow the steps below to add the .NET MAUI Interactive Viewer control to your project.
 
@@ -120,7 +120,7 @@ using Syncfusion.Maui.Toolkit.InteractiveViewer;
 
 ## Step 5: Add the Interactive Viewer component
 
-Initialize the [`SfInteractiveViewer`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.InteractiveViewer.SfInteractiveViewer.html) to display and interact with any .NET MAUI view.
+Initialize the [`Interactive Viewer`](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.InteractiveViewer.SfInteractiveViewer.html) to display and interact with any .NET MAUI view.
 
 {% tabs %}
 {% highlight XAML hl_lines="2" %}

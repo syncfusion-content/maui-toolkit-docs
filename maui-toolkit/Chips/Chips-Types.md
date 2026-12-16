@@ -7,7 +7,7 @@ control: Chips
 documentation: ug
 ---
 
-# Chips Types in .NET MAUI Chips 
+# Chips types in .NET MAUI Chips 
 
 ## Input
 
@@ -369,7 +369,7 @@ public class EmployeeViewModel : INotifyPropertyChanged
 
 {% endhighlight %}
 
-![Filter type SfChipGroup in .NET MAUI](images/items/Filter.png)
+![Filter type Chip Group in .NET MAUI](images/items/Filter.png)
 
 ## Action
 

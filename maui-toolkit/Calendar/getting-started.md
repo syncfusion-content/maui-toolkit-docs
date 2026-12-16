@@ -7,7 +7,7 @@ control: SfCalendar
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Calendar
+# Getting started with .NET MAUI Calendar
 
 This section explains how to add the [.NET MAUI Calendar](https://www.syncfusion.com/maui-controls/maui-calendar) control. This section covers only the basic features needed to get started with Syncfusion Calendar. Follow the steps below to add .NET MAUI calendar control to your project.
 

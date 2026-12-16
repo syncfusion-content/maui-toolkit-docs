@@ -7,9 +7,9 @@ control: SfShimmer
 documentation: ug
 ---
 
-# Custom View in .NET MAUI Shimmer
+# Custom view in .NET MAUI Shimmer
 
-The [CustomView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html#Syncfusion_Maui_Toolkit_Shimmer_SfShimmer_CustomView) property of the [SfShimmer](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html) can be used to create your Shimmer view. The below code demonstrates how to customize the Shimmer view using the .NET MAUI framework elements by `CustomView`.
+The [CustomView](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html#Syncfusion_Maui_Toolkit_Shimmer_SfShimmer_CustomView) property of the [Shimmer](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html) can be used to create your Shimmer view. The below code demonstrates how to customize the Shimmer view using the .NET MAUI framework elements by `CustomView`.
 
 {% tabs %}
 

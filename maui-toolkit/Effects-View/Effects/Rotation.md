@@ -7,7 +7,7 @@ control: SfEffectsView
 documentation: UG
 ---
 
-# Rotation Effect in .NET MAUI Effects View
+# Rotation effect in .NET MAUI Effects View
 
 The [SfEffects.Rotation](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.EffectsView.SfEffects.html#Syncfusion_Maui_Toolkit_EffectsView_SfEffects_Rotation) provides a circular movement to the [Effects View](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.EffectsView.SfEffectsView.html) around its center, based on the specified [Angle](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.EffectsView.SfEffectsView.html#Syncfusion_Maui_Toolkit_EffectsView_SfEffectsView_Angle).
 

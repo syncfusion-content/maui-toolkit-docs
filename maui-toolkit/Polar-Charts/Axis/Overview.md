@@ -20,6 +20,6 @@ Polar chart supports the following types of chart axis:
 
 ## Key features
 
-* The axis supports different types such as Category, Numeric, Date Time and Date Time Category.
-* It allows you to customize the chart axis line, grid lines, and tick lines.
-* It allows you to customize the start angle of the axis.
+- The axis supports different types such as Category, Numeric, Date Time and Date Time Category.
+- It allows you to customize the chart axis line, grid lines, and tick lines.
+- It allows you to customize the start angle of the axis.

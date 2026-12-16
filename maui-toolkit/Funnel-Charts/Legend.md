@@ -251,7 +251,7 @@ this.Content = chart;
 
 ![Legend Title Support as string in .NET MAUI Funnel Chart](Legend-images/legend_title_as_string.png)
 
-### Legend title as Custom view
+### Legend title as custom view
 
 A custom `View` can be assigned to the `Title` property to display customized content, such as a layout containing a CheckBox and label, as the legend header.
 

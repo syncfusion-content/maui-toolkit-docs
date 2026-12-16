@@ -7,7 +7,7 @@ control:  SfNumericUpDown
 documentation: ug
 ---
 
-# UpDown Button in .NET MAUI Numeric UpDown
+# UpDown Button in .NET MAUI numeric UpDown
 
 This section describes how to change the value in the [Numeric UpDown](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html) control using keys, mouse scrolling, and the up-down button
 
@@ -41,7 +41,7 @@ sfNumericUpDown.VerticalOptions = LayoutOptions.Center;
 
 ![.NET MAUI Numeric UpDown Placeholder Text](UpDownButton_images/valuechange-bykeys.gif)
 
-## UpDown button placement
+## UpDown Button placement
 
 You can increase or decrease the value of the `Numeric UpDown` control using the up-down button. By default, the value of the [UpDownPlacementMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html#Syncfusion_Maui_Toolkit_NumericUpDown_SfNumericUpDown_UpDownPlacementMode) property is **Inline** which positions the up-down buttons in a horizontal orientation. You can adjust the position of the up-down buttons by setting the `UpDownPlacementMode` property to **InlineVertical** for vertical orientation.
 
@@ -69,7 +69,7 @@ sfNumericUpDown.UpDownPlacementMode = NumericUpDownUpDownPlacementMode.Inline;
 
 ![UpDown Placement in .NET MAUI Numeric UpDown](UpDownButton_images/UpDownButtonPlacement.png)
 
-## UpDown button alignment
+## UpDown Button alignment
 
 The UpDown button alignment in the `Numeric UpDown` control can be customized using the [UpDownButtonAlignment](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html#Syncfusion_Maui_Toolkit_NumericUpDown_SfNumericUpDown_UpDownButtonAlignment) property. The buttons can be aligned to the following positions:
 
@@ -101,9 +101,9 @@ sfNumericUpDown.UpDownButtonAlignment = NumericUpDownUpDownPlacementMode.Inline;
 
 ![UpDown Placement in .NET MAUI Numeric UpDown](UpDownButton_images/upDownButtonAlignment.png)
 
-## UpDown button customization
+## UpDown Button customization
 
-## UpDown button color
+## UpDown Button color
 
 Customize the `Numeric UpDown` control button color by using the [UpDownButtonColor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html#Syncfusion_Maui_Toolkit_NumericUpDown_SfNumericUpDown_UpDownButtonColor) property.
 
@@ -134,7 +134,7 @@ sfNumericUpDown.UpDownButtonColor = Colors.Blue;
 
 ![UpDownButtonColor support in .NET MAUI Numeric UpDown](UpDownButton_images/UpDownButtonColor.png)
 
-## UpDown button template
+## UpDown Button template
 
 The `Numeric UpDown` control supports customization of the UpDownButton's appearance through the use of the [UpButtonTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html#Syncfusion_Maui_Toolkit_NumericUpDown_SfNumericUpDown_UpButtonTemplate) and [DownButtonTemplate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html#Syncfusion_Maui_Toolkit_NumericUpDown_SfNumericUpDown_DownButtonTemplate) properties.
 
@@ -234,7 +234,7 @@ N> The UpDownButton template only supports Inline Placement mode.
 
 ![UpDownButtonTemplate support in .NET MAUI Numeric UpDown](UpDownButton_images/UpDownButtonTemplate.png)
 
-## Auto reverse in SfNumericUpDown
+## Auto reverse in Numeric Up-Down
 
 [Auto-reverse](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html#Syncfusion_Maui_Toolkit_NumericUpDown_SfNumericUpDown_AutoReverse) in NumericUpDown allows the control to automatically switch direction when reaching its [Minimum](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_Minimum) or [Maximum](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html#Syncfusion_Maui_Toolkit_NumericEntry_SfNumericEntry_Maximum) value. When incrementing, it starts at the `Minimum` and progresses to the `Maximum`, and conversely.
 
@@ -262,7 +262,7 @@ sfNumericUpDown.Maximum=10;
 
 ![AutoReverse support in .NET MAUI Numeric UpDown](UpDownButton_images/AutoReverseSupport.gif)
 
-## UpDown button size
+## UpDown Button size
 
 Customize the [Numeric UpDown](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html) control button size by using the [UpDownButtonSize](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericUpDown.SfNumericUpDown.html#Syncfusion_Maui_Toolkit_NumericUpDown_SfNumericUpDown_UpDownButtonSize) property.
 

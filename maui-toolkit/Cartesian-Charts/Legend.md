@@ -12,7 +12,7 @@ keywords: .net maui cartesian chart, chart legend, legend-wrap, legend view, leg
 
 The [Legend](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Charts.ChartBase.html#Syncfusion_Maui_Toolkit_Charts_ChartBase_Legend) provides a list of series or data points, helping to identify the corresponding data series in the chart. Here's a detailed guide on how to define and customize the legend in the chart.
 
-N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **SfCartesianChart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started)** guide.
+N> **Prerequisite:** Ensure that the required NuGet package is installed, the necessary namespaces are imported, and the **Cartesian Chart** control is properly configured in your application. For detailed setup and configuration instructions, refer to the **[Getting Started](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started)** guide.
 
 To learn how to add and customize the legend in .NET MAUI Cartesian Charts quickly, you can check the video below.
 
@@ -302,7 +302,7 @@ this.Content = chart;
 
 ![Legend Title Support as string in .NET MAUI Cartesian Chart](Legend-images/legend_title_as_string.png)
 
-### Legend title as Custom view
+### Legend title as custom view
 
 A custom `View` can be assigned to the `Title` property to display customized content, such as a layout containing a Checkbox and label, as the legend header.
 

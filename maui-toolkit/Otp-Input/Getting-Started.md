@@ -7,7 +7,7 @@ control: SfOtpInput
 documentation: UG
 ---
 
-# Getting Started with .NET MAUI OTP Input
+# Getting started with .NET MAUI OTP Input
 
 This section provides a detailed guide on how to get started with the [OTP Input](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.OtpInput.SfOtpInput.html) for .NET MAUI and includes a walkthrough to configure the .NET MAUI OTP Input in a real-time scenario. Follow the steps below to add the .NET MAUI OTP Input to your project.
 

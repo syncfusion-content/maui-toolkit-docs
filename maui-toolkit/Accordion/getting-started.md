@@ -7,7 +7,7 @@ control: SfAccordion
 documentation: ug
 ---
 
-# Getting Started with MAUI Accordion
+# Getting started with MAUI Accordion
 
 This section guides you through setting up and configuring a `Accordion` in your .NET MAUI application. Follow the steps below to add a basic Accordion to your project.
 
@@ -120,7 +120,7 @@ using Syncfusion.Maui.Toolkit.Accordion;
 
 ## Step 5: Add an Accordion component
 
-Create an `AccordionItem` instance containing a `header` and `content`, and then add it to the `Items` collection of SfAccordion.
+Create an `AccordionItem` instance containing a `header` and `content`, and then add it to the `Items` collection of Accordion.
 
 In this example, a Grid is loaded in both the header and content of accordion items.
 
@@ -284,6 +284,6 @@ The following screenshot illustrates the result of the above code.
 
 <img alt="Defining the Accordion items" src="Images\getting-started\maui-accordion-with-defining-accordion-items.png"/> 
 
-N> When adding the template control inside the `Grid` with a height set to `Auto`, the child element will not receive the height changes at runtime. Since the `SfAccordion` is a template-based control, the default height value cannot be determined. Therefore, it is recommended to provide the `HorizontalOptions` and `VerticalOptions` as `FillAndExpand` options for the control.
+N> When adding the template control inside the `Grid` with a height set to `Auto`, the child element will not receive the height changes at runtime. Since the `Accordion` is a template-based control, the default height value cannot be determined. Therefore, it is recommended to provide the `HorizontalOptions` and `VerticalOptions` as `FillAndExpand` options for the control.
 
 You can download the Accordion Getting Started sample from [here](https://github.com/SyncfusionExamples/getting-started-with-.net-maui-accordion).

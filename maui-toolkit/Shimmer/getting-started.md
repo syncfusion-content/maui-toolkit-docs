@@ -7,7 +7,7 @@ control: SfShimmer
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Shimmer
+# Getting started with .NET MAUI Shimmer
 
 This section explains how to add the [.NET MAUI Shimmer](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Shimmer.SfShimmer.html) control. Follow the steps below to add a .NET MAUI Shimmer control to your project.
 

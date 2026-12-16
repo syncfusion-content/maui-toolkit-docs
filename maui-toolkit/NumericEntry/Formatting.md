@@ -7,7 +7,7 @@ control: SfNumericEntry
 documentation: ug
 ---
 
-# Value Formatting in .NET MAUI Numeric Entry
+# Value formatting in .NET MAUI Numeric Entry
 
 This section explains how to change the value format of the [Numeric Entry](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.NumericEntry.SfNumericEntry.html) control using the `CustomFormat` properties.
 
@@ -19,7 +19,7 @@ The following example shows how to set the `CurrencyFormatter`, `DecimalFormatte
 
 Using the **N**, **C**, and **P** format values, we can apply numeric, currency, and percent custom formats in the `CustomFormat` property. 
 
-N> You can apply various custom formats available in  [this page](), which are supported for the `double` type.
+N> You can apply various custom formats available in [this page](), which are supported for the `double` type.
 
 {% tabs %}
 {% highlight xaml %}

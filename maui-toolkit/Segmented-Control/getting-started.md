@@ -7,9 +7,9 @@ control: Segmented Control
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI Segmented Control
+# Getting started with .NET MAUI Segmented Control
 
-This section provides a quick overview of how to get started with the .NET MAUI Segmented Control (SfSegmentedControl) for .NET MAUI and a walk-through to configure the .NET MAUI Segmented Control in a real-time scenario. Follow the steps below to add .NET MAUI Segmented Control to your project.
+This section provides a quick overview of how to get started with the .NET MAUI Segmented Control for .NET MAUI and a walk-through to configure the .NET MAUI Segmented Control in a real-time scenario. Follow the steps below to add .NET MAUI Segmented Control to your project.
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}
@@ -120,7 +120,7 @@ using Syncfusion.Maui.Toolkit.SegmentedControl;
 
 ## Step 5: Add the Segmented Control component
 
-You can use [ItemsSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_ItemsSource ) property of [SfSegmentedControl](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to populate the segmented items.
+You can use [ItemsSource](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html#Syncfusion_Maui_Toolkit_SegmentedControl_SfSegmentedControl_ItemsSource ) property of [Segmented Control](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.SegmentedControl.SfSegmentedControl.html) to populate the segmented items.
 
 {% tabs %}
 {% highlight XAML %}

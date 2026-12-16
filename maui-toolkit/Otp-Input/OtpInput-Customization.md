@@ -124,7 +124,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ## Input box size
 
-You can specify the width and height of each input box by using the BoxWidth and BoxHeight properties. This customization allows you to tailor the OTP input appearance to match your application's design. The default values are 40 for both width and height.
+You can specify the width and height of each input box by using the BoxWidth and BoxHeight properties. This customization allows you to tailor the OTP Input appearance to match your application's design. The default values are 40 for both width and height.
 
 {% tabs %} 
 {% highlight xaml %} 
@@ -326,7 +326,7 @@ SfOtpInput otpInput = new SfOtpInput()
 
 ## Auto focus
 
-The [AutoFocus](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.OtpInput.SfOtpInput.html#Syncfusion_Maui_Toolkit_OtpInput_SfOtpInput_AutoFocus) property in SfOtpInput is used to automatically set focus to the first input field when the control is loaded. This improves usability by allowing users to start entering the OTP immediately without manually selecting a field.
+The [AutoFocus](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.OtpInput.SfOtpInput.html#Syncfusion_Maui_Toolkit_OtpInput_SfOtpInput_AutoFocus) property in OTP Input is used to automatically set focus to the first input field when the control is loaded. This improves usability by allowing users to start entering the OTP immediately without manually selecting a field.
 
 {% tabs %}
 {% highlight xaml %}

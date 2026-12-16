@@ -1,15 +1,15 @@
 ---
 layout: post
 title: Popup Size in .NET MAUI Popup control | Syncfusion
-description: Learn all about Popup Size support in the Syncfusion .NET MAUI Popup (SfPopup) control and more.
+description: Learn all about Popup Size support in the Syncfusion .NET MAUI Popup (SfPopup) control, including how to set its width and height, and more.
 platform: maui-toolkit
 control: SfPopup
 documentation: ug
 ---
 
-# Popup size in .NET Maui Popup (SfPopup)
+# Popup size in .NET MAUI Popup
 
-The SfPopup allows the display of the Popup at any desired width and height by setting the `SfPopup.WidthRequest` and `SfPopup.HeightRequest`. The Popup size can also be changed by setting the width request and height request to the views loaded inside the templates of the Popup.
+The Popup allows the display of the Popup at any desired width and height by setting the `SfPopup.WidthRequest` and `SfPopup.HeightRequest`. The Popup size can also be changed by setting the width request and height request to the views loaded inside the templates of the Popup.
 
 In the following code snippet the Popup is loaded in 320x320 pixels, where width request is set for the ListView that is loaded as template content and height request is set for the `PopupView`.
 
@@ -101,7 +101,7 @@ namespace PopupMaui
 
 ## Full screen
 
-The SfPopup can be shown in full width and height of the screen using,
+The Popup can be shown in full width and height of the screen using,
 
   * `IsFullScreen`
   * `Show(bool isFullScreen)`
@@ -138,7 +138,7 @@ Refer to the following code example to open the popup in full screen.
 
 {% endhighlight %}
 
-{% highlight c# tabtitle="MainPage.xaml.cs"  hl_lines="14 15 18" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="14 15 18" %}
 using Syncfusion.Maui.Toolkit.Popup;
 namespace PopupMaui
 {
@@ -167,15 +167,15 @@ Executing the above codes renders the following output in windows.
 ![.NET MAUI Popup with Full Screen](Images/popup-size//maui-popup-with-fullscreen.png)
 
 
-## Auto-size popup
+## Auto-size Popup
 
-The `SfPopup` can auto-size the popup view based on the contents loaded inside its `ContentTemplate` property using the `AutoSizeMode` property. The default value is `AutoSizeMode.None`. You can choose to auto-size the Popup in the height, width or in both .height and width of its contents. By default, the `HeightRequest` and `WidthRequest` set to the `SfPopup` or the views loaded inside the template are given higher priority than the `AutoSizeMode`.
+The `Popup` can auto-size the popup view based on the contents loaded inside its `ContentTemplate` property using the `AutoSizeMode` property. The default value is `AutoSizeMode.None`. You can choose to auto-size the Popup in the height, width or in both .height and width of its contents. By default, the `HeightRequest` and `WidthRequest` set to the `Popup` or the views loaded inside the template are given higher priority than the `AutoSizeMode`.
 
 In the following code sample, the Popup is auto-sized in the height based on the content loaded inside the `ContentTemplate` property.
 
 {% tabs %}
 
-{% highlight xaml tabtitle="MainPage.xaml"  hl_lines="10"%}
+{% highlight xaml tabtitle="MainPage.xaml" hl_lines="10" %}
 <?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
@@ -201,7 +201,7 @@ In the following code sample, the Popup is auto-sized in the height based on the
 </ContentPage>
 {% endhighlight %}
 
-{% highlight c# tabtitle="MainPage.xaml.cs"  hl_lines="1" %}
+{% highlight c# tabtitle="MainPage.xaml.cs" hl_lines="1" %}
 popup.AutoSizeMode = PopupAutoSizeMode.Height;
 {% endhighlight %}
 

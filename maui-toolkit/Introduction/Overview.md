@@ -7,7 +7,7 @@ control: Overview
 documentation: UG
 ---
 
-# Build Modern .NET MAUI Apps with Syncfusion® Toolkit
+# Build modern .NET MAUI apps with Syncfusion® Toolkit
 
 The Syncfusion<sup>®</sup> Toolkit for .NET MAUI provides a powerful collection of UI components designed to help you create rich, high-performance mobile and desktop applications with ease.
 
@@ -78,7 +78,7 @@ vertical-align: top;
     font-weight: 500 !important;
     border: 0 !important;
     line-height: 20px;
-    margin-top:  7px;
+    margin-top: 7px;
     margin-bottom: 5px;
 }
 .category {

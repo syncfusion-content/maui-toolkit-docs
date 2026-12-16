@@ -7,9 +7,9 @@ control: SfTabView
 documentation: UG
 ---
 
-# How to Select a Tab Item Programmatically in .NET MAUI Tab View?
+# How to select a Tab Item programmatically in .NET MAUI Tab View?
 
-## Programmatically select the tab item
+## Programmatically select the Tab Item
 
 You can use the [SelectedIndex](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_SelectedIndex) property of `Tab View` to programmatically select a tab item. Below is a code snippet demonstrating how to do this:
 
@@ -33,7 +33,7 @@ The following image shows the tab item selected programmatically using the `Sele
 
 ![Tab item selected programmatically in .NET MAUI Tab View](images/SelectedIndexTabView.png)
 
-## Get the selected tab item
+## Get the selected Tab Item
 
 The [IsSelected](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabItem.html#Syncfusion_Maui_Toolkit_TabView_SfTabItem_IsSelected) property indicates whether the tab item is active. This property can be used, as shown in the code snippet below, to check and perform actions on the selected tab item.
 

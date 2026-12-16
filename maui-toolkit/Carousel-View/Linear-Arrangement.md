@@ -7,7 +7,7 @@ control : Carousel
 documentation : ug
 ---
 
-# Linear Arrangement in .NET MAUI Carousel
+# Linear arrangement in .NET MAUI Carousel
 
 The Carousel items can be populated in the view in a stacked linear layout by setting the [ViewMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.SfCarousel.html#Syncfusion_Maui_Toolkit_Carousel_SfCarousel_ViewMode) property to [Linear](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.ViewMode.html#Syncfusion_Maui_Toolkit_Carousel_ViewMode_Linear). The present option is [Default](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Carousel.ViewMode.html#Syncfusion_Maui_Toolkit_Carousel_ViewMode_Default).
 

@@ -7,7 +7,7 @@ control: SfPyramidChart
 documentation: ug
 ---
 
-# Accessibility in .NET MAUI Pyramid Charts
+# Accessibility in .NET MAUI pyramid charts
 
 Enhance .NET MAUI Pyramid Charts' accessibility with user-friendly design, ensuring inclusive features for seamless navigation and usability for all users. Pyramid chart segments are fully accessible with individual focus and screen reader announcements.
 
@@ -36,7 +36,7 @@ Enhance .NET MAUI Pyramid Charts' accessibility with user-friendly design, ensur
 </tr>
 </table>
 
-## Enable Accessibility
+## Enable accessibility
 To enable accessibility support on your device:
 | Platform | Steps |
 |----------|-------|
@@ -72,7 +72,7 @@ To enable accessibility support on your device:
 </tr>
 </table>
 
-### macOS (VoiceOver)
+### MacOS (VoiceOver)
 
 <table>
 <tr>
@@ -120,7 +120,7 @@ To enable accessibility support on your device:
 </tr>
 </table>
 
-### iOS (VoiceOver)
+### IOS (VoiceOver)
 
 <table>
 <tr>

@@ -7,7 +7,7 @@ control: SfPyramidChart
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Pyramid Chart Control
+# About Syncfusion® .NET MAUI Pyramid Chart control
 
 Syncfusion® [.NET MAUI Pyramid Chart](https://www.syncfusion.com/maui-controls/maui-pyramid-charts) is used to create the beautiful pyramid segments to visualize the proportions of a total in hierarchies, which are used in high-quality .NET MAUI applications. As a single series chart without an axis. Data is shown as percentages of a total (The sum of the parts makes up the whole).
 
@@ -86,7 +86,7 @@ The following table summarizes the globalization support available in this contr
 - [Circular Charts](https://help.syncfusion.com/maui-toolkit/cartesian-charts/overview) for representing proportional data using pie and doughnut charts.  
 - [Cartesian Charts](https://help.syncfusion.com/maui-toolkit/cartesian-charts/getting-started) for visualizing data trends and comparisons using axis-based charts.  
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/pyramid-charts/getting-started) shows a step‑by‑step guide to begin using the Pyramid Chart control.  
 - [Customization](https://help.syncfusion.com/maui-toolkit/pyramid-charts/appearance) explains how to customize chart appearance and behavior.  

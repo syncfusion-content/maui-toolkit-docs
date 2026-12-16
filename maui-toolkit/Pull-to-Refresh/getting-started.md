@@ -7,9 +7,9 @@ control: SfPullToRefresh
 documentation: ug
 ---
 
-# Getting Started with .NET MAUI PullToRefresh Control
+# Getting started with .NET MAUI PullToRefresh control
 
-This section provides instructions for setting up and configuring PullToRefresh control (SfPullToRefresh) in your .NET MAUI application. Follow the steps below to integrate a basic PullToRefresh component into your project.
+This section provides instructions for setting up and configuring PullToRefresh control in your .NET MAUI application. Follow the steps below to integrate a basic PullToRefresh component into your project.
 
 {% tabcontents %}
 {% tabcontent Visual Studio %}

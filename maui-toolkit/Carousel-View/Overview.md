@@ -7,7 +7,7 @@ control: Carousel
 documentation: ug
 ---
 
-# About Syncfusion® .NET MAUI Carousel Control
+# About Syncfusion® .NET MAUI Carousel control
 
 The Syncfusion® [.NET MAUI Carousel](https://www.syncfusion.com/maui-controls/maui-carousel) control allows users to navigate through image data in an interactive way so that it can be viewed or selected. It provides various customization options for its item arrangements.
 
@@ -64,7 +64,7 @@ The following table summarizes the globalization support available in this contr
 <th align="center">Keyboard navigation</th>
 </tr>
 <tr>
-<td><a href="/maui-toolkit/carousel-view/overview">Carousel</a></td>
+<td><a href="/maui-toolkit/carousel-view/overview" aria-label="Go to Carousel">Carousel</a></td>
 <td align="center"><img src="../Images/not-applicable.svg" alt="not-applicable" width="16" /></td>
 <td align="center"><img src="../Images/full-support.svg" alt="full-support" width="16" /></td>
 <td align="center"><img src="../Images/not-applicable.svg" alt="not-applicable" width="16" /></td>
@@ -79,7 +79,7 @@ The following table summarizes the globalization support available in this contr
 - [Tab View](https://help.syncfusion.com/maui-toolkit/tabview/overview) for organizing content into tabbed sections.
 - [Chips](https://help.syncfusion.com/maui-toolkit/chips/overview) for compact interactive elements.
 
-## See Also
+## See also
 
 - [Getting Started](https://help.syncfusion.com/maui-toolkit/carousel-view/getting-started) shows how to begin using the Carousel control step by step.
 - [Populating Data](https://help.syncfusion.com/maui-toolkit/carousel-view/populating-data) explains how to bind collections for dynamic item display.  

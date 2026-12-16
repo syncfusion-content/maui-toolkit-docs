@@ -7,7 +7,7 @@ control: SfEffectsView
 documentation: UG
 ---
 
-# Ripple Effect in .NET MAUI Effects View
+# Ripple effect in .NET MAUI Effects View
 
 The [SfEffects.Ripple](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.EffectsView.SfEffects.html#Syncfusion_Maui_Toolkit_EffectsView_SfEffects_Ripple) is an expandable circle that is initially placed at the tapped location and grows until the whole layout is filled. The [SfEffects.Ripple](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.EffectsView.SfEffects.html#Syncfusion_Maui_Toolkit_EffectsView_SfEffects_Ripple) is rendered based on the [InitialRippleFactor](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.EffectsView.SfEffectsView.html#Syncfusion_Maui_Toolkit_EffectsView_SfEffectsView_InitialRippleFactor).
 

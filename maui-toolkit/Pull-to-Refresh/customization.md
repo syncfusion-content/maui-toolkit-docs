@@ -7,7 +7,7 @@ control: SfPullToRefresh
 documentation: ug
 ---
 
-# Customization in .NET MAUI PullToRefresh (SfPullToRefresh)
+# Customization in .NET MAUI PullToRefresh
 
 The .NET MAUI PullToRefresh control supports customization of various features, including TransitionMode, PullingThreshold, ProgressBackground, ProgressColor, and more. The control can be personalized using the following properties.
 
@@ -374,7 +374,7 @@ To host the .NET MAUI `ListView` inside the `PullToRefresh` to update items in t
 <ol>
     <li>	Add the required assembly references as discussed in the <a href="https://help.syncfusion.com/maui/listview/getting-started" aria-label="Open Syncfusion MAUI ListView Getting Started documentation">ListView</a> and PullToRefresh.</li>
     <li>	Define the `InboxInfos` collection in a `ListViewInboxInfoViewModel` and implement an `AddItemsRefresh(int count)` method that adds new items.</li>
-    <li>	Import the SfPullToRefresh control and SfListView control namespace as follows.</li>
+    <li>	Import the Pull-to-Refresh control and List View control namespace as follows.</li>
     <br/>
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" %}
@@ -391,12 +391,12 @@ using Syncfusion.Maui.Toolkit.PullToRefresh;
 {% endhighlight %}
 {% endtabs %}
     <br/>
-    <li>	Define the ListView as PullableContent of the SfPullToRefresh.</li>
+    <li>	Define the ListView as PullableContent of the Pull-to-Refresh.</li>
     <li>	Handle the pull to refresh events for refreshing the data. </li>
     <li>	Customize the required properties of ListView and PullToRefresh based on your requirement.</li>
 </ol>
 
-This is how the final output will look like when hosting a SfListView control as pullable content.
+This is how the final output will look like when hosting a List View control as pullable content.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="21 23 33 35" %}
@@ -487,7 +487,7 @@ If you run the above sample with the TransitionMode as Push, the output will loo
 
 The `PullToRefresh` allows you to set a template for pulling and refreshing the view. The pulling and refreshing a template can be set using the [SfPullToRefresh.PullingViewTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.PullToRefresh.SfPullToRefresh.html#Syncfusion_Maui_PullToRefresh_SfPullToRefresh_PullingViewTemplate) and [SfPullToRefresh.RefreshingViewTemplate](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.PullToRefresh.SfPullToRefresh.html#Syncfusion_Maui_PullToRefresh_SfPullToRefresh_RefreshingViewTemplate) properties, respectively.
 
-Refer to the following code example in which a [SfCircularProgressBar](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.SfCircularProgressBar.html?tabs=tabid-1) is loaded in the pulling view template and refreshing view template.
+Refer to the following code example in which a [Circular Progress Bar](https://help.syncfusion.com/cr/maui/Syncfusion.Maui.ProgressBar.SfCircularProgressBar.html?tabs=tabid-1) is loaded in the pulling view template and refreshing view template.
 
 {% tabs %}
 {% highlight xaml tabtitle="MainPage.xaml" hl_lines="23 24 36 37" %}

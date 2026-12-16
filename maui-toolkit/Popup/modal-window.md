@@ -7,7 +7,7 @@ control: SfPopup
 documentation: ug
 ---
 
-# Modal Window in MAUI Popup (SfPopup)
+# Modal window in MAUI Popup
 
 You can use the popup as a modal window using the built-in close icon and the `SfPopup.StaysOpen` property prevents interaction with your application until you close the window.
 

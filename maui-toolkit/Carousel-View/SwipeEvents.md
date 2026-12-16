@@ -7,7 +7,7 @@ control: Carousel
 documentation: ug
 ---
 
-# Swipe Events in .NET MAUI Carousel
+# Swipe events in .NET MAUI Carousel
 
 ## SwipeStarted Event
 

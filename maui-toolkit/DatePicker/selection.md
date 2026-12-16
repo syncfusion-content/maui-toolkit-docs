@@ -11,7 +11,7 @@ documentation: ug
 
 ## Set selected date to the Date Picker
 
-The SfDatePicker control allows you to select the date using the [SelectedDate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html#Syncfusion_Maui_Picker_SfDatePicker_SelectedDate) property in the [SfDatePicker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html). The default value of the `SelectedDate` is the current date.
+The Date Picker control allows you to select the date using the [SelectedDate](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html#Syncfusion_Maui_Picker_SfDatePicker_SelectedDate) property in the [Date Picker](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.Picker.SfDatePicker.html). The default value of the `SelectedDate` is the current date.
 
 {% tabs %}
 {% highlight xaml tabtitle="XAML" hl_lines="2" %}

@@ -7,7 +7,7 @@ control: SfTabView
 documentation: UG
 ---
 
-# Customize the Tab Bar in .NET MAUI Tab View
+# Customize the tab bar in .NET MAUI Tab View
 
 ## Tab width options
 
@@ -95,9 +95,9 @@ tabView.TabBarHeight = 100;
 
 The tab header text alignment can be customized using the [HeaderHorizontalTextAlignment](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_HeaderHorizontalTextAlignment) property. The default value is Center. This property accepts the following values:
 
-*   **Start** - Text is placed at the beginning of the header tab.
-*   **Center** - Text is centered within the header tab
-*   **End** - Text is aligned at the end of the header tab.
+* **Start**: Text is placed at the beginning of the header tab.
+* **Center**: Text is centered within the header tab
+* **End**: Text is aligned at the end of the header tab.
 
 To set the horizontal text alignment of the tab header, use the following code:
 
@@ -125,9 +125,9 @@ The .NET MAUI Tab View allows header position customization using the [TabHeader
 
 By default, the header is positioned at the Start. This property supports the following values:
 
-*   **Start** - Positions the tab header at the beginning of the Tab View.
-*   **Center** - Centers the tab header in the Tab View.
-*   **End** - Places the tab header at the end of the Tab View.
+* **Start**: Positions the tab header at the beginning of the Tab View.
+* **Center**: Centers the tab header in the Tab View.
+* **End**: Places the tab header at the end of the Tab View.
 
 
 N> The [TabHeaderAlignment](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_TabHeaderAlignment) property is applicable only when the [TabWidthMode](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_TabWidthMode) is set to SizeToContent.
@@ -147,7 +147,7 @@ SfTabView tabView = new SfTabView();
 
 ## Header item spacing
 
-The [HeaderItemSpacing](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_HeaderItemSpacing) property is used to control the spacing between adjacent tab header items in the SfTabView. This property helps improve readability and visual alignment by adjusting the gap between each tab header.
+The [HeaderItemSpacing](https://help.syncfusion.com/cr/maui-toolkit/Syncfusion.Maui.Toolkit.TabView.SfTabView.html#Syncfusion_Maui_Toolkit_TabView_SfTabView_HeaderItemSpacing) property is used to control the spacing between adjacent tab header items in the Tab View. This property helps improve readability and visual alignment by adjusting the gap between each tab header.
 
 {% tabs %}
 

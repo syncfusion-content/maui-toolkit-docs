@@ -7,9 +7,9 @@ control: SfAccordion
 documentation: ug
 --- 
 
-# Accordion Events in .NET MAUI Accordion (SfAccordion)
+# Accordion events in .NET MAUI Accordion
 
-There are four built-in events in the SfAccordion control namely:
+There are four built-in events in the Accordion control namely:
 
 * `Expanding`
 * `Expanded`
