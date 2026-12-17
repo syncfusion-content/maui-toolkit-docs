@@ -107,12 +107,12 @@ Add the following namespace in your XAML or C#.
 {% tabs %}
 {% highlight xaml %}
 
-xmlns:picker="clr-namespace:Syncfusion.Maui.Toolkit.DateTimePicker;assembly=Syncfusion.Maui.Toolkit"
+xmlns:picker="clr-namespace:Syncfusion.Maui.Toolkit.Picker;assembly=Syncfusion.Maui.Toolkit"
 
 {% endhighlight %}
 {% highlight c# %}
 
-using Syncfusion.Maui.Toolkit.DateTimePicker;
+using Syncfusion.Maui.Toolkit.Picker;
 
 {% endhighlight %}
 {% endtabs %}
